@@ -6,7 +6,7 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=04-game-dev) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A04-game-dev)
 
-총 **12개** 항목 수록 · 최종 업데이트: `2026-11-22`
+총 **12개** 항목 수록 · 최종 업데이트: `2026-11-29`
 
 ## 세부 분류 목차
 

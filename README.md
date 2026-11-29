@@ -7,7 +7,7 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-![Total Tools](https://img.shields.io/badge/Tools-201-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--11--22-orange?style=flat-square)
+![Total Tools](https://img.shields.io/badge/Tools-201-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-4-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--11--29-orange?style=flat-square)
 
 ## 🔍 Search Tools
 
@@ -24,6 +24,18 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 - **Parallel Multi-Agent Execution & Worktree Orchestration**: Instead of running a single agent session, workspaces and CLIs like Paseo, Worktrunk, ECC, OpenRig, and Harness² isolate parallel Claude Code and Codex tasks in separate Git worktrees. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1163)
 - **Anti-Slop Design Systems & Code-Driven Motion Graphics**: Design skills like impeccable, taste-skill, ui-ux-pro-max, and hallmark raise frontend quality, while HyperFrames, Remotion, and REATIC Font power deterministic code-to-video workflows. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1167)
 - **Open-Source Game Dev & Sprite Asset Pipelines**: Tools like pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, and Pixelbolt form a fast-growing pipeline for generating and cleaning 2D game sprites and VFX with agents. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)
+
+## 📖 Claude Code Usage Guides & Changelog Handbook
+
+> Practical usage guides and workflow updates for Claude Code based on Anthropic's latest official documentation (Nov 2026), team talks, and recent feature releases.  
+> 👉 [**Open Full Guide Hub (`08-claude-code-guides/README.md`)**](08-claude-code-guides/README.md) · [**Interactive Web Guide Page (GitHub Pages)**](https://godstale.github.io/Agent-Toolbox/guides.html?lang=en)
+
+| # | Guide | Topic | Summary | Read |
+|---:|---|---|---|---|
+| 1 | **Updated Claude Code Best Practices (Nov 2026 Official Docs)** | `Best Practices` | Based on Anthropic's Nov 25, 2026 Best Practices update: 3 old habits to drop (emphasis shouting, legacy thinking phrases, bloated CLAUDE.md), 2 essential habits (specific specs/interviewing, self-verification evidence), and 3 emergency recovery buttons (Esc, /rewind, /clear). | [Read](08-claude-code-guides/01-official-best-practices-2026-11.md) |
+| 2 | **Modern Claude Code Setup: Auto Mode, Deny Lists, Sandbox, Hooks & Security** | `Setup & Security` | Official setup principles from Anthropic's Claude Code team (Lydia Hallie): Auto Mode as default (14% human vs 89% classifier), permissions.deny hard blocks, /sandbox OS isolation, exit 2 verification hooks, and defending against .claude/settings.json supply-chain poisoning. | [Read](08-claude-code-guides/02-permissions-security-and-setup.md) |
+| 3 | **Verification Pipeline, Code Mode, Model Selection & Expert Prompt Patterns** | `Verification & Prompts` | Consolidated engineering workflows from the last 2 weeks: Claude Code team's verify skill, 3 high-ROI test types & commit gates, experimental Code Mode, Anthropic's 4-model selection playbook, and expert prompt/critic-loop patterns from 50 Fable 5.2 projects. | [Read](08-claude-code-guides/03-verification-and-prompt-patterns.md) |
+| 4 | **Claude Projects (Beta), Desktop Tips, 7 New Features & API Credits** | `New Features` | Guide to coordinator-driven Claude Projects (Beta), Desktop app productivity tips (/btw, panes, visual annotations), Anthropic's 7 new workspace features (Meetings, Whiteboards, Sheets, Data, Interactive Connectors, Themes, Advisor), and claiming Max/Ultra monthly API credits. | [Read](08-claude-code-guides/04-projects-desktop-and-workspace-features.md) |
 
 ## 📂 Categories
 

@@ -279,6 +279,7 @@
       <div class="header-links">
         <button id="langEnBtn" class="lang-btn" type="button">EN</button>
         <button id="langKoBtn" class="lang-btn" type="button">한국어</button>
+        <a id="guidesLink" class="btn-link" href="guides.html">📖 Guides</a>
         <a id="repoLink" class="btn-link" href="https://github.com/godstale/Agent-Toolbox" target="_blank" rel="noopener">GitHub</a>
         <a id="blogLink" class="btn-link" href="https://godstale.mycafe24.com/?p=1115" target="_blank" rel="noopener">Blog Hub</a>
       </div>
@@ -313,6 +314,7 @@
         title: "Agent Toolbox — AI Agent Tools & Skills Search",
         subtitle: "Instant search directory for AI agent open-source projects, skills, MCP servers, and apps",
         placeholder: "Search by tool name, description, tag, or category (e.g., Claude Code, MCP, Sprite, OCR, Security)...",
+        guidesLabel: "📖 Claude Code Guides",
         repoLabel: "GitHub Repo",
         repoUrl: "https://github.com/godstale/Agent-Toolbox/blob/main/README.md",
         blogLabel: "Blog Hub (KR)",
@@ -328,6 +330,7 @@
         title: "Agent Toolbox — AI 에이전트 도구·스킬 검색",
         subtitle: "AI 에이전트·스킬·오픈소스·앱 분야별 실시간 검색 카탈로그",
         placeholder: "도구 이름, 설명, 태그, 분야로 검색하세요 (예: Claude Code, MCP, Sprite, OCR, 보안)...",
+        guidesLabel: "📖 클로드 코드 가이드",
         repoLabel: "GitHub 저장소 (한글)",
         repoUrl: "https://github.com/godstale/Agent-Toolbox/blob/main/README.ko.md",
         blogLabel: "블로그 총정리 허브",
@@ -347,6 +350,7 @@
     const resultCount = document.getElementById("resultCount");
     const grid = document.getElementById("grid");
     const subtitleEl = document.getElementById("subtitle");
+    const guidesLink = document.getElementById("guidesLink");
     const repoLink = document.getElementById("repoLink");
     const blogLink = document.getElementById("blogLink");
     const typeLabel = document.getElementById("typeLabel");
@@ -377,6 +381,8 @@
       document.title = ui.title;
       subtitleEl.textContent = ui.subtitle;
       searchInput.placeholder = ui.placeholder;
+      guidesLink.textContent = ui.guidesLabel;
+      guidesLink.href = `guides.html?lang=${lang}`;
       repoLink.textContent = ui.repoLabel;
       repoLink.href = ui.repoUrl;
       blogLink.textContent = ui.blogLabel;

@@ -6,7 +6,7 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=06-local-ai-and-infra) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A06-local-ai-and-infra)
 
-총 **22개** 항목 수록 · 최종 업데이트: `2026-11-22`
+총 **22개** 항목 수록 · 최종 업데이트: `2026-11-29`
 
 ## 세부 분류 목차
 

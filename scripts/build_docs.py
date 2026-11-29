@@ -12,6 +12,8 @@ from urllib.parse import quote_plus
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "tools.json"
 DOCS_DATA_FILE = ROOT / "docs" / "tools.json"
+GUIDES_FILE = ROOT / "data" / "guides.json"
+DOCS_GUIDES_FILE = ROOT / "docs" / "guides.json"
 
 
 def escape_md(text: str) -> str:
@@ -140,7 +142,97 @@ def build_category_readme(
     return "\n".join(lines)
 
 
-def build_root_readme(data: dict, lang: str) -> str:
+def build_guides_readme(guides_data: dict, all_cats: list[dict], meta: dict, lang: str) -> str:
+    is_en = lang == "en"
+    readme_file = "README.md" if is_en else "README.ko.md"
+    gmeta = guides_data["meta"]
+    guides = guides_data["guides"]
+    title = gmeta["title_en"] if is_en else f"{gmeta['title']} ({gmeta['title_en']})"
+    summary = gmeta["summary_en"] if is_en else gmeta["summary"]
+
+    lines: list[str] = []
+    lines.append(lang_switcher(lang))
+    lines.append("")
+    lines.append(f"# {gmeta['icon']} {title}")
+    lines.append("")
+    lines.append(f"> {summary}")
+    lines.append("")
+
+    if is_en:
+        lines.append(
+            f"[🏠 Back to Home](../{readme_file}) · "
+            f"[🌐 Interactive Web Guide Page]({meta['pages_url']}guides.html?lang=en) · "
+            f"[🧰 Tool Search]({meta['pages_url']}?lang=en)"
+        )
+        lines.append("")
+        lines.append(f"**{len(guides)} guides** · Last updated: `{gmeta['updated_at']}`")
+        lines.append("")
+        lines.append("## Guide Index")
+        lines.append("")
+        lines.append("| # | Guide | Focus | Read |")
+        lines.append("|---:|---|---|---|")
+    else:
+        lines.append(
+            f"[🏠 메인으로 돌아가기](../{readme_file}) · "
+            f"[🌐 웹 가이드 페이지]({meta['pages_url']}guides.html?lang=ko) · "
+            f"[🧰 도구 실시간 검색]({meta['pages_url']}?lang=ko)"
+        )
+        lines.append("")
+        lines.append(f"총 **{len(guides)}개** 가이드 수록 · 최종 업데이트: `{gmeta['updated_at']}`")
+        lines.append("")
+        lines.append("## 가이드 목차")
+        lines.append("")
+        lines.append("| 번호 | 가이드 제목 | 주제 | 바로가기 |")
+        lines.append("|---:|---|---|---|")
+
+    for idx, g in enumerate(guides, 1):
+        g_title = g["title_en"] if is_en else g["title"]
+        rel_file = Path(g["md_en"] if is_en else g["md_ko"]).name
+        read_lbl = "Open Guide" if is_en else "문서 읽기"
+        lines.append(
+            f"| {idx} | **{escape_md(g_title)}** | `{escape_md(g['badge'])}` | [{read_lbl}]({rel_file}) |"
+        )
+    lines.append("")
+
+    for idx, g in enumerate(guides, 1):
+        g_title = g["title_en"] if is_en else g["title"]
+        g_summary = g["summary_en"] if is_en else g["summary"]
+        highlights = g["highlights_en"] if is_en else g["highlights"]
+        rel_file = Path(g["md_en"] if is_en else g["md_ko"]).name
+        read_lbl = "Read full guide →" if is_en else "전체 가이드 자세히 읽기 →"
+
+        lines.append(f"## {idx}. {g_title}")
+        lines.append("")
+        lines.append(g_summary)
+        lines.append("")
+        for h in highlights:
+            lines.append(f"- {h}")
+        lines.append("")
+        lines.append(f"👉 [{read_lbl}]({rel_file})")
+        lines.append("")
+        src_links = []
+        for s in g.get("sources", []):
+            s_lbl = s.get("label_en", s["label"]) if is_en else s["label"]
+            src_links.append(f"[{s_lbl}]({s['url']})")
+        if src_links:
+            prefix = "**Sources:** " if is_en else "**참고 자료:** "
+            lines.append(prefix + " · ".join(src_links))
+            lines.append("")
+
+    lines.append("---")
+    lines.append("")
+    lines.append("### Browse Tool Categories" if is_en else "### 도구 카테고리 둘러보기")
+    lines.append("")
+    nav = []
+    for c in all_cats:
+        c_label = c["en_name"] if is_en else c["name"]
+        nav.append(f"[{c['icon']} {c_label}](../{c['id']}/{readme_file})")
+    lines.append(" · ".join(nav))
+    lines.append("")
+    return "\n".join(lines)
+
+
+def build_root_readme(data: dict, lang: str, guides_data: dict | None = None) -> str:
     is_en = lang == "en"
     meta = data["meta"]
     cats = data["categories"]
@@ -181,9 +273,15 @@ def build_root_readme(data: dict, lang: str) -> str:
         )
 
     lines.append("")
+    guides_badge = (
+        f"![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-{len(guides_data['guides'])}-purple?style=flat-square) "
+        if guides_data
+        else ""
+    )
     lines.append(
         f"![Total Tools](https://img.shields.io/badge/Tools-{len(tools)}-blue?style=flat-square) "
         f"![Categories](https://img.shields.io/badge/Categories-{len(cats)}-green?style=flat-square) "
+        f"{guides_badge}"
         f"![Updated](https://img.shields.io/badge/Updated-{meta['updated_at'].replace('-', '--')}-orange?style=flat-square)"
     )
     lines.append("")
@@ -243,6 +341,42 @@ def build_root_readme(data: dict, lang: str) -> str:
         link_str = f" — [{link_label}]({tr['related_url']})" if tr.get("related_url") else ""
         lines.append(f"- **{t_title}**: {t_summary}{link_str}")
     lines.append("")
+
+    # Claude Code Usage Guides section (separate from tools catalog)
+    if guides_data and guides_data.get("guides"):
+        gmeta = guides_data["meta"]
+        gcat = gmeta["category_id"]
+        if is_en:
+            lines.append(f"## {gmeta['icon']} {gmeta['title_en']}")
+            lines.append("")
+            lines.append(
+                f"> {gmeta['summary_en']}  \n"
+                f"> 👉 [**Open Full Guide Hub (`{gcat}/{readme_file}`)**]({gcat}/{readme_file}) · "
+                f"[**Interactive Web Guide Page (GitHub Pages)**]({meta['pages_url']}guides.html?lang=en)"
+            )
+            lines.append("")
+            lines.append("| # | Guide | Topic | Summary | Read |")
+            lines.append("|---:|---|---|---|---|")
+        else:
+            lines.append(f"## {gmeta['icon']} {gmeta['title']}")
+            lines.append("")
+            lines.append(
+                f"> {gmeta['summary']}  \n"
+                f"> 👉 [**전체 가이드 허브 열기 (`{gcat}/{readme_file}`)**]({gcat}/{readme_file}) · "
+                f"[**웹 가이드 페이지 열기 (GitHub Pages)**]({meta['pages_url']}guides.html?lang=ko)"
+            )
+            lines.append("")
+            lines.append("| 번호 | 가이드 제목 | 주제 | 핵심 내용 | 바로가기 |")
+            lines.append("|---:|---|---|---|---|")
+        for idx, g in enumerate(guides_data["guides"], 1):
+            g_title = g["title_en"] if is_en else g["title"]
+            g_summary = g["summary_en"] if is_en else g["summary"]
+            md_path = g["md_en"] if is_en else g["md_ko"]
+            read_lbl = "Read" if is_en else "읽기"
+            lines.append(
+                f"| {idx} | **{escape_md(g_title)}** | `{escape_md(g['badge'])}` | {escape_md(g_summary)} | [{read_lbl}]({md_path}) |"
+            )
+        lines.append("")
 
     # Category directory table
     if is_en:
@@ -339,6 +473,12 @@ def main() -> None:
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     validate_data(data)
 
+    guides_data = None
+    if GUIDES_FILE.exists():
+        guides_data = json.loads(GUIDES_FILE.read_text(encoding="utf-8"))
+        DOCS_GUIDES_FILE.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(GUIDES_FILE, DOCS_GUIDES_FILE)
+
     DOCS_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(DATA_FILE, DOCS_DATA_FILE)
 
@@ -353,12 +493,21 @@ def main() -> None:
             cat_md = build_category_readme(cat, data["categories"], by_cat[cat["id"]], data["meta"], lang)
             (cat_dir / fname).write_text(cat_md, encoding="utf-8")
 
-    for lang, fname in (("en", "README.md"), ("ko", "README.ko.md")):
-        (ROOT / fname).write_text(build_root_readme(data, lang), encoding="utf-8")
+    if guides_data:
+        gdir = ROOT / guides_data["meta"]["category_id"]
+        gdir.mkdir(parents=True, exist_ok=True)
+        for lang, fname in (("en", "README.md"), ("ko", "README.ko.md")):
+            g_md = build_guides_readme(guides_data, data["categories"], data["meta"], lang)
+            (gdir / fname).write_text(g_md, encoding="utf-8")
 
+    for lang, fname in (("en", "README.md"), ("ko", "README.ko.md")):
+        (ROOT / fname).write_text(build_root_readme(data, lang, guides_data), encoding="utf-8")
+
+    guides_count = len(guides_data["guides"]) if guides_data else 0
     print(
         f"Generated EN (README.md) & KO (README.ko.md) for root + {len(data['categories'])} categories "
-        f"and synced docs/tools.json ({len(data['tools'])} tools total)."
+        f"+ {guides_count} Claude Code guides and synced docs/tools.json & docs/guides.json "
+        f"({len(data['tools'])} tools total)."
     )
 
 

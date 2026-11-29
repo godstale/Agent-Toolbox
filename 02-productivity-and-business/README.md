@@ -6,7 +6,7 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=02-productivity-and-business) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A02-productivity-and-business)
 
-**34 tools** listed · Last updated: `2026-11-22`
+**34 tools** listed · Last updated: `2026-11-29`
 
 ## Subcategories
 

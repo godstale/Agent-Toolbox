@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Toolbox — Claude Code Usage Guides &amp; Changelog</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-hover: #263449;
+      --border: #334155;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --badge-bg: #0f172a;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --surface-hover: #f1f5f9;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --text-muted: #475569;
+        --accent: #0284c7;
+        --accent-soft: rgba(2, 132, 199, 0.10);
+        --badge-bg: #f1f5f9;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Pretendard", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      max-width: 680px;
+    }
+    .header-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .btn-link, .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .btn-link:hover, .lang-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .lang-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .meta-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+    .guide-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .guide-card {
+      padding: 22px 24px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .guide-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .guide-title {
+      margin: 0;
+      font-size: 1.22rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+    .guide-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .guide-title a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .badge {
+      flex-shrink: 0;
+      font-size: 0.76rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .guide-summary {
+      margin: 0 0 14px;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+    .highlights {
+      margin: 0 0 16px;
+      padding-left: 20px;
+    }
+    .highlights li {
+      margin-bottom: 6px;
+      font-size: 0.92rem;
+    }
+    .guide-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tag {
+      font-size: 0.78rem;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--badge-bg);
+      color: var(--text-muted);
+    }
+    .sources {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 0.84rem;
+    }
+    .sources a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .sources a:hover {
+      text-decoration: underline;
+    }
+    .read-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .read-btn:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1 id="pageTitle">📖 Claude Code Usage Guides</h1>
+        <p id="pageSubtitle" class="subtitle"></p>
+      </div>
+      <div class="header-links">
+        <button id="langEnBtn" class="lang-btn" type="button">EN</button>
+        <button id="langKoBtn" class="lang-btn" type="button">한국어</button>
+        <a id="toolsLink" class="btn-link" href="index.html">🧰 Tool Directory</a>
+        <a id="repoLink" class="btn-link" href="https://github.com/godstale/Agent-Toolbox/tree/main/08-claude-code-guides" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </header>
+
+    <div class="meta-bar">
+      <span id="metaInfo">Loading...</span>
+    </div>
+
+    <main id="guideList" class="guide-list"></main>
+  </div>
+
+  <script>
+    const REPO_BLOB = "https://github.com/godstale/Agent-Toolbox/blob/main/";
+    let guidesData = null;
+    let lang = "en";
+
+    const UI = {
+      en: {
+        docTitle: "Agent Toolbox — Claude Code Usage Guides & Changelog",
+        toolsLabel: "🧰 Tool Directory",
+        repoLabel: "GitHub Folder",
+        repoUrl: "https://github.com/godstale/Agent-Toolbox/blob/main/08-claude-code-guides/README.md",
+        meta: (n, u) => `${n} guides · Last updated: ${u} (Usage guides & updates, separate from the tool catalog)`,
+        readFull: "Read Full Guide on GitHub ↗",
+        sourcesLabel: "Sources:"
+      },
+      ko: {
+        docTitle: "Agent Toolbox — 클로드 코드 최신 사용법 & 변경사항 가이드",
+        toolsLabel: "🧰 도구 검색 카탈로그",
+        repoLabel: "GitHub 가이드 폴더",
+        repoUrl: "https://github.com/godstale/Agent-Toolbox/blob/main/08-claude-code-guides/README.ko.md",
+        meta: (n, u) => `총 ${n}개 가이드 · 최종 업데이트: ${u} (도구 목록이 아닌 Claude Code 사용법·변경사항 안내)`,
+        readFull: "GitHub에서 전체 가이드 읽기 ↗",
+        sourcesLabel: "참고 자료:"
+      }
+    };
+
+    const pageTitle = document.getElementById("pageTitle");
+    const pageSubtitle = document.getElementById("pageSubtitle");
+    const metaInfo = document.getElementById("metaInfo");
+    const guideList = document.getElementById("guideList");
+    const toolsLink = document.getElementById("toolsLink");
+    const repoLink = document.getElementById("repoLink");
+    const langEnBtn = document.getElementById("langEnBtn");
+    const langKoBtn = document.getElementById("langKoBtn");
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function detectInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get("lang");
+      if (urlLang === "en" || urlLang === "ko") return urlLang;
+      const saved = localStorage.getItem("agent_toolbox_lang");
+      if (saved === "en" || saved === "ko") return saved;
+      const nav = (navigator.language || "en").toLowerCase();
+      return nav.startsWith("ko") ? "ko" : "en";
+    }
+
+    function render() {
+      const ui = UI[lang];
+      const meta = guidesData.meta;
+      document.documentElement.lang = lang;
+      document.title = ui.docTitle;
+      pageTitle.textContent = `${meta.icon} ${lang === "en" ? meta.title_en : meta.title}`;
+      pageSubtitle.textContent = lang === "en" ? meta.summary_en : meta.summary;
+      toolsLink.textContent = ui.toolsLabel;
+      toolsLink.href = `index.html?lang=${lang}`;
+      repoLink.textContent = ui.repoLabel;
+      repoLink.href = ui.repoUrl;
+      langEnBtn.classList.toggle("active", lang === "en");
+      langKoBtn.classList.toggle("active", lang === "ko");
+      metaInfo.textContent = ui.meta(guidesData.guides.length, meta.updated_at);
+
+      guideList.innerHTML = guidesData.guides.map((g, idx) => {
+        const title = lang === "en" ? g.title_en : g.title;
+        const summary = lang === "en" ? g.summary_en : g.summary;
+        const highlights = lang === "en" ? g.highlights_en : g.highlights;
+        const mdUrl = REPO_BLOB + (lang === "en" ? g.md_en : g.md_ko);
+        const tagsHtml = (g.tags || []).map(t => `<span class="tag">#${escapeHtml(t)}</span>`).join("");
+        const sourcesHtml = (g.sources || []).map(s => {
+          const label = lang === "en" ? (s.label_en || s.label) : s.label;
+          return `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(label)} ↗</a>`;
+        }).join("");
+
+        return `
+          <article class="guide-card" id="${escapeHtml(g.id)}">
+            <div class="guide-head">
+              <h2 class="guide-title"><a href="${escapeHtml(mdUrl)}" target="_blank" rel="noopener">${idx + 1}. ${escapeHtml(title)}</a></h2>
+              <span class="badge">${escapeHtml(g.badge)}</span>
+            </div>
+            <p class="guide-summary">${escapeHtml(summary)}</p>
+            <ul class="highlights">
+              ${highlights.map(h => `<li>${escapeHtml(h)}</li>`).join("")}
+            </ul>
+            <div class="guide-footer">
+              <div class="tags">${tagsHtml}</div>
+              <a class="read-btn" href="${escapeHtml(mdUrl)}" target="_blank" rel="noopener">${escapeHtml(ui.readFull)}</a>
+            </div>
+            <div class="sources">
+              <strong>${escapeHtml(ui.sourcesLabel)}</strong>
+              ${sourcesHtml}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function setLang(nextLang) {
+      lang = nextLang;
+      localStorage.setItem("agent_toolbox_lang", lang);
+      render();
+    }
+
+    langEnBtn.addEventListener("click", () => setLang("en"));
+    langKoBtn.addEventListener("click", () => setLang("ko"));
+
+    async function init() {
+      lang = detectInitialLang();
+      const res = await fetch("guides.json");
+      guidesData = await res.json();
+      render();
+    }
+
+    init().catch(err => {
+      metaInfo.textContent = "Failed to load guides.";
+      console.error(err);
+    });
+  </script>
+</body>
+</html>

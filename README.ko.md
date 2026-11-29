@@ -7,7 +7,7 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-![Total Tools](https://img.shields.io/badge/Tools-201-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--11--22-orange?style=flat-square)
+![Total Tools](https://img.shields.io/badge/Tools-201-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-4-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--11--29-orange?style=flat-square)
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -24,6 +24,18 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 - **멀티 에이전트 병렬 실행과 워크트리 오케스트레이션**: 단일 세션 대신 Git Worktree로 작업 폴더를 분리해 Claude Code·Codex를 동시에 지휘하는 Paseo, Worktrunk, ECC, OpenRig, Harness² 같은 실행 환경이 주목받고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1163)
 - **AI 티를 없애는 디자인 시스템 & 코드형 모션그래픽**: impeccable, taste-skill, ui-ux-pro-max, hallmark처럼 디자인 품질을 높이는 스킬과 HyperFrames, Remotion, 리틱체 등 코드로 영상을 렌더링하는 워크플로우가 확산 중입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1167)
 - **게임 개발·스프라이트 제작 오픈소스 파이프라인**: pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt 등 2D 게임 리소스와 애니메이션을 에이전트로 자동 생성·정렬하는 도구 생태계가 빠르게 성장하고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1172)
+
+## 📖 클로드 코드 최신 사용법 & 변경사항 가이드
+
+> 도구 목록이 아닌, 최신 모델과 공식 문서(2026년 11월 기준) 변화에 맞춰 바뀐 Claude Code 사용법·세팅·검증·신기능 실전 안내서  
+> 👉 [**전체 가이드 허브 열기 (`08-claude-code-guides/README.ko.md`)**](08-claude-code-guides/README.ko.md) · [**웹 가이드 페이지 열기 (GitHub Pages)**](https://godstale.github.io/Agent-Toolbox/guides.html?lang=ko)
+
+| 번호 | 가이드 제목 | 주제 | 핵심 내용 | 바로가기 |
+|---:|---|---|---|---|
+| 1 | **11월 공식 문서 기준 완전히 바뀐 Claude Code 사용법** | `Best Practices` | 2026년 11월 25일 앤트로픽 공식 문서 개편 기준: 버려야 할 옛 습관 3가지(강조 문구, 구형 사고 프롬프트, 긴 CLAUDE.md), 꼭 해야 할 2가지(구체적 지시·인터뷰, 자가 검증 증거), 헤맬 때 쓰는 비상 버튼 3종(Esc, /rewind, /clear) 정리. | [읽기](08-claude-code-guides/01-official-best-practices-2026-11.ko.md) |
+| 2 | **현시점 정석 Claude Code 세팅: 자동 모드·거부 목록·샌드박스·훅 & 설정 보안** | `Setup & Security` | 앤트로픽 클로드 코드 팀(리디아 할리)이 정리한 정석 세팅 기준. 자동 모드(Auto Mode) 기본 전환 배경(사람 14% vs 분류기 89%), permissions.deny 하드 블록, /sandbox 격리, exit 2 검증 훅, 그리고 최근 보고된 .claude/settings.json 공급망 오염 대응법 정리. | [읽기](08-claude-code-guides/02-permissions-security-and-setup.ko.md) |
+| 3 | **클로드 코드 팀의 버그 검증 체계 · 코드 모드 · 모델 선택 & 고수의 프롬프트 패턴** | `Verification & Prompts` | 최근 2주간 업데이트된 실전 엔지니어링 가이드 통합: 코드 90%를 AI가 짜는 클로드 코드 팀의 verify 스킬·3종 테스트·커밋 게이트, 도구 호출을 JS로 묶는 Code Mode, Claude 4종 모델 선택 기준, 그리고 Fable 5.2 화제작 50편의 설계·비평가 루프 패턴. | [읽기](08-claude-code-guides/03-verification-and-prompt-patterns.ko.md) |
+| 4 | **Claude 프로젝트(Beta)·데스크톱 앱 활용법과 최신 신기능 7종·API 크레딧** | `New Features` | 터미널을 넘어 코디네이터 기반 클라우드 병렬 작업을 지원하는 Claude Projects(Beta)와 데스크톱 단축키·/btw 활용법, 그리고 11월 공개된 7대 신기능(미팅·화이트보드·시트·데이터·인터랙티브 커넥터·테마·어드바이저)과 Max/Ultra 월간 API 크레딧 수령 절차 정리. | [읽기](08-claude-code-guides/04-projects-desktop-and-workspace-features.ko.md) |
 
 ## 📂 분야별 카테고리 (Categories)
 
