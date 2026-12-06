@@ -6,13 +6,13 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=04-game-dev) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A04-game-dev)
 
-총 **12개** 항목 수록 · 최종 업데이트: `2026-11-29`
+총 **13개** 항목 수록 · 최종 업데이트: `2026-12-06`
 
 ## 세부 분류 목차
 
 - [픽셀 이펙트 & 스프라이트 생성](#픽셀-이펙트-스프라이트-생성) (7)
 - [게임 엔진 스킬 & 스튜디오 오케스트레이션](#게임-엔진-스킬-스튜디오-오케스트레이션) (2)
-- [무료 에셋 & 플레이어블 프로토타이핑](#무료-에셋-플레이어블-프로토타이핑) (3)
+- [무료 에셋 & 플레이어블 프로토타이핑](#무료-에셋-플레이어블-프로토타이핑) (4)
 
 ## 픽셀 이펙트 & 스프라이트 생성
 
@@ -40,6 +40,7 @@
 | **Kenney Assets** | 2D 스프라이트, 타일맵, UI, 3D 로우폴리 모델, 효과음을 CC0(퍼블릭 도메인) 무료 라이선스로 제공하는 인디게임 표준 에셋 라이브러리. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Resource/Guide` | [kenney.nl/assets](https://kenney.nl/assets) |
 | **Higgsfield Playable** | 텍스트나 참고 게임 플레이 영상을 바탕으로 실행 가능한 브라우저 게임 코드와 리소스를 함께 생성하는 프로토타이핑 서비스. ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `App` | [higgsfield.ai/playable](https://higgsfield.ai/playable) |
 | **AnyPS5** | PS5 실행 파일을 에뮬레이터 없이 Linux·Windows용으로 다시 링크하는 실험적 오픈소스 프로젝트. | `Tool/CLI` | [github.com/boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) |
+| **Quixel Megascans (Fab)** | 언리얼·게임·3D 제작에 쓰이는 초고품질 포토스캔 3D 에셋·표면·식생 라이브러리 전체(약 23,000개)를 Fab에서 무료 제공. | `Resource/Guide` | [www.fab.com/sellers/Quixel](https://www.fab.com/sellers/Quixel) |
 
 ---
 

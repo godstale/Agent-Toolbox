@@ -6,18 +6,18 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=01-coding-and-dev) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A01-coding-and-dev)
 
-총 **65개** 항목 수록 · 최종 업데이트: `2026-11-29`
+총 **71개** 항목 수록 · 최종 업데이트: `2026-12-06`
 
 ## 세부 분류 목차
 
 - [코딩 에이전트 스킬](#코딩-에이전트-스킬) (7)
 - [플랫폼·프레임워크 공식 스킬](#플랫폼프레임워크-공식-스킬) (6)
-- [멀티 에이전트 오케스트레이션 & 하네스](#멀티-에이전트-오케스트레이션-하네스) (14)
-- [코드 리뷰 · 분석 · 지식 그래프](#코드-리뷰-분석-지식-그래프) (9)
+- [멀티 에이전트 오케스트레이션 & 하네스](#멀티-에이전트-오케스트레이션-하네스) (15)
+- [코드 리뷰 · 분석 · 지식 그래프](#코드-리뷰-분석-지식-그래프) (10)
 - [브라우저 · 데스크톱 제어 & 테스트](#브라우저-데스크톱-제어-테스트) (7)
-- [터미널 · IDE · 개발 유틸리티](#터미널-ide-개발-유틸리티) (4)
+- [터미널 · IDE · 개발 유틸리티](#터미널-ide-개발-유틸리티) (7)
 - [백엔드 · DB · 인프라 개발 도구](#백엔드-db-인프라-개발-도구) (9)
-- [MCP · API · 레퍼런스 모음](#mcp-api-레퍼런스-모음) (5)
+- [MCP · API · 레퍼런스 모음](#mcp-api-레퍼런스-모음) (6)
 - [시스템 · 컴파일러 · 핵심 라이브러리](#시스템-컴파일러-핵심-라이브러리) (4)
 
 ## 코딩 에이전트 스킬
@@ -61,6 +61,7 @@
 | **OpenMausBot** | 메신저 스타일 화면에서 Claude, Codex 등 로컬 코딩 에이전트를 권한 제어와 함께 운영하는 오픈소스 데스크톱 앱. | `App` | [github.com/milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) |
 | **Nodeterm** | 여러 AI 에이전트 터미널을 무한 캔버스 위에 노드 형태로 띄워두고 상태를 한눈에 모니터링하는 앱. ([심층 가이드](https://godstale.mycafe24.com/?p=848)) | `App` | [github.com/eneskirca/nodeterm](https://github.com/eneskirca/nodeterm) |
 | **Hermes Agent** | Nous Research의 오픈소스 로컬 AI 에이전트 및 봇 모드 실행 프레임워크. ([심층 가이드](https://godstale.mycafe24.com/?p=804)) | `Framework/Harness` | [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) |
+| **LoopForge** | 텐센트가 공개한 AI 에이전트 팀 협업·위임 워크스페이스. 여러 에이전트에게 팀 단위 작업을 체계적으로 맡기고 관리. | `Framework/Harness` | [github.com/Tencent/LoopForge](https://github.com/Tencent/LoopForge) |
 
 ## 코드 리뷰 · 분석 · 지식 그래프
 
@@ -70,11 +71,12 @@
 | **Trail-code (구 Graft)** | 로컬에서 함수 호출 지도를 만들어 프롬프트마다 관련 파일 위치를 붙이고 수정 영향 범위(blast radius)를 알려주는 컨텍스트 레이어. | `Tool/CLI` | [github.com/trailhq/trail-code](https://github.com/trailhq/trail-code) |
 | **code-review-graph** | 저장소를 의존성 그래프로 구성해 AI가 리뷰에 꼭 필요한 파일만 읽도록 돕는 도구. | `Tool/CLI` | [github.com/tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) |
 | **open-code-review** | 알리바바 사내 코드 리뷰 경험을 바탕으로 규칙 매칭은 결정적으로, 맥락 판단은 LLM으로 분리한 코드 리뷰 도구. | `Tool/CLI` | [github.com/alibaba/open-code-review](https://github.com/alibaba/open-code-review) |
-| **plannotator** | 에이전트가 세운 작업 계획과 코드 변경 사항을 브라우저에서 댓글로 검토해 한 번에 피드백을 돌려보내는 도구. ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | [github.com/backnotprop/plannotator](https://github.com/backnotprop/plannotator) |
+| **plannotator** | 에이전트가 세운 작업 계획과 코드 변경 사항을 브라우저에서 댓글로 검토해 한 번에 피드백을 돌려보내고, 받은편지함(Inbox)으로 여러 에이전트의 질문·검토 요청을 모아 처리하는 도구. ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | [github.com/backnotprop/plannotator](https://github.com/backnotprop/plannotator) |
 | **Understand-Anything** | 대규모 코드베이스를 멀티 에이전트와 Tree-sitter로 탐색해 지식 그래프와 웹 대시보드로 시각화하는 플러그인. ([심층 가이드](https://godstale.mycafe24.com/?p=801)) | `Skill` | [github.com/Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) |
 | **Graphify** | 코드·문서·PDF를 로컬 Tree-sitter 기반 지식 그래프로 매핑해 에이전트 탐색 비용을 줄여주는 CLI 및 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=801)) | `Tool/CLI` | [github.com/Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
 | **Archify** | 코드베이스나 시스템 설명을 분석해 아키텍처 다이어그램으로 자동 변환하는 도구. | `Tool/CLI` | [github.com/archify-ai/archify](https://github.com/archify-ai/archify) |
 | **NVIDIA SkillEvaluator** | AI 에이전트 스킬(SKILL.md)의 스키마·보안·실제 성능 향상 효과를 다단계로 검증하는 NVIDIA 오픈소스 평가 프레임워크. ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `Framework/Harness` | [github.com/NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) |
+| **Gortex** | Tree-sitter(257개 언어)로 코드베이스를 로컬 지식 그래프로 인덱싱해 AI 에이전트의 탐색 성능과 토큰 효율을 높이는 Go 기반 MCP 엔진. | `MCP` | [github.com/zzet/gortex](https://github.com/zzet/gortex) |
 
 ## 브라우저 · 데스크톱 제어 & 테스트
 
@@ -96,6 +98,9 @@
 | **JetBrains Thinkrail** | JetBrains 인큐베이터에서 공개한 가벼운 데스크톱 AI 코딩 도구 (오픈소스 코딩 에이전트 pi 내장). | `App` | [github.com/JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) |
 | **Open Interpreter** | 로컬 및 오픈 모델이 터미널에서 직접 코드를 실행해 작업을 처리하도록 돕는 오픈소스 코딩 에이전트. | `Tool/CLI` | [github.com/OpenInterpreter/open-interpr...](https://github.com/OpenInterpreter/open-interpreter) |
 | **Ghostty** | GPU 가속과 네이티브 UI를 지원하는 빠르고 가벼운 macOS·Linux용 터미널 에뮬레이터. | `App` | [github.com/ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) |
+| **fast-anything** | 기존 프로젝트에서 성능 병목이 되는 필요한 부분만 선별해 Rust로 변환·가속해 주는 도구. | `Tool/CLI` | [github.com/EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) |
+| **rust-anything** | 기존 앱(TS·Python·Go 등)을 Rust로 단계적 마이그레이션하면서 입출력 동작 동등성까지 자동 검증해 주는 CLI·에이전트 스킬. | `Skill` | [github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) |
+| **AppStoreCompliance** | 애플 App Store·구글 Play 제출 전 120여 종 심사 거절 원인과 개인정보·규제 준수 여부를 사전 점검해 주는 도구·플레이북. | `Tool/CLI` | [github.com/mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) |
 
 ## 백엔드 · DB · 인프라 개발 도구
 
@@ -120,6 +125,7 @@
 | **public-apis** | 개발자와 에이전트 프로젝트에 활용할 수 있는 무료 공개 API를 카테고리별로 모아둔 대표 북마크 저장소. | `Resource/Guide` | [github.com/public-apis/public-apis](https://github.com/public-apis/public-apis) |
 | **claude-quickstarts** | Claude API와 에이전트 기반 프로젝트를 빠르게 시작할 수 있도록 Anthropic이 제공하는 공식 템플릿 모음. | `Resource/Guide` | [github.com/anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) |
 | **claude-code-tips** | 깃허브에서 화제가 된 Claude Code 실전 활용 팁과 워크플로우 노하우를 정리한 가이드. | `Resource/Guide` | [github.com/ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips) |
+| **AG-UI** | AI 에이전트를 웹이나 앱 프론트엔드 화면에 연결하는 오픈 표준 프로토콜. MCP·A2A 규격과 함께 활용. | `Framework/Harness` | [github.com/ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
 
 ## 시스템 · 컴파일러 · 핵심 라이브러리
 

@@ -6,14 +6,14 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=03-media-and-creative) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A03-media-and-creative)
 
-**44 tools** listed · Last updated: `2026-11-29`
+**54 tools** listed · Last updated: `2026-12-06`
 
 ## Subcategories
 
-- [Video Production, Editing & Motion Graphics](#video-production-editing-motion-graphics) (15)
-- [Voice (TTS/STT), Audio & Music](#voice-ttsstt-audio-music) (6)
-- [Image, 3D, CAD & Web Graphics](#image-3d-cad-web-graphics) (13)
-- [UI/UX Design Skills & Anti-Slop](#uiux-design-skills-anti-slop) (10)
+- [Video Production, Editing & Motion Graphics](#video-production-editing-motion-graphics) (18)
+- [Voice (TTS/STT), Audio & Music](#voice-ttsstt-audio-music) (8)
+- [Image, 3D, CAD & Web Graphics](#image-3d-cad-web-graphics) (17)
+- [UI/UX Design Skills & Anti-Slop](#uiux-design-skills-anti-slop) (11)
 
 ## Video Production, Editing & Motion Graphics
 
@@ -34,6 +34,9 @@
 | **Skillry Motion Graphics Reference** | Reference gallery displaying Opus 5.5 code-rendered AI videos alongside their prompts. | `Resource/Guide` | [skillry.dev/ai-videos/opus-5-5](https://skillry.dev/ai-videos/opus-5-5) |
 | **Prompt Motion** | Collection of prompt patterns and visual references for code-driven AI motion graphics. | `Resource/Guide` | [prompt-motion.com](https://prompt-motion.com/) |
 | **REATIC Font** | Free commercial Korean display font family (9 styles) built specifically for bold titles and motion-graphic stretch effects. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1167)) | `Resource/Guide` | [noonnu.cc](https://noonnu.cc/) |
+| **ffmpeg-skill** | Local FFmpeg agent skill and MCP server exposing 42 video-editing tools (cutting, subtitles, reframing, loudness) with zero cloud or API keys. | `Skill` | [github.com/kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
+| **video-shotcraft** | Agent skill for Claude Code and Codex packing 150+ promo-video recipes to capture product sites and render beat-synced Remotion promo videos. | `Skill` | [github.com/vincentwei1021/video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) |
+| **DriveBlox** | Driving video diffusion model that converts driving scenes into code-defined blocks worlds with instance-level memory for consistent rollouts. | `Model` | [minseop-kwak.github.io/DriveBlox](https://minseop-kwak.github.io/DriveBlox/) |
 
 ## Voice (TTS/STT), Audio & Music
 
@@ -45,6 +48,8 @@
 | **ACE-Step** | Open-source AI music composition model available on GitHub and Hugging Face. | `Model` | [github.com/ace-step/ACE-Step](https://github.com/ace-step/ACE-Step) |
 | **Suno** | Popular AI music generation service producing full songs with vocals from lyrics and style prompts. | `App` | [suno.com](https://suno.com/) |
 | **Deepgram Nova-3 / ElevenLabs / Cartesia Sonic** | Commercial voice APIs for ultra-fast STT (Deepgram Nova-3), expressive TTS (ElevenLabs v3), and real-time voice (Cartesia Sonic). | `App` | [deepgram.com](https://deepgram.com/) |
+| **Gemini 4 Live & Live Translate** | Google's ultra-low-latency multimodal live voice/video conversation and real-time speech translation models covering 70+ languages. | `Model` | [blog.google/innovation-and-ai/models-an...](https://blog.google/innovation-and-ai/models-and-research/gemini-models/) |
+| **ByteDance Seed TTS 3.0** | ByteDance/BytePlus TTS model supporting 100+ languages and 80+ inline audio delivery tags to direct vocal acting, tone, and emotion. | `Model` | [docs.byteplus.com/en/docs/byteplus-voice](https://docs.byteplus.com/en/docs/byteplus-voice) |
 
 ## Image, 3D, CAD & Web Graphics
 
@@ -63,6 +68,10 @@
 | **Three.js** | Standard JavaScript library for building WebGL and WebGPU 3D scenes in the browser. | `Library` | [github.com/mrdoob/three.js](https://github.com/mrdoob/three.js) |
 | **Anime.js** | Lightweight MIT-licensed JavaScript library for 2D, SVG, and CSS web animations. | `Library` | [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) |
 | **react-force-graph** | React library for interactive 2D, 3D, and VR node-edge graph visualization. | `Library` | [github.com/vasturiano/react-force-graph](https://github.com/vasturiano/react-force-graph) |
+| **Baidu Unlimited-SVG** | Open-source model by Baidu that reconstructs raster images into clean, scalable vector SVG files. | `Model` | [unlimited-svg.github.io](https://unlimited-svg.github.io/) |
+| **ArtReveal** | 3D generation model creating articulated furniture assets with interactive doors and drawers that actually open and close. | `Model` | [learnsyslab.github.io/artreveal](https://learnsyslab.github.io/artreveal/) |
+| **SAFE-Hair** | Strand-level 3D hair reconstruction model generating detailed individual hair strands from portrait photographs. | `Model` | [safe-hair.github.io](https://safe-hair.github.io/) |
+| **GaussianDiT** | 3D scene generation model combining Gaussian Splatting and Diffusion Transformers to synthesize complete 3D rooms. | `Model` | [gaussiandit.github.io](https://gaussiandit.github.io/) |
 
 ## UI/UX Design Skills & Anti-Slop
 
@@ -78,6 +87,7 @@
 | **diagram-design** | Claude Code skill generating 27 types of clean, self-contained HTML architecture and concept diagrams. | `Skill` | [github.com/cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) |
 | **kill-ai-slop** | Post-processing design skill focused on stripping generic AI visual clichés from generated interfaces. | `Skill` | [github.com/yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) |
 | **im-not-ai / humanizer** | Writing polish skill that removes mechanical AI phrasing and translation-like patterns for natural prose. | `Skill` | [github.com/blader/humanizer](https://github.com/blader/humanizer) |
+| **VoltAgent/awesome-design-md** | Curated repository documenting design systems and visual guidelines from well-known products as agent-readable DESIGN.md files. | `Resource/Guide` | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
 
 ---
 

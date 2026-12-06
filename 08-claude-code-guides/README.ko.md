@@ -2,11 +2,11 @@
 
 # 📖 클로드 코드 최신 사용법 & 변경사항 가이드 (Claude Code Usage Guides & Changelog Handbook)
 
-> 도구 목록이 아닌, 최신 모델과 공식 문서(2026년 11월 기준) 변화에 맞춰 바뀐 Claude Code 사용법·세팅·검증·신기능 실전 안내서
+> 도구 목록이 아닌, 최신 모델과 공식 문서(2026년 11~12월 기준) 변화에 맞춰 바뀐 Claude Code 사용법·세팅·검증·신기능·Opus 5.5 프롬프트 실전 안내서
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🌐 웹 가이드 페이지](https://godstale.github.io/Agent-Toolbox/guides.html?lang=ko) · [🧰 도구 실시간 검색](https://godstale.github.io/Agent-Toolbox/?lang=ko)
 
-총 **4개** 가이드 수록 · 최종 업데이트: `2026-11-29`
+총 **5개** 가이드 수록 · 최종 업데이트: `2026-12-06`
 
 ## 가이드 목차
 
@@ -16,6 +16,7 @@
 | 2 | **현시점 정석 Claude Code 세팅: 자동 모드·거부 목록·샌드박스·훅 & 설정 보안** | `Setup & Security` | [문서 읽기](02-permissions-security-and-setup.ko.md) |
 | 3 | **클로드 코드 팀의 버그 검증 체계 · 코드 모드 · 모델 선택 & 고수의 프롬프트 패턴** | `Verification & Prompts` | [문서 읽기](03-verification-and-prompt-patterns.ko.md) |
 | 4 | **Claude 프로젝트(Beta)·데스크톱 앱 활용법과 최신 신기능 7종·API 크레딧** | `New Features` | [문서 읽기](04-projects-desktop-and-workspace-features.ko.md) |
+| 5 | **Anthropic Opus 5.5 프롬프트 작성 12계명 & 실전 운용 지침** | `Opus 5.5 Prompting` | [문서 읽기](05-opus-5-5-prompting-12-commandments.ko.md) |
 
 ## 1. 11월 공식 문서 기준 완전히 바뀐 Claude Code 사용법
 
@@ -76,6 +77,18 @@
 👉 [전체 가이드 자세히 읽기 →](04-projects-desktop-and-workspace-features.ko.md)
 
 **참고 자료:** [블로그 심층 정리: Claude 프로젝트(Beta)·데스크톱 기능 정리 (Post #1175)](https://godstale.mycafe24.com/?p=1175) · [블로그 심층 정리: 앤트로픽 클로드 핵심 신기능 7종 (Post #1177)](https://godstale.mycafe24.com/?p=1177) · [블로그 심층 정리: 클로드 10대 기능 & API 크레딧 (Post #1178)](https://godstale.mycafe24.com/?p=1178)
+
+## 5. Anthropic Opus 5.5 프롬프트 작성 12계명 & 실전 운용 지침
+
+Anthropic이 공개한 Opus 5.5 프롬프트 12계명 총정리: medium effort 기본값·세션 중 변경(캐시 유지), AGENTS.md 지원, 장시간 대화 재참조 방지, 자가 체크리스트로 중단 방지, 시간 예산 지정, 디자인 시스템 & PIL/OpenCV Zoom·Crop 토큰 절감 팁.
+
+- Effort 운용: medium으로 시작하고 작업 난이도에 따라 대화 도중 변경 가능(프롬프트 캐시 유지), Opus에게 직접 effort 테스트 요청 가능
+- AGENTS.md 지원 & 추론 추출 차단: Claude Code에서 AGENTS.md 사용 가능, 증류 방지를 위해 추론 원문 추출(reasoning extraction)은 차단됨
+- 장시간 대화·초장기 작업 안정화: '별도 지시 없으면 이전 답변은 완료로 간주' 지침으로 짧은 질문 늘어짐 방지, 자가 체크리스트로 중간 멈춤 방지
+- 시간 예산(Time Budget) & 속도 단축: 작업 시간 제한을 주면 속도를 자동 조절하며, '시간이 중요하다'고 명시하면 완료 시간 단축
+- UI & 시각 자료 최적화: 디자인 시스템 제공으로 템플릿 UI 탈피, 차트·스크린샷 작업에 PIL/OpenCV Zoom·Crop 툴 제공으로 토큰 대폭 절감
+
+👉 [전체 가이드 자세히 읽기 →](05-opus-5-5-prompting-12-commandments.ko.md)
 
 ---
 

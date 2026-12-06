@@ -2,11 +2,11 @@
 
 # 📖 Claude Code Usage Guides & Changelog Handbook
 
-> Practical usage guides and workflow updates for Claude Code based on Anthropic's latest official documentation (Nov 2026), team talks, and recent feature releases.
+> Practical usage guides and workflow updates for Claude Code based on Anthropic's latest official documentation (Nov–Dec 2026), Opus 5.5 prompting guidelines, team talks, and recent feature releases.
 
 [🏠 Back to Home](../README.md) · [🌐 Interactive Web Guide Page](https://godstale.github.io/Agent-Toolbox/guides.html?lang=en) · [🧰 Tool Search](https://godstale.github.io/Agent-Toolbox/?lang=en)
 
-**4 guides** · Last updated: `2026-11-29`
+**5 guides** · Last updated: `2026-12-06`
 
 ## Guide Index
 
@@ -16,6 +16,7 @@
 | 2 | **Modern Claude Code Setup: Auto Mode, Deny Lists, Sandbox, Hooks & Security** | `Setup & Security` | [Open Guide](02-permissions-security-and-setup.md) |
 | 3 | **Verification Pipeline, Code Mode, Model Selection & Expert Prompt Patterns** | `Verification & Prompts` | [Open Guide](03-verification-and-prompt-patterns.md) |
 | 4 | **Claude Projects (Beta), Desktop Tips, 7 New Features & API Credits** | `New Features` | [Open Guide](04-projects-desktop-and-workspace-features.md) |
+| 5 | **Anthropic Opus 5.5 Prompting: 12 Official Commandments** | `Opus 5.5 Prompting` | [Open Guide](05-opus-5-5-prompting-12-commandments.md) |
 
 ## 1. Updated Claude Code Best Practices (Nov 2026 Official Docs)
 
@@ -76,6 +77,18 @@ Guide to coordinator-driven Claude Projects (Beta), Desktop app productivity tip
 👉 [Read full guide →](04-projects-desktop-and-workspace-features.md)
 
 **Sources:** [Companion Post (KR): Claude Projects (Beta) & Desktop Tips (#1175)](https://godstale.mycafe24.com/?p=1175) · [Companion Post (KR): 7 New Anthropic Claude Features (#1177)](https://godstale.mycafe24.com/?p=1177) · [Companion Post (KR): Top 10 Claude Updates & API Credits (#1178)](https://godstale.mycafe24.com/?p=1178)
+
+## 5. Anthropic Opus 5.5 Prompting: 12 Official Commandments
+
+Summary of Anthropic's 12 Commandments for Opus 5.5 prompting: starting at medium effort with cache-preserving mid-session switching, AGENTS.md support, preventing sluggish long-thread follow-ups, self-managed checklists, time budgets, design systems, and PIL/OpenCV zoom/crop tooling.
+
+- Effort management: Start with medium, switch mid-conversation with prompt cache preserved, and let Opus test optimal effort levels
+- AGENTS.md & anti-distillation: Claude Code supports AGENTS.md; raw reasoning extraction is blocked to prevent distillation
+- Long-session stability: Instruct Opus to treat prior answers as completed unless asked, and use self-managed checklists to prevent mid-task stalls
+- Time budgets & pacing: Specify a time budget for adaptive pacing, or state that time is important to shorten completion time
+- UI & visual efficiency: Supply a design system to avoid generic templates, and pair charts/screenshots with PIL/OpenCV zoom/crop tools to save tokens
+
+👉 [Read full guide →](05-opus-5-5-prompting-12-commandments.md)
 
 ---
 

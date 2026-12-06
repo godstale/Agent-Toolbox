@@ -273,12 +273,18 @@ def build_root_readme(data: dict, lang: str, guides_data: dict | None = None) ->
         )
 
     lines.append("")
+    version_badge = (
+        f"[![Version](https://img.shields.io/badge/Version-v{meta['version']}-brightgreen?style=flat-square)](CHANGELOG.md) "
+        if meta.get("version")
+        else ""
+    )
     guides_badge = (
         f"![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-{len(guides_data['guides'])}-purple?style=flat-square) "
         if guides_data
         else ""
     )
     lines.append(
+        f"{version_badge}"
         f"![Total Tools](https://img.shields.io/badge/Tools-{len(tools)}-blue?style=flat-square) "
         f"![Categories](https://img.shields.io/badge/Categories-{len(cats)}-green?style=flat-square) "
         f"{guides_badge}"
@@ -453,6 +459,7 @@ def build_root_readme(data: dict, lang: str, guides_data: dict | None = None) ->
             f"- **Companion Blog Hub (Korean):** [AI Skills, Tools & Apps Hub (hellollama)]({meta['hub_post_url']}) — "
             "In-depth guides, benchmarks, and setup walkthroughs synchronized with this repository."
         )
+        lines.append("- **Changelog:** [`CHANGELOG.md`](CHANGELOG.md) — Release notes and version history.")
         lines.append("- **Single Source of Truth:** [`data/tools.json`](data/tools.json) (`name`, `description`, `description_en`, `url`)")
         lines.append("- **Auto-generation:** Run `python scripts/build_docs.py` to regenerate all English (`README.md`) and Korean (`README.ko.md`) pages plus `docs/tools.json`.")
     else:
@@ -462,6 +469,7 @@ def build_root_readme(data: dict, lang: str, guides_data: dict | None = None) ->
             f"- **블로그 허브 포스트:** [AI 스킬·도구·앱 총정리 허브 (hellollama)]({meta['hub_post_url']}) — "
             "도구별 심층 분석, 비교표, 실전 세팅 가이드는 워드프레스 블로그와 함께 동기화되어 관리됩니다."
         )
+        lines.append("- **변경 이력 (Changelog):** [`CHANGELOG.md`](CHANGELOG.md) — 버전별 업데이트 내역.")
         lines.append("- **단일 데이터 소스:** [`data/tools.json`](data/tools.json) (`name`, `description`, `url` 필수 구조)")
         lines.append("- **문서 자동 생성:** `python scripts/build_docs.py` 실행 시 영문(`README.md`)·한글(`README.ko.md`) 문서와 웹 검색 데이터(`docs/tools.json`)가 일괄 갱신됩니다.")
     lines.append("")

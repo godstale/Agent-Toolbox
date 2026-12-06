@@ -4,9 +4,9 @@
     "icon": "📖",
     "title": "클로드 코드 최신 사용법 & 변경사항 가이드",
     "title_en": "Claude Code Usage Guides & Changelog Handbook",
-    "summary": "도구 목록이 아닌, 최신 모델과 공식 문서(2026년 11월 기준) 변화에 맞춰 바뀐 Claude Code 사용법·세팅·검증·신기능 실전 안내서",
-    "summary_en": "Practical usage guides and workflow updates for Claude Code based on Anthropic's latest official documentation (Nov 2026), team talks, and recent feature releases.",
-    "updated_at": "2026-11-29"
+    "summary": "도구 목록이 아닌, 최신 모델과 공식 문서(2026년 11~12월 기준) 변화에 맞춰 바뀐 Claude Code 사용법·세팅·검증·신기능·Opus 5.5 프롬프트 실전 안내서",
+    "summary_en": "Practical usage guides and workflow updates for Claude Code based on Anthropic's latest official documentation (Nov–Dec 2026), Opus 5.5 prompting guidelines, team talks, and recent feature releases.",
+    "updated_at": "2026-12-06"
   },
   "guides": [
     {
@@ -202,6 +202,33 @@
         "4 collaboration tools: Claude Meetings (live call participation), Whiteboards, Sheets, and Claude Data (GA with Certified queries)",
         "3 extensions & optimizations: Interactive Connectors (MCP Apps UI), Claude Themes ($.theme.set Mods API), and Advisor (/advisor Sonnet execution + Opus advice)",
         "Max ($100) / Ultra ($200) monthly API credits: Must manually link your Console org in Settings > Billing (expires monthly, no rollover)"
+      ]
+    },
+    {
+      "id": "05-opus-5-5-prompting-12-commandments",
+      "badge": "Opus 5.5 Prompting",
+      "updated_at": "2026-12-06",
+      "title": "Anthropic Opus 5.5 프롬프트 작성 12계명 & 실전 운용 지침",
+      "title_en": "Anthropic Opus 5.5 Prompting: 12 Official Commandments",
+      "summary": "Anthropic이 공개한 Opus 5.5 프롬프트 12계명 총정리: medium effort 기본값·세션 중 변경(캐시 유지), AGENTS.md 지원, 장시간 대화 재참조 방지, 자가 체크리스트로 중단 방지, 시간 예산 지정, 디자인 시스템 & PIL/OpenCV Zoom·Crop 토큰 절감 팁.",
+      "summary_en": "Summary of Anthropic's 12 Commandments for Opus 5.5 prompting: starting at medium effort with cache-preserving mid-session switching, AGENTS.md support, preventing sluggish long-thread follow-ups, self-managed checklists, time budgets, design systems, and PIL/OpenCV zoom/crop tooling.",
+      "tags": ["Opus 5.5", "Prompting", "Effort Level", "AGENTS.md", "Time Budget", "Checklist", "Design System"],
+      "md_en": "08-claude-code-guides/05-opus-5-5-prompting-12-commandments.md",
+      "md_ko": "08-claude-code-guides/05-opus-5-5-prompting-12-commandments.ko.md",
+      "sources": [],
+      "highlights": [
+        "Effort 운용: medium으로 시작하고 작업 난이도에 따라 대화 도중 변경 가능(프롬프트 캐시 유지), Opus에게 직접 effort 테스트 요청 가능",
+        "AGENTS.md 지원 & 추론 추출 차단: Claude Code에서 AGENTS.md 사용 가능, 증류 방지를 위해 추론 원문 추출(reasoning extraction)은 차단됨",
+        "장시간 대화·초장기 작업 안정화: '별도 지시 없으면 이전 답변은 완료로 간주' 지침으로 짧은 질문 늘어짐 방지, 자가 체크리스트로 중간 멈춤 방지",
+        "시간 예산(Time Budget) & 속도 단축: 작업 시간 제한을 주면 속도를 자동 조절하며, '시간이 중요하다'고 명시하면 완료 시간 단축",
+        "UI & 시각 자료 최적화: 디자인 시스템 제공으로 템플릿 UI 탈피, 차트·스크린샷 작업에 PIL/OpenCV Zoom·Crop 툴 제공으로 토큰 대폭 절감"
+      ],
+      "highlights_en": [
+        "Effort management: Start with medium, switch mid-conversation with prompt cache preserved, and let Opus test optimal effort levels",
+        "AGENTS.md & anti-distillation: Claude Code supports AGENTS.md; raw reasoning extraction is blocked to prevent distillation",
+        "Long-session stability: Instruct Opus to treat prior answers as completed unless asked, and use self-managed checklists to prevent mid-task stalls",
+        "Time budgets & pacing: Specify a time budget for adaptive pacing, or state that time is important to shorten completion time",
+        "UI & visual efficiency: Supply a design system to avoid generic templates, and pair charts/screenshots with PIL/OpenCV zoom/crop tools to save tokens"
       ]
     }
   ]

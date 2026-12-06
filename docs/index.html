@@ -321,7 +321,7 @@
         allCats: (n) => `All (${n})`,
         typeLabel: "Type: ",
         allTypes: "All Types",
-        count: (f, t, u) => `Showing ${f} of ${t} tools (Updated: ${u})`,
+        count: (f, t, u, v) => `Showing ${f} of ${t} tools (${v ? `v${v} · ` : ""}Updated: ${u})`,
         empty: "No matching tools found. Try a different keyword.",
         guide: "Guide (KR) ↗",
         open: "Open ↗"
@@ -337,7 +337,7 @@
         allCats: (n) => `전체 (${n})`,
         typeLabel: "유형: ",
         allTypes: "전체 유형",
-        count: (f, t, u) => `검색 결과: ${f}개 / 전체 ${t}개 (업데이트: ${u})`,
+        count: (f, t, u, v) => `검색 결과: ${f}개 / 전체 ${t}개 (${v ? `v${v} · ` : ""}업데이트: ${u})`,
         empty: "조건에 맞는 도구를 찾지 못했습니다. 다른 키워드로 검색해 보세요.",
         guide: "가이드 ↗",
         open: "열기 ↗"
@@ -450,7 +450,7 @@
         return terms.every(term => haystack.includes(term));
       });
 
-      resultCount.textContent = ui.count(filtered.length, allData.tools.length, allData.meta.updated_at);
+      resultCount.textContent = ui.count(filtered.length, allData.tools.length, allData.meta.updated_at, allData.meta.version);
 
       if (filtered.length === 0) {
         grid.innerHTML = `<div class="empty">${escapeHtml(ui.empty)}</div>`;

@@ -6,12 +6,12 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=06-local-ai-and-infra) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A06-local-ai-and-infra)
 
-**22 tools** listed · Last updated: `2026-11-29`
+**25 tools** listed · Last updated: `2026-12-06`
 
 ## Subcategories
 
-- [Local LLM Inference & Fine-Tuning Engines](#local-llm-inference-fine-tuning-engines) (8)
-- [LLM Gateways & Ultra-Light Edge Models](#llm-gateways-ultra-light-edge-models) (3)
+- [Local LLM Inference & Fine-Tuning Engines](#local-llm-inference-fine-tuning-engines) (9)
+- [LLM Gateways & Ultra-Light Edge Models](#llm-gateways-ultra-light-edge-models) (5)
 - [Document Parsing & OCR](#document-parsing-ocr) (4)
 - [Agent Sandboxes & OS Utilities](#agent-sandboxes-os-utilities) (7)
 
@@ -27,6 +27,7 @@
 | **FreeToken** | Fast local inference engine keeping hot weights on GPU so 8GB NVIDIA Linux laptops can run large local coding models. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | [github.com/FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) |
 | **Unsloth** | Open-source fine-tuning library accelerating local LLM training while cutting GPU memory usage. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=848)) | `Library` | [github.com/unslothai/unsloth](https://github.com/unslothai/unsloth) |
 | **Open WebUI** | Self-hosted ChatGPT-style web interface for local and API models with real-time voice conversation support. | `App` | [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) |
+| **ggml** | Foundational C/C++ tensor library for machine learning and quantization that powers llama.cpp and local LLM runtimes. | `Library` | [github.com/ggml-org/ggml](https://github.com/ggml-org/ggml) |
 
 ## LLM Gateways & Ultra-Light Edge Models
 
@@ -35,6 +36,8 @@
 | **OmniRoute** | MIT-licensed open-source LLM gateway routing hundreds of models behind a single unified API endpoint. | `Tool/CLI` | [github.com/cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) |
 | **freellmapi** | Community directory cataloging 34 free-tier LLM providers and 600+ endpoints for personal experimentation. | `Resource/Guide` | [github.com/tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) |
 | **Cactus Compute (Needle & Mirage)** | Ultra-light edge AI suite featuring a 14MB tool-calling model (Needle) and a 22MB single-pass vision/OCR model (Mirage). | `Model` | [github.com/cactus-compute/cactus](https://github.com/cactus-compute/cactus) |
+| **Magpie (yetone/magpie)** | Open-source local gateway pooling multiple AI coding subscriptions (Claude, ChatGPT, Copilot, etc.) with automatic quota fallback. | `Tool/CLI` | [github.com/yetone/magpie](https://github.com/yetone/magpie) |
+| **SubQ Savant** | Ultra-long-context AI model capable of reading and reasoning over up to 4 million tokens in a single pass. | `Model` | [subq.ai/introducing-subq-savant](https://subq.ai/introducing-subq-savant) |
 
 ## Document Parsing & OCR
 

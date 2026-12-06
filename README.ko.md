@@ -7,7 +7,7 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-![Total Tools](https://img.shields.io/badge/Tools-201-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-4-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--11--29-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-224-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--06-orange?style=flat-square)
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -27,7 +27,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 ## 📖 클로드 코드 최신 사용법 & 변경사항 가이드
 
-> 도구 목록이 아닌, 최신 모델과 공식 문서(2026년 11월 기준) 변화에 맞춰 바뀐 Claude Code 사용법·세팅·검증·신기능 실전 안내서  
+> 도구 목록이 아닌, 최신 모델과 공식 문서(2026년 11~12월 기준) 변화에 맞춰 바뀐 Claude Code 사용법·세팅·검증·신기능·Opus 5.5 프롬프트 실전 안내서  
 > 👉 [**전체 가이드 허브 열기 (`08-claude-code-guides/README.ko.md`)**](08-claude-code-guides/README.ko.md) · [**웹 가이드 페이지 열기 (GitHub Pages)**](https://godstale.github.io/Agent-Toolbox/guides.html?lang=ko)
 
 | 번호 | 가이드 제목 | 주제 | 핵심 내용 | 바로가기 |
@@ -36,17 +36,18 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | 2 | **현시점 정석 Claude Code 세팅: 자동 모드·거부 목록·샌드박스·훅 & 설정 보안** | `Setup & Security` | 앤트로픽 클로드 코드 팀(리디아 할리)이 정리한 정석 세팅 기준. 자동 모드(Auto Mode) 기본 전환 배경(사람 14% vs 분류기 89%), permissions.deny 하드 블록, /sandbox 격리, exit 2 검증 훅, 그리고 최근 보고된 .claude/settings.json 공급망 오염 대응법 정리. | [읽기](08-claude-code-guides/02-permissions-security-and-setup.ko.md) |
 | 3 | **클로드 코드 팀의 버그 검증 체계 · 코드 모드 · 모델 선택 & 고수의 프롬프트 패턴** | `Verification & Prompts` | 최근 2주간 업데이트된 실전 엔지니어링 가이드 통합: 코드 90%를 AI가 짜는 클로드 코드 팀의 verify 스킬·3종 테스트·커밋 게이트, 도구 호출을 JS로 묶는 Code Mode, Claude 4종 모델 선택 기준, 그리고 Fable 5.2 화제작 50편의 설계·비평가 루프 패턴. | [읽기](08-claude-code-guides/03-verification-and-prompt-patterns.ko.md) |
 | 4 | **Claude 프로젝트(Beta)·데스크톱 앱 활용법과 최신 신기능 7종·API 크레딧** | `New Features` | 터미널을 넘어 코디네이터 기반 클라우드 병렬 작업을 지원하는 Claude Projects(Beta)와 데스크톱 단축키·/btw 활용법, 그리고 11월 공개된 7대 신기능(미팅·화이트보드·시트·데이터·인터랙티브 커넥터·테마·어드바이저)과 Max/Ultra 월간 API 크레딧 수령 절차 정리. | [읽기](08-claude-code-guides/04-projects-desktop-and-workspace-features.ko.md) |
+| 5 | **Anthropic Opus 5.5 프롬프트 작성 12계명 & 실전 운용 지침** | `Opus 5.5 Prompting` | Anthropic이 공개한 Opus 5.5 프롬프트 12계명 총정리: medium effort 기본값·세션 중 변경(캐시 유지), AGENTS.md 지원, 장시간 대화 재참조 방지, 자가 체크리스트로 중단 방지, 시간 예산 지정, 디자인 시스템 & PIL/OpenCV Zoom·Crop 토큰 절감 팁. | [읽기](08-claude-code-guides/05-opus-5-5-prompting-12-commandments.ko.md) |
 
 ## 📂 분야별 카테고리 (Categories)
 
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
-| 💻 **IT · 코딩 & 개발 워크플로우** | 65개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
-| ⚡ **생산성 · 협업 & 비즈니스** | 34개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
-| 🎨 **미디어 · 디자인 & 크리에이티브** | 44개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
-| 🎮 **게임 개발 & 에셋 제작** | 12개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
-| 📚 **교육 · 학습 & 연구** | 12개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
-| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 22개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
+| 💻 **IT · 코딩 & 개발 워크플로우** | 71개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
+| ⚡ **생산성 · 협업 & 비즈니스** | 36개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
+| 🎨 **미디어 · 디자인 & 크리에이티브** | 54개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
+| 🎮 **게임 개발 & 에셋 제작** | 13개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
+| 📚 **교육 · 학습 & 연구** | 13개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
+| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 25개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
 | 🛡️ **보안 · 역공학 & OSINT** | 12개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
 
 ## 📋 전체 목록 한눈에 보기 (Quick Browse)
@@ -54,7 +55,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 각 분야를 클릭해 펼쳐 보거나, 분야별 폴더의 `README.ko.md`에서 세부 분류별로 열람할 수 있습니다.
 
 <details>
-<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (65개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (71개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`01-coding-and-dev/README.ko.md`)](01-coding-and-dev/README.ko.md)
 
@@ -91,7 +92,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Trail-code (구 Graft)** | 로컬에서 함수 호출 지도를 만들어 프롬프트마다 관련 파일 위치를 붙이고 수정 영향 범위(blast radius)를 알려주는 컨텍스트 레이어. | [링크](https://github.com/trailhq/trail-code) |
 | **code-review-graph** | 저장소를 의존성 그래프로 구성해 AI가 리뷰에 꼭 필요한 파일만 읽도록 돕는 도구. | [링크](https://github.com/tirth8205/code-review-graph) |
 | **open-code-review** | 알리바바 사내 코드 리뷰 경험을 바탕으로 규칙 매칭은 결정적으로, 맥락 판단은 LLM으로 분리한 코드 리뷰 도구. | [링크](https://github.com/alibaba/open-code-review) |
-| **plannotator** | 에이전트가 세운 작업 계획과 코드 변경 사항을 브라우저에서 댓글로 검토해 한 번에 피드백을 돌려보내는 도구. | [링크](https://github.com/backnotprop/plannotator) |
+| **plannotator** | 에이전트가 세운 작업 계획과 코드 변경 사항을 브라우저에서 댓글로 검토해 한 번에 피드백을 돌려보내고, 받은편지함(Inbox)으로 여러 에이전트의 질문·검토 요청을 모아 처리하는 도구. | [링크](https://github.com/backnotprop/plannotator) |
 | **Understand-Anything** | 대규모 코드베이스를 멀티 에이전트와 Tree-sitter로 탐색해 지식 그래프와 웹 대시보드로 시각화하는 플러그인. | [링크](https://github.com/Egonex-AI/Understand-Anything) |
 | **Graphify** | 코드·문서·PDF를 로컬 Tree-sitter 기반 지식 그래프로 매핑해 에이전트 탐색 비용을 줄여주는 CLI 및 스킬. | [링크](https://github.com/Graphify-Labs/graphify) |
 | **Archify** | 코드베이스나 시스템 설명을 분석해 아키텍처 다이어그램으로 자동 변환하는 도구. | [링크](https://github.com/archify-ai/archify) |
@@ -125,11 +126,17 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **LLVM Project** | Rust, Swift, Clang 등 현대 언어의 최적화와 기계어 생성을 담당하는 공용 컴파일러 인프라. | [링크](https://github.com/llvm/llvm-project) |
 | **{fmt}** | 파이썬과 비슷한 직관적인 문법으로 안전하고 빠른 문자열 포매팅을 제공하는 C++ 오픈소스 라이브러리. | [링크](https://github.com/fmtlib/fmt) |
 | **Modular Mojo** | 파이썬 문법 친화성과 시스템 언어급 성능을 결합한 AI 개발용 프로그래밍 언어 및 컴파일러. | [링크](https://github.com/modular/modular) |
+| **LoopForge** | 텐센트가 공개한 AI 에이전트 팀 협업·위임 워크스페이스. 여러 에이전트에게 팀 단위 작업을 체계적으로 맡기고 관리. | [링크](https://github.com/Tencent/LoopForge) |
+| **AG-UI** | AI 에이전트를 웹이나 앱 프론트엔드 화면에 연결하는 오픈 표준 프로토콜. MCP·A2A 규격과 함께 활용. | [링크](https://github.com/ag-ui-protocol/ag-ui) |
+| **Gortex** | Tree-sitter(257개 언어)로 코드베이스를 로컬 지식 그래프로 인덱싱해 AI 에이전트의 탐색 성능과 토큰 효율을 높이는 Go 기반 MCP 엔진. | [링크](https://github.com/zzet/gortex) |
+| **fast-anything** | 기존 프로젝트에서 성능 병목이 되는 필요한 부분만 선별해 Rust로 변환·가속해 주는 도구. | [링크](https://github.com/EL4CTEO/fast-anything) |
+| **rust-anything** | 기존 앱(TS·Python·Go 등)을 Rust로 단계적 마이그레이션하면서 입출력 동작 동등성까지 자동 검증해 주는 CLI·에이전트 스킬. | [링크](https://github.com/erkamyaman/rust-anything) |
+| **AppStoreCompliance** | 애플 App Store·구글 Play 제출 전 120여 종 심사 거절 원인과 개인정보·규제 준수 여부를 사전 점검해 주는 도구·플레이북. | [링크](https://github.com/mjmirza/app-store-compliance) |
 
 </details>
 
 <details>
-<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (34개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (36개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`02-productivity-and-business/README.ko.md`)](02-productivity-and-business/README.ko.md)
 
@@ -169,11 +176,13 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **AIRI** | 실시간 음성 대화와 Minecraft 플레이까지 지원하는 셀프호스팅 오픈소스 AI 컴패니언. | [링크](https://github.com/moeru-ai/airi) |
 | **WorldMonitor** | 65개 이상의 실시간 글로벌 API 데이터를 3D 지구본 위에 시각화하는 오픈소스 대시보드 (AGPL). | [링크](https://github.com/koala73/worldmonitor) |
 | **God's Eye View** | 실제 항공·선박·위성·교통 데이터를 3D 지구본에 올려 브라우저에서 관측하는 시각화 도구. | [링크](https://github.com/bilawalsidhu/gods-eye-view) |
+| **Univer** | 엑셀 스프레드시트, 워드 문서, 슬라이드 편집기를 웹 애플리케이션에 직접 내장할 수 있는 오픈소스 라이브러리. | [링크](https://github.com/dream-num/univer) |
+| **Ghost Downloader 3** | 일반 파일, 토렌트(Magnet/BT), 스트림 영상(M3U8/DASH)까지 앱 하나로 고속 멀티스레드 다운로드하는 크로스플랫폼 오픈소스 앱. | [링크](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
 
 </details>
 
 <details>
-<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (44개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (54개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`03-media-and-creative/README.ko.md`)](03-media-and-creative/README.ko.md)
 
@@ -223,11 +232,21 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **diagram-design** | Claude Code로 27종의 고품질 아키텍처·개념 다이어그램을 자체완결 HTML로 생성하는 스킬. | [링크](https://github.com/cathrynlavery/diagram-design) |
 | **kill-ai-slop** | AI가 생성한 UI와 디자인 결과물에서 천편일률적인 AI 특유의 느낌을 걷어내는 보정 스킬. | [링크](https://github.com/yetone/kill-ai-slop) |
 | **im-not-ai / humanizer** | AI가 작성한 글의 번역투와 기계적 패턴을 자연스러운 사람 문체로 다듬어 주는 글쓰기 후처리 스킬. | [링크](https://github.com/blader/humanizer) |
+| **ffmpeg-skill** | 영상 자르기, 자막 삽입, 리프레이밍 등 42개 FFmpeg 도구를 클라우드·API 키 없이 로컬에서 AI 에이전트가 직접 실행하게 해주는 스킬·MCP. | [링크](https://github.com/kajisho5/ffmpeg-skill) |
+| **video-shotcraft** | 제품 사이트 화면을 캡처해 150여 종 홍보 영상 스킬과 음악·효과음으로 Remotion 기반 프로모션 영상을 제작하는 에이전트 스킬. | [링크](https://github.com/vincentwei1021/video-shotcraft) |
+| **DriveBlox** | 주행 영상을 코드 정의 블록 월드(Blocks World)와 인스턴스 메모리로 변환해 일관되게 재생성하는 주행 영상 생성 모델. | [링크](https://minseop-kwak.github.io/DriveBlox/) |
+| **VoltAgent/awesome-design-md** | 유명 서비스들의 디자인 시스템과 UI 규칙을 AI 에이전트가 바로 읽을 수 있는 마크다운(DESIGN.md)으로 정리한 큐레이션 저장소. | [링크](https://github.com/VoltAgent/awesome-design-md) |
+| **Gemini 4 Live & Live Translate** | 초저지연 실시간 양방향 음성·영상 대화와 70개 이상 언어 실시간 음성 통역을 지원하는 구글의 최신 멀티모달 라이브 모델. | [링크](https://blog.google/innovation-and-ai/models-and-research/gemini-models/) |
+| **ByteDance Seed TTS 3.0** | 대본 내 80여 종 오디오 제어 태그로 호흡·웃음·감정 등 목소리 연기를 세밀하게 연출하는 바이트댄스(BytePlus) 음성합성(TTS) 모델. | [링크](https://docs.byteplus.com/en/docs/byteplus-voice) |
+| **Baidu Unlimited-SVG** | 일반 래스터 이미지를 깔끔한 벡터 SVG 파일로 재구성해 주는 바이두의 오픈소스 모델. | [링크](https://unlimited-svg.github.io/) |
+| **ArtReveal** | 문과 서랍을 실제로 여닫을 수 있는 관절형(Articulated) 가구 3D 모델을 생성하는 연구 모델. | [링크](https://learnsyslab.github.io/artreveal/) |
+| **SAFE-Hair** | 인물 사진에서 머리카락을 한 올 단위(Strand-level) 3D 구조로 정밀 복원하는 3D 헤어 생성 모델. | [링크](https://safe-hair.github.io/) |
+| **GaussianDiT** | 3D Gaussian Splatting과 Diffusion Transformer로 방 하나 전체를 통째로 3D 씬으로 생성하는 모델. | [링크](https://gaussiandit.github.io/) |
 
 </details>
 
 <details>
-<summary><strong>🎮 게임 개발 & 에셋 제작 (12개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎮 게임 개발 & 에셋 제작 (13개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`04-game-dev/README.ko.md`)](04-game-dev/README.ko.md)
 
@@ -245,11 +264,12 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Kenney Assets** | 2D 스프라이트, 타일맵, UI, 3D 로우폴리 모델, 효과음을 CC0(퍼블릭 도메인) 무료 라이선스로 제공하는 인디게임 표준 에셋 라이브러리. | [링크](https://kenney.nl/assets) |
 | **Higgsfield Playable** | 텍스트나 참고 게임 플레이 영상을 바탕으로 실행 가능한 브라우저 게임 코드와 리소스를 함께 생성하는 프로토타이핑 서비스. | [링크](https://higgsfield.ai/playable) |
 | **AnyPS5** | PS5 실행 파일을 에뮬레이터 없이 Linux·Windows용으로 다시 링크하는 실험적 오픈소스 프로젝트. | [링크](https://github.com/boykopovar/AnyPS5) |
+| **Quixel Megascans (Fab)** | 언리얼·게임·3D 제작에 쓰이는 초고품질 포토스캔 3D 에셋·표면·식생 라이브러리 전체(약 23,000개)를 Fab에서 무료 제공. | [링크](https://www.fab.com/sellers/Quixel) |
 
 </details>
 
 <details>
-<summary><strong>📚 교육 · 학습 & 연구 (12개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>📚 교육 · 학습 & 연구 (13개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`05-education-and-research/README.ko.md`)](05-education-and-research/README.ko.md)
 
@@ -267,11 +287,12 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **PaperOrchestra** | 문헌 조사·도표 생성·개요·집필 역할을 여러 에이전트로 분담해 학술 논문 작성을 보조하는 멀티 에이전트 파이프라인. | [링크](https://github.com/Ar9av/PaperOrchestra) |
 | **Scientific Agent Skills** | 생물·화학·의학·물리·데이터 분석 도구 사용법과 검증 절차를 160여 종의 스킬로 정리한 과학 연구 저장소. | [링크](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | **System Prompts Leaks Archive** | Claude, GPT, Gemini 등 주요 AI 서비스의 공개된 시스템 프롬프트 설계 패턴을 학습용으로 모아둔 저장소. | [링크](https://github.com/LouisShark/chatgpt_system_prompt) |
+| **MiniMind** | 순수 PyTorch로 토크나이저부터 사전학습·SFT·DPO·RL까지 초경량 LLM을 처음부터 직접 학습하며 원리를 배우는 오픈소스 저장소. | [링크](https://github.com/jingyaogong/minimind) |
 
 </details>
 
 <details>
-<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (22개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (25개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`06-local-ai-and-infra/README.ko.md`)](06-local-ai-and-infra/README.ko.md)
 
@@ -299,6 +320,9 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Hyprland** | 부드러운 애니메이션과 자동 타일링 레이아웃을 제공하는 Wayland 기반 리눅스 창 관리자. | [링크](https://github.com/hyprwm/Hyprland) |
 | **OpenLogi** | 무거운 Logitech Options+를 대체하기 위해 Rust로 작성된 가벼운 오픈소스 마우스·키보드 설정 도구. | [링크](https://github.com/AprilNEA/OpenLogi) |
 | **DiscImageStudio** | 이미지를 CD·DVD·BD-R 광학 디스크 기록면에 직접 새길 수 있는 디스크 이미지로 변환하는 오픈소스 도구. | [링크](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) |
+| **ggml** | llama.cpp 등의 기반이 되는 C/C++ 텐서 연산·양자화 핵심 라이브러리. | [링크](https://github.com/ggml-org/ggml) |
+| **Magpie (yetone/magpie)** | Claude, ChatGPT, Copilot 등 여러 AI 코딩 구독을 로컬 게이트웨이 하나로 묶어 한도 소진 시 자동 전환·이어쓰기를 지원하는 도구. | [링크](https://github.com/yetone/magpie) |
+| **SubQ Savant** | 최대 400만 토큰의 초장문 컨텍스트를 한 번에 읽고 처리하는 장문 특화 AI 모델. | [링크](https://subq.ai/introducing-subq-savant) |
 
 </details>
 
@@ -327,5 +351,6 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 ## 📝 관련 블로그 & 데이터 구조
 
 - **블로그 허브 포스트:** [AI 스킬·도구·앱 총정리 허브 (hellollama)](https://godstale.mycafe24.com/?p=1115) — 도구별 심층 분석, 비교표, 실전 세팅 가이드는 워드프레스 블로그와 함께 동기화되어 관리됩니다.
+- **변경 이력 (Changelog):** [`CHANGELOG.md`](CHANGELOG.md) — 버전별 업데이트 내역.
 - **단일 데이터 소스:** [`data/tools.json`](data/tools.json) (`name`, `description`, `url` 필수 구조)
 - **문서 자동 생성:** `python scripts/build_docs.py` 실행 시 영문(`README.md`)·한글(`README.ko.md`) 문서와 웹 검색 데이터(`docs/tools.json`)가 일괄 갱신됩니다.

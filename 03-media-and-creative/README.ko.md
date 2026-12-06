@@ -6,14 +6,14 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=03-media-and-creative) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A03-media-and-creative)
 
-총 **44개** 항목 수록 · 최종 업데이트: `2026-11-29`
+총 **54개** 항목 수록 · 최종 업데이트: `2026-12-06`
 
 ## 세부 분류 목차
 
-- [영상 제작 · 편집 & 모션그래픽](#영상-제작-편집-모션그래픽) (15)
-- [음성(TTS/STT) · 오디오 & 음악](#음성ttsstt-오디오-음악) (6)
-- [이미지 · 3D · CAD & 웹 그래픽스](#이미지-3d-cad-웹-그래픽스) (13)
-- [UI/UX 디자인 스킬 & Anti-Slop](#uiux-디자인-스킬-anti-slop) (10)
+- [영상 제작 · 편집 & 모션그래픽](#영상-제작-편집-모션그래픽) (18)
+- [음성(TTS/STT) · 오디오 & 음악](#음성ttsstt-오디오-음악) (8)
+- [이미지 · 3D · CAD & 웹 그래픽스](#이미지-3d-cad-웹-그래픽스) (17)
+- [UI/UX 디자인 스킬 & Anti-Slop](#uiux-디자인-스킬-anti-slop) (11)
 
 ## 영상 제작 · 편집 & 모션그래픽
 
@@ -34,6 +34,9 @@
 | **Skillry Motion Graphics Reference** | Opus 5.5 코드 렌더링 영상 사례와 프롬프트 구성을 함께 열람할 수 있는 레퍼런스 사이트. | `Resource/Guide` | [skillry.dev/ai-videos/opus-5-5](https://skillry.dev/ai-videos/opus-5-5) |
 | **Prompt Motion** | 코드 기반 AI 모션그래픽 제작을 위한 프롬프트 패턴과 레퍼런스 모음. | `Resource/Guide` | [prompt-motion.com](https://prompt-motion.com/) |
 | **리틱체 (REATIC Font)** | 타이틀 디자인과 모션그래픽 스트레치 효과에 특화된 상업적 무료 한글 폰트 패밀리 (9종). ([심층 가이드](https://godstale.mycafe24.com/?p=1167)) | `Resource/Guide` | [noonnu.cc](https://noonnu.cc/) |
+| **ffmpeg-skill** | 영상 자르기, 자막 삽입, 리프레이밍 등 42개 FFmpeg 도구를 클라우드·API 키 없이 로컬에서 AI 에이전트가 직접 실행하게 해주는 스킬·MCP. | `Skill` | [github.com/kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
+| **video-shotcraft** | 제품 사이트 화면을 캡처해 150여 종 홍보 영상 스킬과 음악·효과음으로 Remotion 기반 프로모션 영상을 제작하는 에이전트 스킬. | `Skill` | [github.com/vincentwei1021/video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) |
+| **DriveBlox** | 주행 영상을 코드 정의 블록 월드(Blocks World)와 인스턴스 메모리로 변환해 일관되게 재생성하는 주행 영상 생성 모델. | `Model` | [minseop-kwak.github.io/DriveBlox](https://minseop-kwak.github.io/DriveBlox/) |
 
 ## 음성(TTS/STT) · 오디오 & 음악
 
@@ -45,6 +48,8 @@
 | **ACE-Step** | 허깅페이스와 깃허브에 공개된 오픈소스 AI 음악·작곡 생성 모델. | `Model` | [github.com/ace-step/ACE-Step](https://github.com/ace-step/ACE-Step) |
 | **Suno** | 가사와 스타일 프롬프트만으로 보컬 포함 완성곡을 생성하는 대표 AI 작곡 서비스. | `App` | [suno.com](https://suno.com/) |
 | **Deepgram Nova-3 / ElevenLabs / Cartesia Sonic** | 초저지연 받아쓰기(Deepgram Nova-3), 한국어 자연어 합성(ElevenLabs v3), 실시간 음성(Cartesia Sonic) 등 상용 음성 API. | `App` | [deepgram.com](https://deepgram.com/) |
+| **Gemini 4 Live & Live Translate** | 초저지연 실시간 양방향 음성·영상 대화와 70개 이상 언어 실시간 음성 통역을 지원하는 구글의 최신 멀티모달 라이브 모델. | `Model` | [blog.google/innovation-and-ai/models-an...](https://blog.google/innovation-and-ai/models-and-research/gemini-models/) |
+| **ByteDance Seed TTS 3.0** | 대본 내 80여 종 오디오 제어 태그로 호흡·웃음·감정 등 목소리 연기를 세밀하게 연출하는 바이트댄스(BytePlus) 음성합성(TTS) 모델. | `Model` | [docs.byteplus.com/en/docs/byteplus-voice](https://docs.byteplus.com/en/docs/byteplus-voice) |
 
 ## 이미지 · 3D · CAD & 웹 그래픽스
 
@@ -63,6 +68,10 @@
 | **Three.js** | 웹 브라우저에서 WebGL·WebGPU 기반 3D 씬과 인터랙티브 그래픽을 구현하는 표준 자바스크립트 라이브러리. | `Library` | [github.com/mrdoob/three.js](https://github.com/mrdoob/three.js) |
 | **Anime.js** | 가볍고 직관적인 문법으로 웹 2D·SVG·CSS 애니메이션을 구현하는 MIT 라이선스 라이브러리. | `Library` | [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) |
 | **react-force-graph** | 2D·3D·VR 환경에서 노드-엣지(Node-Edge) 지식 그래프를 인터랙티브하게 시각화하는 React 라이브러리. | `Library` | [github.com/vasturiano/react-force-graph](https://github.com/vasturiano/react-force-graph) |
+| **Baidu Unlimited-SVG** | 일반 래스터 이미지를 깔끔한 벡터 SVG 파일로 재구성해 주는 바이두의 오픈소스 모델. | `Model` | [unlimited-svg.github.io](https://unlimited-svg.github.io/) |
+| **ArtReveal** | 문과 서랍을 실제로 여닫을 수 있는 관절형(Articulated) 가구 3D 모델을 생성하는 연구 모델. | `Model` | [learnsyslab.github.io/artreveal](https://learnsyslab.github.io/artreveal/) |
+| **SAFE-Hair** | 인물 사진에서 머리카락을 한 올 단위(Strand-level) 3D 구조로 정밀 복원하는 3D 헤어 생성 모델. | `Model` | [safe-hair.github.io](https://safe-hair.github.io/) |
+| **GaussianDiT** | 3D Gaussian Splatting과 Diffusion Transformer로 방 하나 전체를 통째로 3D 씬으로 생성하는 모델. | `Model` | [gaussiandit.github.io](https://gaussiandit.github.io/) |
 
 ## UI/UX 디자인 스킬 & Anti-Slop
 
@@ -78,6 +87,7 @@
 | **diagram-design** | Claude Code로 27종의 고품질 아키텍처·개념 다이어그램을 자체완결 HTML로 생성하는 스킬. | `Skill` | [github.com/cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) |
 | **kill-ai-slop** | AI가 생성한 UI와 디자인 결과물에서 천편일률적인 AI 특유의 느낌을 걷어내는 보정 스킬. | `Skill` | [github.com/yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) |
 | **im-not-ai / humanizer** | AI가 작성한 글의 번역투와 기계적 패턴을 자연스러운 사람 문체로 다듬어 주는 글쓰기 후처리 스킬. | `Skill` | [github.com/blader/humanizer](https://github.com/blader/humanizer) |
+| **VoltAgent/awesome-design-md** | 유명 서비스들의 디자인 시스템과 UI 규칙을 AI 에이전트가 바로 읽을 수 있는 마크다운(DESIGN.md)으로 정리한 큐레이션 저장소. | `Resource/Guide` | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
 
 ---
 

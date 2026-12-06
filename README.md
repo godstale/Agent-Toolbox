@@ -7,7 +7,7 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-![Total Tools](https://img.shields.io/badge/Tools-201-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-4-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--11--29-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-224-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--06-orange?style=flat-square)
 
 ## 🔍 Search Tools
 
@@ -27,7 +27,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 ## 📖 Claude Code Usage Guides & Changelog Handbook
 
-> Practical usage guides and workflow updates for Claude Code based on Anthropic's latest official documentation (Nov 2026), team talks, and recent feature releases.  
+> Practical usage guides and workflow updates for Claude Code based on Anthropic's latest official documentation (Nov–Dec 2026), Opus 5.5 prompting guidelines, team talks, and recent feature releases.  
 > 👉 [**Open Full Guide Hub (`08-claude-code-guides/README.md`)**](08-claude-code-guides/README.md) · [**Interactive Web Guide Page (GitHub Pages)**](https://godstale.github.io/Agent-Toolbox/guides.html?lang=en)
 
 | # | Guide | Topic | Summary | Read |
@@ -36,17 +36,18 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 | 2 | **Modern Claude Code Setup: Auto Mode, Deny Lists, Sandbox, Hooks & Security** | `Setup & Security` | Official setup principles from Anthropic's Claude Code team (Lydia Hallie): Auto Mode as default (14% human vs 89% classifier), permissions.deny hard blocks, /sandbox OS isolation, exit 2 verification hooks, and defending against .claude/settings.json supply-chain poisoning. | [Read](08-claude-code-guides/02-permissions-security-and-setup.md) |
 | 3 | **Verification Pipeline, Code Mode, Model Selection & Expert Prompt Patterns** | `Verification & Prompts` | Consolidated engineering workflows from the last 2 weeks: Claude Code team's verify skill, 3 high-ROI test types & commit gates, experimental Code Mode, Anthropic's 4-model selection playbook, and expert prompt/critic-loop patterns from 50 Fable 5.2 projects. | [Read](08-claude-code-guides/03-verification-and-prompt-patterns.md) |
 | 4 | **Claude Projects (Beta), Desktop Tips, 7 New Features & API Credits** | `New Features` | Guide to coordinator-driven Claude Projects (Beta), Desktop app productivity tips (/btw, panes, visual annotations), Anthropic's 7 new workspace features (Meetings, Whiteboards, Sheets, Data, Interactive Connectors, Themes, Advisor), and claiming Max/Ultra monthly API credits. | [Read](08-claude-code-guides/04-projects-desktop-and-workspace-features.md) |
+| 5 | **Anthropic Opus 5.5 Prompting: 12 Official Commandments** | `Opus 5.5 Prompting` | Summary of Anthropic's 12 Commandments for Opus 5.5 prompting: starting at medium effort with cache-preserving mid-session switching, AGENTS.md support, preventing sluggish long-thread follow-ups, self-managed checklists, time budgets, design systems, and PIL/OpenCV zoom/crop tooling. | [Read](08-claude-code-guides/05-opus-5-5-prompting-12-commandments.md) |
 
 ## 📂 Categories
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 65 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
-| ⚡ **Productivity, Collaboration & Business** | 34 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
-| 🎨 **Media, Design & Creative** | 44 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
-| 🎮 **Game Dev & Assets** | 12 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
-| 📚 **Education, Learning & Research** | 12 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
-| 🖥️ **Local AI, Serving & Infrastructure** | 22 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
+| 💻 **Coding & Dev Workflows** | 71 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| ⚡ **Productivity, Collaboration & Business** | 36 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
+| 🎨 **Media, Design & Creative** | 54 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
+| 🎮 **Game Dev & Assets** | 13 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
+| 📚 **Education, Learning & Research** | 13 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
+| 🖥️ **Local AI, Serving & Infrastructure** | 25 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 12 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
 ## 📋 Quick Browse
@@ -54,7 +55,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (65)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (71)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -91,7 +92,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Trail-code (formerly Graft)** | Self-learning local context layer that builds function call maps and reports change blast radius on every prompt. | [Link](https://github.com/trailhq/trail-code) |
 | **code-review-graph** | Builds a repository dependency graph so AI reviewers only read the files relevant to a change. | [Link](https://github.com/tirth8205/code-review-graph) |
 | **open-code-review** | Code review tool from Alibaba separating deterministic rule matching from LLM-based contextual judgment. | [Link](https://github.com/alibaba/open-code-review) |
-| **plannotator** | Browser UI for reviewing agent plans and diffs with inline comments and sending structured feedback back in one pass. | [Link](https://github.com/backnotprop/plannotator) |
+| **plannotator** | Browser UI for reviewing agent plans and diffs with inline comments in one pass, featuring a unified Inbox collecting questions and review requests from multiple agents. | [Link](https://github.com/backnotprop/plannotator) |
 | **Understand-Anything** | Multi-agent plugin combining Tree-sitter analysis and interactive web dashboards to map large codebases. | [Link](https://github.com/Egonex-AI/Understand-Anything) |
 | **Graphify** | Lightweight CLI and skill converting code, docs, and PDFs into a queryable local Tree-sitter knowledge graph. | [Link](https://github.com/Graphify-Labs/graphify) |
 | **Archify** | Converts codebases or system descriptions into clear architecture diagrams automatically. | [Link](https://github.com/archify-ai/archify) |
@@ -125,11 +126,17 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **LLVM Project** | Modular compiler and toolchain infrastructure powering Rust, Swift, Clang, and modern code optimization. | [Link](https://github.com/llvm/llvm-project) |
 | **{fmt}** | Modern open-source C++ text formatting library offering fast, safe, Python-like syntax. | [Link](https://github.com/fmtlib/fmt) |
 | **Modular Mojo** | High-performance programming language combining Python-friendly syntax with systems-level speed for AI. | [Link](https://github.com/modular/modular) |
+| **LoopForge** | Open-source workspace by Tencent for delegating and coordinating team-level software tasks across AI agents. | [Link](https://github.com/Tencent/LoopForge) |
+| **AG-UI** | Open standard protocol connecting AI agents to web and app frontends, designed to complement MCP and A2A. | [Link](https://github.com/ag-ui-protocol/ag-ui) |
+| **Gortex** | Go-based local code knowledge graph engine (Tree-sitter across 257 languages) exposing MCP/CLI queries to cut agent token usage. | [Link](https://github.com/zzet/gortex) |
+| **fast-anything** | Targeted acceleration tool that rewrites only the performance-critical parts of a project into Rust. | [Link](https://github.com/EL4CTEO/fast-anything) |
+| **rust-anything** | CLI and agent skill for migrating apps to Rust piece by piece while automatically proving behavioral parity against the original code. | [Link](https://github.com/erkamyaman/rust-anything) |
+| **AppStoreCompliance** | Pre-submission checker and playbook detecting 120+ Apple App Store and Google Play rejection triggers, privacy manifests, and compliance gaps. | [Link](https://github.com/mjmirza/app-store-compliance) |
 
 </details>
 
 <details>
-<summary><strong>⚡ Productivity, Collaboration & Business (34)</strong> — click to expand</summary>
+<summary><strong>⚡ Productivity, Collaboration & Business (36)</strong> — click to expand</summary>
 
 👉 [Open full category page (`02-productivity-and-business/README.md`)](02-productivity-and-business/README.md)
 
@@ -169,11 +176,13 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **AIRI** | Self-hosted open-source AI companion supporting real-time voice chat and playing Minecraft. | [Link](https://github.com/moeru-ai/airi) |
 | **WorldMonitor** | Open-source 3D globe dashboard visualizing 65+ live global API feeds (AGPL). | [Link](https://github.com/koala73/worldmonitor) |
 | **God's Eye View** | Browser-based 3D globe viewer displaying real-time aircraft, ship, satellite, and traffic data. | [Link](https://github.com/bilawalsidhu/gods-eye-view) |
+| **Univer** | Open-source full-stack library for embedding Excel-like spreadsheets, docs, and slide editors directly into web apps. | [Link](https://github.com/dream-num/univer) |
+| **Ghost Downloader 3** | Cross-platform open-source multi-threaded download manager handling HTTP files, BitTorrent/Magnet, and M3U8/DASH video streams in one app. | [Link](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
 
 </details>
 
 <details>
-<summary><strong>🎨 Media, Design & Creative (44)</strong> — click to expand</summary>
+<summary><strong>🎨 Media, Design & Creative (54)</strong> — click to expand</summary>
 
 👉 [Open full category page (`03-media-and-creative/README.md`)](03-media-and-creative/README.md)
 
@@ -223,11 +232,21 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **diagram-design** | Claude Code skill generating 27 types of clean, self-contained HTML architecture and concept diagrams. | [Link](https://github.com/cathrynlavery/diagram-design) |
 | **kill-ai-slop** | Post-processing design skill focused on stripping generic AI visual clichés from generated interfaces. | [Link](https://github.com/yetone/kill-ai-slop) |
 | **im-not-ai / humanizer** | Writing polish skill that removes mechanical AI phrasing and translation-like patterns for natural prose. | [Link](https://github.com/blader/humanizer) |
+| **ffmpeg-skill** | Local FFmpeg agent skill and MCP server exposing 42 video-editing tools (cutting, subtitles, reframing, loudness) with zero cloud or API keys. | [Link](https://github.com/kajisho5/ffmpeg-skill) |
+| **video-shotcraft** | Agent skill for Claude Code and Codex packing 150+ promo-video recipes to capture product sites and render beat-synced Remotion promo videos. | [Link](https://github.com/vincentwei1021/video-shotcraft) |
+| **DriveBlox** | Driving video diffusion model that converts driving scenes into code-defined blocks worlds with instance-level memory for consistent rollouts. | [Link](https://minseop-kwak.github.io/DriveBlox/) |
+| **VoltAgent/awesome-design-md** | Curated repository documenting design systems and visual guidelines from well-known products as agent-readable DESIGN.md files. | [Link](https://github.com/VoltAgent/awesome-design-md) |
+| **Gemini 4 Live & Live Translate** | Google's ultra-low-latency multimodal live voice/video conversation and real-time speech translation models covering 70+ languages. | [Link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/) |
+| **ByteDance Seed TTS 3.0** | ByteDance/BytePlus TTS model supporting 100+ languages and 80+ inline audio delivery tags to direct vocal acting, tone, and emotion. | [Link](https://docs.byteplus.com/en/docs/byteplus-voice) |
+| **Baidu Unlimited-SVG** | Open-source model by Baidu that reconstructs raster images into clean, scalable vector SVG files. | [Link](https://unlimited-svg.github.io/) |
+| **ArtReveal** | 3D generation model creating articulated furniture assets with interactive doors and drawers that actually open and close. | [Link](https://learnsyslab.github.io/artreveal/) |
+| **SAFE-Hair** | Strand-level 3D hair reconstruction model generating detailed individual hair strands from portrait photographs. | [Link](https://safe-hair.github.io/) |
+| **GaussianDiT** | 3D scene generation model combining Gaussian Splatting and Diffusion Transformers to synthesize complete 3D rooms. | [Link](https://gaussiandit.github.io/) |
 
 </details>
 
 <details>
-<summary><strong>🎮 Game Dev & Assets (12)</strong> — click to expand</summary>
+<summary><strong>🎮 Game Dev & Assets (13)</strong> — click to expand</summary>
 
 👉 [Open full category page (`04-game-dev/README.md`)](04-game-dev/README.md)
 
@@ -245,11 +264,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Kenney Assets** | Standard indie game asset library offering CC0 public-domain 2D sprites, tiles, UI, 3D low-poly models, and audio. | [Link](https://kenney.nl/assets) |
 | **Higgsfield Playable** | Prototyping platform generating playable browser-game code and assets from text prompts or gameplay reference videos. | [Link](https://higgsfield.ai/playable) |
 | **AnyPS5** | Experimental open-source tool re-linking PS5 executables to run natively on Linux and Windows without an emulator. | [Link](https://github.com/boykopovar/AnyPS5) |
+| **Quixel Megascans (Fab)** | Complete library of ~23,000 photorealistic 3D scans, surfaces, decals, and foliage available free on Epic Games' Fab. | [Link](https://www.fab.com/sellers/Quixel) |
 
 </details>
 
 <details>
-<summary><strong>📚 Education, Learning & Research (12)</strong> — click to expand</summary>
+<summary><strong>📚 Education, Learning & Research (13)</strong> — click to expand</summary>
 
 👉 [Open full category page (`05-education-and-research/README.md`)](05-education-and-research/README.md)
 
@@ -267,11 +287,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **PaperOrchestra** | Multi-agent pipeline coordinating literature review, plotting, outlining, and drafting for academic papers. | [Link](https://github.com/Ar9av/PaperOrchestra) |
 | **Scientific Agent Skills** | 160+ scientific research skills covering biology, chemistry, medicine, physics, and data-analysis tool verification. | [Link](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | **System Prompts Leaks Archive** | Educational archive of publicly documented system prompt patterns from major AI assistants. | [Link](https://github.com/LouisShark/chatgpt_system_prompt) |
+| **MiniMind** | Educational pure-PyTorch repository for training tiny LLMs from scratch—covering tokenizers, pretraining, SFT, DPO, and RL on consumer GPUs. | [Link](https://github.com/jingyaogong/minimind) |
 
 </details>
 
 <details>
-<summary><strong>🖥️ Local AI, Serving & Infrastructure (22)</strong> — click to expand</summary>
+<summary><strong>🖥️ Local AI, Serving & Infrastructure (25)</strong> — click to expand</summary>
 
 👉 [Open full category page (`06-local-ai-and-infra/README.md`)](06-local-ai-and-infra/README.md)
 
@@ -299,6 +320,9 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Hyprland** | Dynamic tiling Wayland compositor for Linux with smooth animations and flexible layouts. | [Link](https://github.com/hyprwm/Hyprland) |
 | **OpenLogi** | Lightweight open-source Rust alternative to Logitech Options+ for mouse and keyboard configuration. | [Link](https://github.com/AprilNEA/OpenLogi) |
 | **DiscImageStudio** | Open-source C# tool that converts artwork into optical disc data for etching visible images onto CD/DVD/BD-R surfaces. | [Link](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) |
+| **ggml** | Foundational C/C++ tensor library for machine learning and quantization that powers llama.cpp and local LLM runtimes. | [Link](https://github.com/ggml-org/ggml) |
+| **Magpie (yetone/magpie)** | Open-source local gateway pooling multiple AI coding subscriptions (Claude, ChatGPT, Copilot, etc.) with automatic quota fallback. | [Link](https://github.com/yetone/magpie) |
+| **SubQ Savant** | Ultra-long-context AI model capable of reading and reasoning over up to 4 million tokens in a single pass. | [Link](https://subq.ai/introducing-subq-savant) |
 
 </details>
 
@@ -327,5 +351,6 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 ## 📝 Related Blog & Data Schema
 
 - **Companion Blog Hub (Korean):** [AI Skills, Tools & Apps Hub (hellollama)](https://godstale.mycafe24.com/?p=1115) — In-depth guides, benchmarks, and setup walkthroughs synchronized with this repository.
+- **Changelog:** [`CHANGELOG.md`](CHANGELOG.md) — Release notes and version history.
 - **Single Source of Truth:** [`data/tools.json`](data/tools.json) (`name`, `description`, `description_en`, `url`)
 - **Auto-generation:** Run `python scripts/build_docs.py` to regenerate all English (`README.md`) and Korean (`README.ko.md`) pages plus `docs/tools.json`.

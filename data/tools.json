@@ -6,8 +6,9 @@
     "pages_url": "https://godstale.github.io/Agent-Toolbox/",
     "blog_url": "https://godstale.mycafe24.com/",
     "hub_post_url": "https://godstale.mycafe24.com/?p=1115",
-    "updated_at": "2026-11-29",
-    "subtitle_en": "Curated Directory of AI Agent Open Source, Skills, MCP Servers, Apps & Tools"
+    "updated_at": "2026-12-06",
+    "subtitle_en": "Curated Directory of AI Agent Open Source, Skills, MCP Servers, Apps & Tools",
+    "version": "1.0.1"
   },
   "trends": [
     {
@@ -580,7 +581,7 @@
     },
     {
       "name": "plannotator",
-      "description": "에이전트가 세운 작업 계획과 코드 변경 사항을 브라우저에서 댓글로 검토해 한 번에 피드백을 돌려보내는 도구.",
+      "description": "에이전트가 세운 작업 계획과 코드 변경 사항을 브라우저에서 댓글로 검토해 한 번에 피드백을 돌려보내고, 받은편지함(Inbox)으로 여러 에이전트의 질문·검토 요청을 모아 처리하는 도구.",
       "url": "https://github.com/backnotprop/plannotator",
       "category": "01-coding-and-dev",
       "subcategory": "코드 리뷰 · 분석 · 지식 그래프",
@@ -592,7 +593,7 @@
       ],
       "wp_url": "https://godstale.mycafe24.com/?p=1168",
       "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
-      "description_en": "Browser UI for reviewing agent plans and diffs with inline comments and sending structured feedback back in one pass."
+      "description_en": "Browser UI for reviewing agent plans and diffs with inline comments in one pass, featuring a unified Inbox collecting questions and review requests from multiple agents."
     },
     {
       "name": "Understand-Anything",
@@ -3188,6 +3189,373 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "OSINT, Account Checks & Self-Hosted Auth",
       "description_en": "Research tool for adjusting refusal behavior and tone in open-weight models without retraining (use responsibly)."
+    },
+    {
+      "name": "LoopForge",
+      "description": "텐센트가 공개한 AI 에이전트 팀 협업·위임 워크스페이스. 여러 에이전트에게 팀 단위 작업을 체계적으로 맡기고 관리.",
+      "description_en": "Open-source workspace by Tencent for delegating and coordinating team-level software tasks across AI agents.",
+      "url": "https://github.com/Tencent/LoopForge",
+      "category": "01-coding-and-dev",
+      "subcategory": "멀티 에이전트 오케스트레이션 & 하네스",
+      "subcategory_en": "Multi-Agent Orchestration & Harnesses",
+      "type": "Framework/Harness",
+      "tags": [
+        "Tencent",
+        "Multi-Agent",
+        "Workspace",
+        "Orchestration"
+      ]
+    },
+    {
+      "name": "AG-UI",
+      "description": "AI 에이전트를 웹이나 앱 프론트엔드 화면에 연결하는 오픈 표준 프로토콜. MCP·A2A 규격과 함께 활용.",
+      "description_en": "Open standard protocol connecting AI agents to web and app frontends, designed to complement MCP and A2A.",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "category": "01-coding-and-dev",
+      "subcategory": "MCP · API · 레퍼런스 모음",
+      "subcategory_en": "MCP, APIs & Reference Collections",
+      "type": "Framework/Harness",
+      "tags": [
+        "Protocol",
+        "Agent UI",
+        "MCP",
+        "A2A"
+      ]
+    },
+    {
+      "name": "Gortex",
+      "description": "Tree-sitter(257개 언어)로 코드베이스를 로컬 지식 그래프로 인덱싱해 AI 에이전트의 탐색 성능과 토큰 효율을 높이는 Go 기반 MCP 엔진.",
+      "description_en": "Go-based local code knowledge graph engine (Tree-sitter across 257 languages) exposing MCP/CLI queries to cut agent token usage.",
+      "url": "https://github.com/zzet/gortex",
+      "category": "01-coding-and-dev",
+      "subcategory": "코드 리뷰 · 분석 · 지식 그래프",
+      "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
+      "type": "MCP",
+      "tags": [
+        "MCP",
+        "Knowledge Graph",
+        "Tree-sitter",
+        "Go"
+      ]
+    },
+    {
+      "name": "fast-anything",
+      "description": "기존 프로젝트에서 성능 병목이 되는 필요한 부분만 선별해 Rust로 변환·가속해 주는 도구.",
+      "description_en": "Targeted acceleration tool that rewrites only the performance-critical parts of a project into Rust.",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "category": "01-coding-and-dev",
+      "subcategory": "터미널 · IDE · 개발 유틸리티",
+      "subcategory_en": "Terminals, IDEs & Dev Utilities",
+      "type": "Tool/CLI",
+      "tags": [
+        "Rust",
+        "Performance",
+        "Migration",
+        "CLI"
+      ]
+    },
+    {
+      "name": "rust-anything",
+      "description": "기존 앱(TS·Python·Go 등)을 Rust로 단계적 마이그레이션하면서 입출력 동작 동등성까지 자동 검증해 주는 CLI·에이전트 스킬.",
+      "description_en": "CLI and agent skill for migrating apps to Rust piece by piece while automatically proving behavioral parity against the original code.",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "category": "01-coding-and-dev",
+      "subcategory": "터미널 · IDE · 개발 유틸리티",
+      "subcategory_en": "Terminals, IDEs & Dev Utilities",
+      "type": "Skill",
+      "tags": [
+        "Rust",
+        "Migration",
+        "Verification",
+        "Skill"
+      ]
+    },
+    {
+      "name": "AppStoreCompliance",
+      "description": "애플 App Store·구글 Play 제출 전 120여 종 심사 거절 원인과 개인정보·규제 준수 여부를 사전 점검해 주는 도구·플레이북.",
+      "description_en": "Pre-submission checker and playbook detecting 120+ Apple App Store and Google Play rejection triggers, privacy manifests, and compliance gaps.",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "category": "01-coding-and-dev",
+      "subcategory": "터미널 · IDE · 개발 유틸리티",
+      "subcategory_en": "Terminals, IDEs & Dev Utilities",
+      "type": "Tool/CLI",
+      "tags": [
+        "App Store",
+        "Google Play",
+        "Compliance",
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "Univer",
+      "description": "엑셀 스프레드시트, 워드 문서, 슬라이드 편집기를 웹 애플리케이션에 직접 내장할 수 있는 오픈소스 라이브러리.",
+      "description_en": "Open-source full-stack library for embedding Excel-like spreadsheets, docs, and slide editors directly into web apps.",
+      "url": "https://github.com/dream-num/univer",
+      "category": "02-productivity-and-business",
+      "subcategory": "문서 · 오피스 & 개인 생산성",
+      "subcategory_en": "Documents, Office & Personal Productivity",
+      "type": "Library",
+      "tags": [
+        "Spreadsheet",
+        "Docs",
+        "Web Editor",
+        "Office"
+      ]
+    },
+    {
+      "name": "Ghost Downloader 3",
+      "description": "일반 파일, 토렌트(Magnet/BT), 스트림 영상(M3U8/DASH)까지 앱 하나로 고속 멀티스레드 다운로드하는 크로스플랫폼 오픈소스 앱.",
+      "description_en": "Cross-platform open-source multi-threaded download manager handling HTTP files, BitTorrent/Magnet, and M3U8/DASH video streams in one app.",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "category": "02-productivity-and-business",
+      "subcategory": "문서 · 오피스 & 개인 생산성",
+      "subcategory_en": "Documents, Office & Personal Productivity",
+      "type": "App",
+      "tags": [
+        "Downloader",
+        "Torrent",
+        "Streaming",
+        "Cross-Platform"
+      ]
+    },
+    {
+      "name": "ffmpeg-skill",
+      "description": "영상 자르기, 자막 삽입, 리프레이밍 등 42개 FFmpeg 도구를 클라우드·API 키 없이 로컬에서 AI 에이전트가 직접 실행하게 해주는 스킬·MCP.",
+      "description_en": "Local FFmpeg agent skill and MCP server exposing 42 video-editing tools (cutting, subtitles, reframing, loudness) with zero cloud or API keys.",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "category": "03-media-and-creative",
+      "subcategory": "영상 제작 · 편집 & 모션그래픽",
+      "subcategory_en": "Video Production, Editing & Motion Graphics",
+      "type": "Skill",
+      "tags": [
+        "FFmpeg",
+        "Video Editing",
+        "MCP",
+        "Local"
+      ]
+    },
+    {
+      "name": "video-shotcraft",
+      "description": "제품 사이트 화면을 캡처해 150여 종 홍보 영상 스킬과 음악·효과음으로 Remotion 기반 프로모션 영상을 제작하는 에이전트 스킬.",
+      "description_en": "Agent skill for Claude Code and Codex packing 150+ promo-video recipes to capture product sites and render beat-synced Remotion promo videos.",
+      "url": "https://github.com/vincentwei1021/video-shotcraft",
+      "category": "03-media-and-creative",
+      "subcategory": "영상 제작 · 편집 & 모션그래픽",
+      "subcategory_en": "Video Production, Editing & Motion Graphics",
+      "type": "Skill",
+      "tags": [
+        "Promo Video",
+        "Remotion",
+        "Motion Graphics",
+        "Skill"
+      ]
+    },
+    {
+      "name": "DriveBlox",
+      "description": "주행 영상을 코드 정의 블록 월드(Blocks World)와 인스턴스 메모리로 변환해 일관되게 재생성하는 주행 영상 생성 모델.",
+      "description_en": "Driving video diffusion model that converts driving scenes into code-defined blocks worlds with instance-level memory for consistent rollouts.",
+      "url": "https://minseop-kwak.github.io/DriveBlox/",
+      "category": "03-media-and-creative",
+      "subcategory": "영상 제작 · 편집 & 모션그래픽",
+      "subcategory_en": "Video Production, Editing & Motion Graphics",
+      "type": "Model",
+      "tags": [
+        "Video Generation",
+        "Driving Simulation",
+        "Research",
+        "Model"
+      ]
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "description": "유명 서비스들의 디자인 시스템과 UI 규칙을 AI 에이전트가 바로 읽을 수 있는 마크다운(DESIGN.md)으로 정리한 큐레이션 저장소.",
+      "description_en": "Curated repository documenting design systems and visual guidelines from well-known products as agent-readable DESIGN.md files.",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "category": "03-media-and-creative",
+      "subcategory": "UI/UX 디자인 스킬 & Anti-Slop",
+      "subcategory_en": "UI/UX Design Skills & Anti-Slop",
+      "type": "Resource/Guide",
+      "tags": [
+        "Design System",
+        "DESIGN.md",
+        "UI/UX",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "Gemini 4 Live & Live Translate",
+      "description": "초저지연 실시간 양방향 음성·영상 대화와 70개 이상 언어 실시간 음성 통역을 지원하는 구글의 최신 멀티모달 라이브 모델.",
+      "description_en": "Google's ultra-low-latency multimodal live voice/video conversation and real-time speech translation models covering 70+ languages.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+      "category": "03-media-and-creative",
+      "subcategory": "음성(TTS/STT) · 오디오 & 음악",
+      "subcategory_en": "Voice (TTS/STT), Audio & Music",
+      "type": "Model",
+      "tags": [
+        "Google",
+        "Voice",
+        "Real-Time",
+        "Translation"
+      ]
+    },
+    {
+      "name": "ByteDance Seed TTS 3.0",
+      "description": "대본 내 80여 종 오디오 제어 태그로 호흡·웃음·감정 등 목소리 연기를 세밀하게 연출하는 바이트댄스(BytePlus) 음성합성(TTS) 모델.",
+      "description_en": "ByteDance/BytePlus TTS model supporting 100+ languages and 80+ inline audio delivery tags to direct vocal acting, tone, and emotion.",
+      "url": "https://docs.byteplus.com/en/docs/byteplus-voice",
+      "category": "03-media-and-creative",
+      "subcategory": "음성(TTS/STT) · 오디오 & 음악",
+      "subcategory_en": "Voice (TTS/STT), Audio & Music",
+      "type": "Model",
+      "tags": [
+        "TTS",
+        "ByteDance",
+        "Voice Acting",
+        "Audio"
+      ]
+    },
+    {
+      "name": "Baidu Unlimited-SVG",
+      "description": "일반 래스터 이미지를 깔끔한 벡터 SVG 파일로 재구성해 주는 바이두의 오픈소스 모델.",
+      "description_en": "Open-source model by Baidu that reconstructs raster images into clean, scalable vector SVG files.",
+      "url": "https://unlimited-svg.github.io/",
+      "category": "03-media-and-creative",
+      "subcategory": "이미지 · 3D · CAD & 웹 그래픽스",
+      "subcategory_en": "Image, 3D, CAD & Web Graphics",
+      "type": "Model",
+      "tags": [
+        "SVG",
+        "Vector",
+        "Image-to-SVG",
+        "Open Source"
+      ]
+    },
+    {
+      "name": "ArtReveal",
+      "description": "문과 서랍을 실제로 여닫을 수 있는 관절형(Articulated) 가구 3D 모델을 생성하는 연구 모델.",
+      "description_en": "3D generation model creating articulated furniture assets with interactive doors and drawers that actually open and close.",
+      "url": "https://learnsyslab.github.io/artreveal/",
+      "category": "03-media-and-creative",
+      "subcategory": "이미지 · 3D · CAD & 웹 그래픽스",
+      "subcategory_en": "Image, 3D, CAD & Web Graphics",
+      "type": "Model",
+      "tags": [
+        "3D",
+        "Articulated Assets",
+        "Furniture",
+        "Model"
+      ]
+    },
+    {
+      "name": "SAFE-Hair",
+      "description": "인물 사진에서 머리카락을 한 올 단위(Strand-level) 3D 구조로 정밀 복원하는 3D 헤어 생성 모델.",
+      "description_en": "Strand-level 3D hair reconstruction model generating detailed individual hair strands from portrait photographs.",
+      "url": "https://safe-hair.github.io/",
+      "category": "03-media-and-creative",
+      "subcategory": "이미지 · 3D · CAD & 웹 그래픽스",
+      "subcategory_en": "Image, 3D, CAD & Web Graphics",
+      "type": "Model",
+      "tags": [
+        "3D",
+        "Hair",
+        "Portrait",
+        "Model"
+      ]
+    },
+    {
+      "name": "GaussianDiT",
+      "description": "3D Gaussian Splatting과 Diffusion Transformer로 방 하나 전체를 통째로 3D 씬으로 생성하는 모델.",
+      "description_en": "3D scene generation model combining Gaussian Splatting and Diffusion Transformers to synthesize complete 3D rooms.",
+      "url": "https://gaussiandit.github.io/",
+      "category": "03-media-and-creative",
+      "subcategory": "이미지 · 3D · CAD & 웹 그래픽스",
+      "subcategory_en": "Image, 3D, CAD & Web Graphics",
+      "type": "Model",
+      "tags": [
+        "3D Scene",
+        "Gaussian Splatting",
+        "DiT",
+        "Model"
+      ]
+    },
+    {
+      "name": "Quixel Megascans (Fab)",
+      "description": "언리얼·게임·3D 제작에 쓰이는 초고품질 포토스캔 3D 에셋·표면·식생 라이브러리 전체(약 23,000개)를 Fab에서 무료 제공.",
+      "description_en": "Complete library of ~23,000 photorealistic 3D scans, surfaces, decals, and foliage available free on Epic Games' Fab.",
+      "url": "https://www.fab.com/sellers/Quixel",
+      "category": "04-game-dev",
+      "subcategory": "무료 에셋 & 플레이어블 프로토타이핑",
+      "subcategory_en": "Free Assets & Playable Prototyping",
+      "type": "Resource/Guide",
+      "tags": [
+        "3D Assets",
+        "Unreal Engine",
+        "Free",
+        "Megascans"
+      ]
+    },
+    {
+      "name": "MiniMind",
+      "description": "순수 PyTorch로 토크나이저부터 사전학습·SFT·DPO·RL까지 초경량 LLM을 처음부터 직접 학습하며 원리를 배우는 오픈소스 저장소.",
+      "description_en": "Educational pure-PyTorch repository for training tiny LLMs from scratch—covering tokenizers, pretraining, SFT, DPO, and RL on consumer GPUs.",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "05-education-and-research",
+      "subcategory": "오픈 커리큘럼 & 학습 프로젝트",
+      "subcategory_en": "Open Curricula & Hands-On Projects",
+      "type": "Resource/Guide",
+      "tags": [
+        "LLM Training",
+        "PyTorch",
+        "From Scratch",
+        "Education"
+      ]
+    },
+    {
+      "name": "ggml",
+      "description": "llama.cpp 등의 기반이 되는 C/C++ 텐서 연산·양자화 핵심 라이브러리.",
+      "description_en": "Foundational C/C++ tensor library for machine learning and quantization that powers llama.cpp and local LLM runtimes.",
+      "url": "https://github.com/ggml-org/ggml",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "로컬 LLM 추론 & 파인튜닝 엔진",
+      "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
+      "type": "Library",
+      "tags": [
+        "Local LLM",
+        "C++",
+        "Quantization",
+        "Tensor"
+      ]
+    },
+    {
+      "name": "Magpie (yetone/magpie)",
+      "description": "Claude, ChatGPT, Copilot 등 여러 AI 코딩 구독을 로컬 게이트웨이 하나로 묶어 한도 소진 시 자동 전환·이어쓰기를 지원하는 도구.",
+      "description_en": "Open-source local gateway pooling multiple AI coding subscriptions (Claude, ChatGPT, Copilot, etc.) with automatic quota fallback.",
+      "url": "https://github.com/yetone/magpie",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "LLM 게이트웨이 & 초경량 모델",
+      "subcategory_en": "LLM Gateways & Ultra-Light Edge Models",
+      "type": "Tool/CLI",
+      "tags": [
+        "Gateway",
+        "Subscription Pooling",
+        "Fallback",
+        "CLI"
+      ]
+    },
+    {
+      "name": "SubQ Savant",
+      "description": "최대 400만 토큰의 초장문 컨텍스트를 한 번에 읽고 처리하는 장문 특화 AI 모델.",
+      "description_en": "Ultra-long-context AI model capable of reading and reasoning over up to 4 million tokens in a single pass.",
+      "url": "https://subq.ai/introducing-subq-savant",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "LLM 게이트웨이 & 초경량 모델",
+      "subcategory_en": "LLM Gateways & Ultra-Light Edge Models",
+      "type": "Model",
+      "tags": [
+        "Long Context",
+        "4M Tokens",
+        "Model"
+      ]
     }
   ]
 }

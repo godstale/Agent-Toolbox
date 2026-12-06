@@ -78,4 +78,4 @@ Claude Code 탭에 도입된 **프로젝트(Beta)**는 단순 파일 폴더가 �
 
 ---
 
-👈 이전 가이드: [3. 버그 검증 체계 · 코드 모드 · 모델 선택 & 프롬프트 패턴](03-verification-and-prompt-patterns.ko.md) · 📖 [가이드 전체 목록으로](README.ko.md)
+👈 이전 가이드: [3. 버그 검증 체계 · 코드 모드 · 모델 선택 & 프롬프트 패턴](03-verification-and-prompt-patterns.ko.md) · 👉 다음 가이드: [5. Anthropic Opus 5.5 프롬프트 작성 12계명 & 실전 운용 지침](05-opus-5-5-prompting-12-commandments.ko.md)

@@ -6,11 +6,11 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=02-productivity-and-business) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A02-productivity-and-business)
 
-총 **34개** 항목 수록 · 최종 업데이트: `2026-11-29`
+총 **36개** 항목 수록 · 최종 업데이트: `2026-12-06`
 
 ## 세부 분류 목차
 
-- [문서 · 오피스 & 개인 생산성](#문서-오피스-개인-생산성) (5)
+- [문서 · 오피스 & 개인 생산성](#문서-오피스-개인-생산성) (7)
 - [에이전트 메모리 · 위키 & 컨텍스트](#에이전트-메모리-위키-컨텍스트) (7)
 - [웹 수집 · 리서치 & 자동화](#웹-수집-리서치-자동화) (5)
 - [마케팅 · SEO · 직무별 비즈니스](#마케팅-seo-직무별-비즈니스) (4)
@@ -26,6 +26,8 @@
 | **Obsidian** | 마크다운 파일 기반 개인 지식 관리 앱. Claude Code 등 로컬 에이전트와 결합해 개인 비서·위키로 활용. | `App` | [obsidian.md](https://obsidian.md/) |
 | **Meetily** | 클라우드 전송 없이 로컬에서 회의를 실시간 받아쓰고 화자 구분과 요약까지 처리하는 오픈소스 AI 회의 비서. | `App` | [github.com/meetily-ai/meetily](https://github.com/meetily-ai/meetily) |
 | **i-have-adhd** | AI 에이전트가 긴 서론에 핵심을 묻어버리지 않고 결론부터 명확하게 답하도록 유도하는 응답 스타일 스킬. | `Skill` | [github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
+| **Univer** | 엑셀 스프레드시트, 워드 문서, 슬라이드 편집기를 웹 애플리케이션에 직접 내장할 수 있는 오픈소스 라이브러리. | `Library` | [github.com/dream-num/univer](https://github.com/dream-num/univer) |
+| **Ghost Downloader 3** | 일반 파일, 토렌트(Magnet/BT), 스트림 영상(M3U8/DASH)까지 앱 하나로 고속 멀티스레드 다운로드하는 크로스플랫폼 오픈소스 앱. | `App` | [github.com/XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
 
 ## 에이전트 메모리 · 위키 & 컨텍스트
 

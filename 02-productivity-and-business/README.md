@@ -6,11 +6,11 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=02-productivity-and-business) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A02-productivity-and-business)
 
-**34 tools** listed · Last updated: `2026-11-29`
+**36 tools** listed · Last updated: `2026-12-06`
 
 ## Subcategories
 
-- [Documents, Office & Personal Productivity](#documents-office-personal-productivity) (5)
+- [Documents, Office & Personal Productivity](#documents-office-personal-productivity) (7)
 - [Agent Memory, Wikis & Context](#agent-memory-wikis-context) (7)
 - [Web Scraping, Research & Automation](#web-scraping-research-automation) (5)
 - [Marketing, SEO & Business Workflows](#marketing-seo-business-workflows) (4)
@@ -26,6 +26,8 @@
 | **Obsidian** | Markdown-based personal knowledge app widely paired with Claude Code for local personal-assistant wikis. | `App` | [obsidian.md](https://obsidian.md/) |
 | **Meetily** | Local-first open-source AI meeting assistant providing real-time transcription, speaker diarization, and summaries without cloud upload. | `App` | [github.com/meetily-ai/meetily](https://github.com/meetily-ai/meetily) |
 | **i-have-adhd** | Response-style skill that forces AI agents to lead with the conclusion instead of burying answers under long preambles. | `Skill` | [github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
+| **Univer** | Open-source full-stack library for embedding Excel-like spreadsheets, docs, and slide editors directly into web apps. | `Library` | [github.com/dream-num/univer](https://github.com/dream-num/univer) |
+| **Ghost Downloader 3** | Cross-platform open-source multi-threaded download manager handling HTTP files, BitTorrent/Magnet, and M3U8/DASH video streams in one app. | `App` | [github.com/XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
 
 ## Agent Memory, Wikis & Context
 

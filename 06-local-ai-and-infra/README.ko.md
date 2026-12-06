@@ -6,12 +6,12 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=06-local-ai-and-infra) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A06-local-ai-and-infra)
 
-총 **22개** 항목 수록 · 최종 업데이트: `2026-11-29`
+총 **25개** 항목 수록 · 최종 업데이트: `2026-12-06`
 
 ## 세부 분류 목차
 
-- [로컬 LLM 추론 & 파인튜닝 엔진](#로컬-llm-추론-파인튜닝-엔진) (8)
-- [LLM 게이트웨이 & 초경량 모델](#llm-게이트웨이-초경량-모델) (3)
+- [로컬 LLM 추론 & 파인튜닝 엔진](#로컬-llm-추론-파인튜닝-엔진) (9)
+- [LLM 게이트웨이 & 초경량 모델](#llm-게이트웨이-초경량-모델) (5)
 - [문서 파싱 & OCR](#문서-파싱-ocr) (4)
 - [에이전트 샌드박스 & OS 유틸리티](#에이전트-샌드박스-os-유틸리티) (7)
 
@@ -27,6 +27,7 @@
 | **FreeToken** | 자주 쓰는 모델 가중치만 GPU에 올려 8GB 노트북에서도 로컬 대형 코딩 모델을 빠르게 실행하는 추론 도구 (Linux+NVIDIA). ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | [github.com/FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) |
 | **Unsloth** | 로컬 GPU 환경에서 LLM 파인튜닝 속도를 높이고 메모리 사용량을 크게 줄여주는 오픈소스 학습 라이브러리. ([심층 가이드](https://godstale.mycafe24.com/?p=848)) | `Library` | [github.com/unslothai/unsloth](https://github.com/unslothai/unsloth) |
 | **Open WebUI** | 내 PC에 설치해 ChatGPT처럼 로컬·API 모델을 사용하고 실시간 음성 대화까지 지원하는 오픈소스 웹 인터페이스. | `App` | [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) |
+| **ggml** | llama.cpp 등의 기반이 되는 C/C++ 텐서 연산·양자화 핵심 라이브러리. | `Library` | [github.com/ggml-org/ggml](https://github.com/ggml-org/ggml) |
 
 ## LLM 게이트웨이 & 초경량 모델
 
@@ -35,6 +36,8 @@
 | **OmniRoute** | 수백 개의 LLM 모델을 하나의 통합 API 엔드포인트로 라우팅하는 MIT 라이선스 오픈소스 게이트웨이. | `Tool/CLI` | [github.com/cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) |
 | **freellmapi** | 무료 티어를 제공하는 34개 제공사와 600여 개 모델 엔드포인트를 개인 실험용으로 정리한 저장소. | `Resource/Guide` | [github.com/tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) |
 | **Cactus Compute (Needle & Mirage)** | 스마트폰·웨어러블·브라우저에서 도는 14MB 도구호출 모델(Needle)과 22MB 비전·OCR 모델(Mirage) 초경량 에지 AI 스위트. | `Model` | [github.com/cactus-compute/cactus](https://github.com/cactus-compute/cactus) |
+| **Magpie (yetone/magpie)** | Claude, ChatGPT, Copilot 등 여러 AI 코딩 구독을 로컬 게이트웨이 하나로 묶어 한도 소진 시 자동 전환·이어쓰기를 지원하는 도구. | `Tool/CLI` | [github.com/yetone/magpie](https://github.com/yetone/magpie) |
+| **SubQ Savant** | 최대 400만 토큰의 초장문 컨텍스트를 한 번에 읽고 처리하는 장문 특화 AI 모델. | `Model` | [subq.ai/introducing-subq-savant](https://subq.ai/introducing-subq-savant) |
 
 ## 문서 파싱 & OCR
 

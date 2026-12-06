@@ -6,11 +6,11 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=05-education-and-research) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A05-education-and-research)
 
-총 **12개** 항목 수록 · 최종 업데이트: `2026-11-29`
+총 **13개** 항목 수록 · 최종 업데이트: `2026-12-06`
 
 ## 세부 분류 목차
 
-- [오픈 커리큘럼 & 학습 프로젝트](#오픈-커리큘럼-학습-프로젝트) (5)
+- [오픈 커리큘럼 & 학습 프로젝트](#오픈-커리큘럼-학습-프로젝트) (6)
 - [AI 튜터 · 교실 & 학습 보조 스킬](#ai-튜터-교실-학습-보조-스킬) (3)
 - [학술 논문 & 과학 연구 파이프라인](#학술-논문-과학-연구-파이프라인) (3)
 - [프롬프트 참고 자료](#프롬프트-참고-자료) (1)
@@ -24,6 +24,7 @@
 | **500+ AI/ML/DL Projects with Code** | 기초 선형대수부터 딥러닝·컴퓨터 비전·자율 에이전트까지 수백 개 실습 코드를 모은 오픈 학습 저장소. | `Resource/Guide` | [github.com/ashishpatel26/500-AI-Machine...](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) |
 | **awesome-llm-apps** | 100개 이상의 AI 에이전트와 RAG 앱 예제를 복제해 바로 실행해 볼 수 있는 실전 레퍼런스 저장소. ([심층 가이드](https://godstale.mycafe24.com/?p=801)) | `Resource/Guide` | [github.com/Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) |
 | **nanochat (Andrej Karpathy)** | 단일 스크립트로 데이터 준비부터 학습·대화까지 미니 ChatGPT를 직접 만들어 보는 카파시의 교육용 오픈소스. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Resource/Guide` | [github.com/karpathy/nanochat](https://github.com/karpathy/nanochat) |
+| **MiniMind** | 순수 PyTorch로 토크나이저부터 사전학습·SFT·DPO·RL까지 초경량 LLM을 처음부터 직접 학습하며 원리를 배우는 오픈소스 저장소. | `Resource/Guide` | [github.com/jingyaogong/minimind](https://github.com/jingyaogong/minimind) |
 
 ## AI 튜터 · 교실 & 학습 보조 스킬
 

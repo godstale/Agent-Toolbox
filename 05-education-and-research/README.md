@@ -6,11 +6,11 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=05-education-and-research) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A05-education-and-research)
 
-**12 tools** listed · Last updated: `2026-11-29`
+**13 tools** listed · Last updated: `2026-12-06`
 
 ## Subcategories
 
-- [Open Curricula & Hands-On Projects](#open-curricula-hands-on-projects) (5)
+- [Open Curricula & Hands-On Projects](#open-curricula-hands-on-projects) (6)
 - [AI Tutors, Classrooms & Learning Skills](#ai-tutors-classrooms-learning-skills) (3)
 - [Academic Paper & Scientific Research Pipelines](#academic-paper-scientific-research-pipelines) (3)
 - [Prompt References](#prompt-references) (1)
@@ -24,6 +24,7 @@
 | **500+ AI/ML/DL Projects with Code** | Open learning repository compiling hundreds of hands-on ML, deep learning, vision, NLP, and agent projects. | `Resource/Guide` | [github.com/ashishpatel26/500-AI-Machine...](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) |
 | **awesome-llm-apps** | Practical showcase repository with 100+ clone-and-run AI agent and RAG application examples. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Resource/Guide` | [github.com/Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) |
 | **nanochat (Andrej Karpathy)** | Educational open-source project by Andrej Karpathy for training and running a minimal ChatGPT from scratch via a single script. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Resource/Guide` | [github.com/karpathy/nanochat](https://github.com/karpathy/nanochat) |
+| **MiniMind** | Educational pure-PyTorch repository for training tiny LLMs from scratch—covering tokenizers, pretraining, SFT, DPO, and RL on consumer GPUs. | `Resource/Guide` | [github.com/jingyaogong/minimind](https://github.com/jingyaogong/minimind) |
 
 ## AI Tutors, Classrooms & Learning Skills
 

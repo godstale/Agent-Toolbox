@@ -77,4 +77,4 @@ Max 20x was renamed to **Ultra**. **Max ($100/mo)** and **Ultra ($200/mo)** plan
 
 ---
 
-👈 Previous: [3. Verification Pipeline, Code Mode, Model Selection & Prompt Patterns](03-verification-and-prompt-patterns.md) · 📖 [Back to All Guides](README.md)
+👈 Previous: [3. Verification Pipeline, Code Mode, Model Selection & Prompt Patterns](03-verification-and-prompt-patterns.md) · 👉 Next: [5. Anthropic Opus 5.5 Prompting: 12 Official Commandments](05-opus-5-5-prompting-12-commandments.md)

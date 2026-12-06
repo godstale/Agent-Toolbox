@@ -6,13 +6,13 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=04-game-dev) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A04-game-dev)
 
-**12 tools** listed · Last updated: `2026-11-29`
+**13 tools** listed · Last updated: `2026-12-06`
 
 ## Subcategories
 
 - [Pixel VFX & Sprite Generation](#pixel-vfx-sprite-generation) (7)
 - [Game Engine Skills & Studio Orchestration](#game-engine-skills-studio-orchestration) (2)
-- [Free Assets & Playable Prototyping](#free-assets-playable-prototyping) (3)
+- [Free Assets & Playable Prototyping](#free-assets-playable-prototyping) (4)
 
 ## Pixel VFX & Sprite Generation
 
@@ -40,6 +40,7 @@
 | **Kenney Assets** | Standard indie game asset library offering CC0 public-domain 2D sprites, tiles, UI, 3D low-poly models, and audio. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `Resource/Guide` | [kenney.nl/assets](https://kenney.nl/assets) |
 | **Higgsfield Playable** | Prototyping platform generating playable browser-game code and assets from text prompts or gameplay reference videos. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `App` | [higgsfield.ai/playable](https://higgsfield.ai/playable) |
 | **AnyPS5** | Experimental open-source tool re-linking PS5 executables to run natively on Linux and Windows without an emulator. | `Tool/CLI` | [github.com/boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) |
+| **Quixel Megascans (Fab)** | Complete library of ~23,000 photorealistic 3D scans, surfaces, decals, and foliage available free on Epic Games' Fab. | `Resource/Guide` | [www.fab.com/sellers/Quixel](https://www.fab.com/sellers/Quixel) |
 
 ---
 
