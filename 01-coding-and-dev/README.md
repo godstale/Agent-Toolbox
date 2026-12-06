@@ -6,7 +6,7 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=01-coding-and-dev) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A01-coding-and-dev)
 
-**71 tools** listed · Last updated: `2026-12-06`
+**72 tools** listed · Last updated: `2026-12-06` · ⭐ GitHub stars as of `2026-12-06`
 
 ## Subcategories
 
@@ -17,124 +17,125 @@
 - [Browser, Desktop Automation & Testing](#browser-desktop-automation-testing) (7)
 - [Terminals, IDEs & Dev Utilities](#terminals-ides-dev-utilities) (7)
 - [Backend, Database & Infra Dev Tools](#backend-database-infra-dev-tools) (9)
-- [MCP, APIs & Reference Collections](#mcp-apis-reference-collections) (6)
+- [MCP, APIs & Reference Collections](#mcp-apis-reference-collections) (7)
 - [Systems, Compilers & Core Libraries](#systems-compilers-core-libraries) (4)
 
 ## Coding Agent Skills
 
-| Name | Description | Type | URL |
-|---|---|---|---|
-| **Superpowers** | Structured coding workflow skills covering spec verification, planning, TDD, and two-stage code review (pick only the sub-skills you need). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | [github.com/obra/superpowers](https://github.com/obra/superpowers) |
-| **Matt Pocock Skills (incl. Grill-me)** | Practical AI coding skills by Matt Pocock, including interview-style design critique (Grill-me) and session retrospectives (/retro). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | [github.com/mattpocock/skills](https://github.com/mattpocock/skills) |
-| **addyosmani/agent-skills** | Production-grade coding agent skills by Addy Osmani covering spec, plan, build, test, review, simplify, and ship stages. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) |
-| **pstack (Lauren Tan)** | Practical coding agent plugin and skill suite by Lauren Tan for structured implementation and verification loops. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | [github.com/cursor/plugins/tree/main/pstack](https://github.com/cursor/plugins/tree/main/pstack) |
-| **Andrej Karpathy Skills** | Coding efficiency skills inspired by Andrej Karpathy to prevent code bloat and unnecessary edits to surrounding files. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | [github.com/forrestchang/andrej-karpathy...](https://github.com/forrestchang/andrej-karpathy-skills) |
-| **Ponytail** | Concise senior-developer style coding skill focused on saving tokens and avoiding over-engineered code. | `Skill` | [github.com/alexphelps/ponytail](https://github.com/alexphelps/ponytail) |
-| **unclebob/ub-mode** | Agent skill applying Robert C. Martin's (Uncle Bob) Clean Code discipline and TDD workflow. | `Skill` | [github.com/unclebob/ub-mode](https://github.com/unclebob/ub-mode) |
+| Name | Description | Type | ⭐ Stars | URL |
+|---|---|---|---:|---|
+| **Superpowers** | Structured coding workflow skills covering spec verification, planning, TDD, and two-stage code review (pick only the sub-skills you need). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | 333.6k | [github.com/obra/superpowers](https://github.com/obra/superpowers) |
+| **Matt Pocock Skills (incl. Grill-me)** | Practical AI coding skills by Matt Pocock, including interview-style design critique (Grill-me) and session retrospectives (/retro). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 340.9k | [github.com/mattpocock/skills](https://github.com/mattpocock/skills) |
+| **addyosmani/agent-skills** | Production-grade coding agent skills by Addy Osmani covering spec, plan, build, test, review, simplify, and ship stages. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 123k | [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) |
+| **pstack (Lauren Tan)** | Practical coding agent plugin and skill suite by Lauren Tan for structured implementation and verification loops. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 22k | [github.com/cursor/plugins/tree/main/pstack](https://github.com/cursor/plugins/tree/main/pstack) |
+| **Andrej Karpathy Skills** | Coding efficiency skills inspired by Andrej Karpathy to prevent code bloat and unnecessary edits to surrounding files. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | 238.9k | [github.com/forrestchang/andrej-karpathy...](https://github.com/forrestchang/andrej-karpathy-skills) |
+| **Ponytail** | Concise senior-developer style coding skill focused on saving tokens and avoiding over-engineered code. | `Skill` | - | [github.com/alexphelps/ponytail](https://github.com/alexphelps/ponytail) |
+| **unclebob/ub-mode** | Agent skill applying Robert C. Martin's (Uncle Bob) Clean Code discipline and TDD workflow. | `Skill` | 9.3k | [github.com/unclebob/ub-mode](https://github.com/unclebob/ub-mode) |
 
 ## Official Platform & Framework Skills
 
-| Name | Description | Type | URL |
-|---|---|---|---|
-| **GoogleChrome/modern-web-guidance-src** | Official Google Chrome skill and CLI guiding coding agents to use modern HTML, CSS, native browser APIs, and Baseline standards. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Skill` | [github.com/GoogleChrome/modern-web-guid...](https://github.com/GoogleChrome/modern-web-guidance-src) |
-| **anthropics/skills (incl. Skill Creator)** | Official Anthropic agent skills repository, including document workflows (pptx, xlsx) and Skill Creator for building and evaluating skills. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Skill` | [github.com/anthropics/skills](https://github.com/anthropics/skills) |
-| **Supabase Agent Skills** | Official skills teaching coding agents how to manage Supabase databases, authentication, and migrations. | `Skill` | [github.com/supabase/agent-skills](https://github.com/supabase/agent-skills) |
-| **Vercel Agent Skills** | Official Vercel Labs skills for Next.js, React Server Components, and deployment best practices. | `Skill` | [github.com/vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
-| **Google Cloud Skills (google/skills)** | Official Google repository packing 100+ agent skills for working with Google Cloud Platform (GCP) services. | `Skill` | [github.com/google/skills](https://github.com/google/skills) |
-| **android/skills** | Official Google agent skills for Android development including CameraX and Jetpack Compose. | `Skill` | [github.com/android/skills](https://github.com/android/skills) |
+| Name | Description | Type | ⭐ Stars | URL |
+|---|---|---|---:|---|
+| **GoogleChrome/modern-web-guidance-src** | Official Google Chrome skill and CLI guiding coding agents to use modern HTML, CSS, native browser APIs, and Baseline standards. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Skill` | 12.7k | [github.com/GoogleChrome/modern-web-guid...](https://github.com/GoogleChrome/modern-web-guidance-src) |
+| **anthropics/skills (incl. Skill Creator)** | Official Anthropic agent skills repository, including document workflows (pptx, xlsx) and Skill Creator for building and evaluating skills. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Skill` | 205k | [github.com/anthropics/skills](https://github.com/anthropics/skills) |
+| **Supabase Agent Skills** | Official skills teaching coding agents how to manage Supabase databases, authentication, and migrations. | `Skill` | 3.2k | [github.com/supabase/agent-skills](https://github.com/supabase/agent-skills) |
+| **Vercel Agent Skills** | Official Vercel Labs skills for Next.js, React Server Components, and deployment best practices. | `Skill` | 35.5k | [github.com/vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
+| **Google Cloud Skills (google/skills)** | Official Google repository packing 100+ agent skills for working with Google Cloud Platform (GCP) services. | `Skill` | 25.7k | [github.com/google/skills](https://github.com/google/skills) |
+| **android/skills** | Official Google agent skills for Android development including CameraX and Jetpack Compose. | `Skill` | 10.9k | [github.com/android/skills](https://github.com/android/skills) |
 
 ## Multi-Agent Orchestration & Harnesses
 
-| Name | Description | Type | URL |
-|---|---|---|---|
-| **affaan-m/ECC (Everything Claude Code)** | Large-scale agent harness bundling specialized sub-agents (planning, review, security), hooks, and hundreds of workflow skills. | `Framework/Harness` | [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC) |
-| **Paseo** | Multi-agent workspace running Claude Code, Codex, and other agents in parallel isolated Git worktrees with web and mobile control. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1163)) | `App` | [github.com/getpaseo/paseo](https://github.com/getpaseo/paseo) |
-| **Worktrunk** | CLI tool that assigns separate Git worktree folders to parallel coding agents and merges results cleanly. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | [github.com/max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) |
-| **OpenRig** | Agent orchestration framework separating responsibilities between lead and worker agents. | `Framework/Harness` | [github.com/mvschwarz/openrig](https://github.com/mvschwarz/openrig) |
-| **ruflo** | Multi-agent orchestration layer built on top of Claude Code and Codex. | `Framework/Harness` | [github.com/ruvnet/ruflo](https://github.com/ruvnet/ruflo) |
-| **DeepSeek Harness / DSH Desktop** | Plugin-based execution harness unifying models, tools, skills, and run histories for AI agents. | `Framework/Harness` | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
-| **Google Research Harness²** | Research repository exploring self-improving agent execution harnesses through automated experimentation. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1170)) | `Framework/Harness` | [github.com/google-research/harness2](https://github.com/google-research/harness2) |
-| **GSD (Get Sh*t Done)** | Spec-driven AI development framework designed to keep context windows clean and focused. | `Framework/Harness` | [github.com/gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) |
-| **Agency Agents** | Desktop app and CLI for browsing and installing specialized developer, architect, and domain agent personas. | `App` | [github.com/msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) |
-| **codex-plugin-cc** | Plugin that lets you invoke OpenAI Codex directly from inside a Claude Code session for reviews or sub-tasks. | `Tool/CLI` | [github.com/openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) |
-| **t3code** | Web, desktop, and mobile control interface for running your local Claude Code, Codex, or Cursor sessions remotely. | `App` | [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code) |
-| **OpenMausBot** | Open-source local desktop app managing Claude, Codex, and other CLI agents inside a messaging-style interface with permission controls. | `App` | [github.com/milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) |
-| **Nodeterm** | Infinite-canvas desktop app displaying multiple AI agent terminals as visual nodes for at-a-glance monitoring. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=848)) | `App` | [github.com/eneskirca/nodeterm](https://github.com/eneskirca/nodeterm) |
-| **Hermes Agent** | Open-source local AI agent and bot-mode execution framework by Nous Research. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=804)) | `Framework/Harness` | [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) |
-| **LoopForge** | Open-source workspace by Tencent for delegating and coordinating team-level software tasks across AI agents. | `Framework/Harness` | [github.com/Tencent/LoopForge](https://github.com/Tencent/LoopForge) |
+| Name | Description | Type | ⭐ Stars | URL |
+|---|---|---|---:|---|
+| **affaan-m/ECC (Everything Claude Code)** | Large-scale agent harness bundling specialized sub-agents (planning, review, security), hooks, and hundreds of workflow skills. | `Framework/Harness` | 317.4k | [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC) |
+| **Paseo** | Multi-agent workspace running Claude Code, Codex, and other agents in parallel isolated Git worktrees with web and mobile control. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1163)) | `App` | 27.2k | [github.com/getpaseo/paseo](https://github.com/getpaseo/paseo) |
+| **Worktrunk** | CLI tool that assigns separate Git worktree folders to parallel coding agents and merges results cleanly. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 13k | [github.com/max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) |
+| **OpenRig** | Agent orchestration framework separating responsibilities between lead and worker agents. | `Framework/Harness` | 9k | [github.com/mvschwarz/openrig](https://github.com/mvschwarz/openrig) |
+| **ruflo** | Multi-agent orchestration layer built on top of Claude Code and Codex. | `Framework/Harness` | 82.9k | [github.com/ruvnet/ruflo](https://github.com/ruvnet/ruflo) |
+| **DeepSeek Harness / DSH Desktop** | Plugin-based execution harness unifying models, tools, skills, and run histories for AI agents. | `Framework/Harness` | 291.4k | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
+| **Google Research Harness²** | Research repository exploring self-improving agent execution harnesses through automated experimentation. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1170)) | `Framework/Harness` | 27.2k | [github.com/google-research/harness2](https://github.com/google-research/harness2) |
+| **GSD (Get Sh*t Done)** | Spec-driven AI development framework designed to keep context windows clean and focused. | `Framework/Harness` | 64.1k | [github.com/gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) |
+| **Agency Agents** | Desktop app and CLI for browsing and installing specialized developer, architect, and domain agent personas. | `App` | 173.3k | [github.com/msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) |
+| **codex-plugin-cc** | Plugin that lets you invoke OpenAI Codex directly from inside a Claude Code session for reviews or sub-tasks. | `Tool/CLI` | 35.7k | [github.com/openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) |
+| **t3code** | Web, desktop, and mobile control interface for running your local Claude Code, Codex, or Cursor sessions remotely. | `App` | 90.7k | [github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code) |
+| **OpenMausBot** | Open-source local desktop app managing Claude, Codex, and other CLI agents inside a messaging-style interface with permission controls. | `App` | 30.9k | [github.com/milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) |
+| **Nodeterm** | Infinite-canvas desktop app displaying multiple AI agent terminals as visual nodes for at-a-glance monitoring. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=848)) | `App` | 2.6k | [github.com/eneskirca/nodeterm](https://github.com/eneskirca/nodeterm) |
+| **Hermes Agent** | Open-source local AI agent and bot-mode execution framework by Nous Research. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=804)) | `Framework/Harness` | 268.7k | [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) |
+| **LoopForge** | Open-source workspace by Tencent for delegating and coordinating team-level software tasks across AI agents. | `Framework/Harness` | 6.4k | [github.com/Tencent/LoopForge](https://github.com/Tencent/LoopForge) |
 
 ## Code Review, Analysis & Knowledge Graphs
 
-| Name | Description | Type | URL |
-|---|---|---|---|
-| **codebase-memory-mcp** | Local MCP server that indexes an entire codebase into an offline Tree-sitter knowledge graph to drastically cut search tokens. | `MCP` | [github.com/DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) |
-| **Trail-code (formerly Graft)** | Self-learning local context layer that builds function call maps and reports change blast radius on every prompt. | `Tool/CLI` | [github.com/trailhq/trail-code](https://github.com/trailhq/trail-code) |
-| **code-review-graph** | Builds a repository dependency graph so AI reviewers only read the files relevant to a change. | `Tool/CLI` | [github.com/tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) |
-| **open-code-review** | Code review tool from Alibaba separating deterministic rule matching from LLM-based contextual judgment. | `Tool/CLI` | [github.com/alibaba/open-code-review](https://github.com/alibaba/open-code-review) |
-| **plannotator** | Browser UI for reviewing agent plans and diffs with inline comments in one pass, featuring a unified Inbox collecting questions and review requests from multiple agents. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | [github.com/backnotprop/plannotator](https://github.com/backnotprop/plannotator) |
-| **Understand-Anything** | Multi-agent plugin combining Tree-sitter analysis and interactive web dashboards to map large codebases. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | [github.com/Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) |
-| **Graphify** | Lightweight CLI and skill converting code, docs, and PDFs into a queryable local Tree-sitter knowledge graph. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Tool/CLI` | [github.com/Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
-| **Archify** | Converts codebases or system descriptions into clear architecture diagrams automatically. | `Tool/CLI` | [github.com/archify-ai/archify](https://github.com/archify-ai/archify) |
-| **NVIDIA SkillEvaluator** | Multi-tier open-source framework from NVIDIA to validate agent skills (SKILL.md) for schema, security, and behavioral lift. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Framework/Harness` | [github.com/NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) |
-| **Gortex** | Go-based local code knowledge graph engine (Tree-sitter across 257 languages) exposing MCP/CLI queries to cut agent token usage. | `MCP` | [github.com/zzet/gortex](https://github.com/zzet/gortex) |
+| Name | Description | Type | ⭐ Stars | URL |
+|---|---|---|---:|---|
+| **codebase-memory-mcp** | Local MCP server that indexes an entire codebase into an offline Tree-sitter knowledge graph to drastically cut search tokens. | `MCP` | 49.7k | [github.com/DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) |
+| **Trail-code (formerly Graft)** | Self-learning local context layer that builds function call maps and reports change blast radius on every prompt. | `Tool/CLI` | 11.7k | [github.com/trailhq/trail-code](https://github.com/trailhq/trail-code) |
+| **code-review-graph** | Builds a repository dependency graph so AI reviewers only read the files relevant to a change. | `Tool/CLI` | 33.1k | [github.com/tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) |
+| **open-code-review** | Code review tool from Alibaba separating deterministic rule matching from LLM-based contextual judgment. | `Tool/CLI` | 58.4k | [github.com/alibaba/open-code-review](https://github.com/alibaba/open-code-review) |
+| **plannotator** | Browser UI for reviewing agent plans and diffs with inline comments in one pass, featuring a unified Inbox collecting questions and review requests from multiple agents. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | 16.7k | [github.com/backnotprop/plannotator](https://github.com/backnotprop/plannotator) |
+| **Understand-Anything** | Multi-agent plugin combining Tree-sitter analysis and interactive web dashboards to map large codebases. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | 95.6k | [github.com/Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) |
+| **Graphify** | Lightweight CLI and skill converting code, docs, and PDFs into a queryable local Tree-sitter knowledge graph. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Tool/CLI` | 157.6k | [github.com/Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
+| **Archify** | Converts codebases or system descriptions into clear architecture diagrams automatically. | `Tool/CLI` | - | [github.com/archify-ai/archify](https://github.com/archify-ai/archify) |
+| **NVIDIA SkillEvaluator** | Multi-tier open-source framework from NVIDIA to validate agent skills (SKILL.md) for schema, security, and behavioral lift. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Framework/Harness` | 4.8k | [github.com/NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) |
+| **Gortex** | Go-based local code knowledge graph engine (Tree-sitter across 257 languages) exposing MCP/CLI queries to cut agent token usage. | `MCP` | 2.8k | [github.com/zzet/gortex](https://github.com/zzet/gortex) |
 
 ## Browser, Desktop Automation & Testing
 
-| Name | Description | Type | URL |
-|---|---|---|---|
-| **chrome-devtools-mcp** | Official Google MCP server letting agents open real Chrome DevTools to inspect network, console, and performance. | `MCP` | [github.com/ChromeDevTools/chrome-devtoo...](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
-| **vercel-labs/agent-desktop** | Open-source Rust CLI and skill letting agents operate macOS, Windows, and Linux desktop apps via OS accessibility trees. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | [github.com/vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) |
-| **vercel-labs/agent-browser** | Minimal CLI enabling AI agents to navigate and interact with web browsers through shell commands. | `Tool/CLI` | [github.com/vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) |
-| **browser-use** | Open-source Python framework enabling LLM agents to autonomously click, type, and navigate web pages. | `Framework/Harness` | [github.com/browser-use/browser-use](https://github.com/browser-use/browser-use) |
-| **Playwright** | Microsoft's open-source cross-browser automation and end-to-end UI testing framework. | `Tool/CLI` | [github.com/microsoft/playwright](https://github.com/microsoft/playwright) |
-| **tester-army/e2e** | End-to-end testing framework that lets you mix natural-language test steps with standard code assertions. | `Framework/Harness` | [github.com/tester-army/e2e](https://github.com/tester-army/e2e) |
-| **Google ARTEMIS** | Google's UI testing agent that automatically drives and tests Android apps from natural-language instructions. | `Tool/CLI` | [github.com/google/artemis](https://github.com/google/artemis) |
+| Name | Description | Type | ⭐ Stars | URL |
+|---|---|---|---:|---|
+| **chrome-devtools-mcp** | Official Google MCP server letting agents open real Chrome DevTools to inspect network, console, and performance. | `MCP` | 61.2k | [github.com/ChromeDevTools/chrome-devtoo...](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| **vercel-labs/agent-desktop** | Open-source Rust CLI and skill letting agents operate macOS, Windows, and Linux desktop apps via OS accessibility trees. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 28.3k | [github.com/vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) |
+| **vercel-labs/agent-browser** | Minimal CLI enabling AI agents to navigate and interact with web browsers through shell commands. | `Tool/CLI` | 55.7k | [github.com/vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) |
+| **browser-use** | Open-source Python framework enabling LLM agents to autonomously click, type, and navigate web pages. | `Framework/Harness` | 122.9k | [github.com/browser-use/browser-use](https://github.com/browser-use/browser-use) |
+| **Playwright** | Microsoft's open-source cross-browser automation and end-to-end UI testing framework. | `Tool/CLI` | 101.9k | [github.com/microsoft/playwright](https://github.com/microsoft/playwright) |
+| **tester-army/e2e** | End-to-end testing framework that lets you mix natural-language test steps with standard code assertions. | `Framework/Harness` | 14.8k | [github.com/tester-army/e2e](https://github.com/tester-army/e2e) |
+| **Google ARTEMIS** | Google's UI testing agent that automatically drives and tests Android apps from natural-language instructions. | `Tool/CLI` | 18.4k | [github.com/google/artemis](https://github.com/google/artemis) |
 
 ## Terminals, IDEs & Dev Utilities
 
-| Name | Description | Type | URL |
-|---|---|---|---|
-| **CLI-Anything** | Skill and wrapper toolkit that exposes GUI programs and general software as agent-friendly CLI commands. | `Skill` | [github.com/HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) |
-| **JetBrains Thinkrail** | Lightweight desktop AI coding tool from JetBrains Incubator with the open-source pi coding agent built in. | `App` | [github.com/JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) |
-| **Open Interpreter** | Open-source terminal coding agent that lets local and open-weight models write and execute code directly. | `Tool/CLI` | [github.com/OpenInterpreter/open-interpr...](https://github.com/OpenInterpreter/open-interpreter) |
-| **Ghostty** | Fast, lightweight, GPU-accelerated native terminal emulator for macOS and Linux. | `App` | [github.com/ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) |
-| **fast-anything** | Targeted acceleration tool that rewrites only the performance-critical parts of a project into Rust. | `Tool/CLI` | [github.com/EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) |
-| **rust-anything** | CLI and agent skill for migrating apps to Rust piece by piece while automatically proving behavioral parity against the original code. | `Skill` | [github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) |
-| **AppStoreCompliance** | Pre-submission checker and playbook detecting 120+ Apple App Store and Google Play rejection triggers, privacy manifests, and compliance gaps. | `Tool/CLI` | [github.com/mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) |
+| Name | Description | Type | ⭐ Stars | URL |
+|---|---|---|---:|---|
+| **CLI-Anything** | Skill and wrapper toolkit that exposes GUI programs and general software as agent-friendly CLI commands. | `Skill` | 71.4k | [github.com/HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) |
+| **JetBrains Thinkrail** | Lightweight desktop AI coding tool from JetBrains Incubator with the open-source pi coding agent built in. | `App` | 8.6k | [github.com/JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) |
+| **Open Interpreter** | Open-source terminal coding agent that lets local and open-weight models write and execute code directly. | `Tool/CLI` | 69k | [github.com/OpenInterpreter/open-interpr...](https://github.com/OpenInterpreter/open-interpreter) |
+| **Ghostty** | Fast, lightweight, GPU-accelerated native terminal emulator for macOS and Linux. | `App` | 64.9k | [github.com/ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) |
+| **fast-anything** | Targeted acceleration tool that rewrites only the performance-critical parts of a project into Rust. | `Tool/CLI` | 6.7k | [github.com/EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) |
+| **rust-anything** | CLI and agent skill for migrating apps to Rust piece by piece while automatically proving behavioral parity against the original code. | `Skill` | 14.5k | [github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) |
+| **AppStoreCompliance** | Pre-submission checker and playbook detecting 120+ Apple App Store and Google Play rejection triggers, privacy manifests, and compliance gaps. | `Tool/CLI` | 11.3k | [github.com/mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) |
 
 ## Backend, Database & Infra Dev Tools
 
-| Name | Description | Type | URL |
-|---|---|---|---|
-| **Expo Exact** | AI-friendly, Rust-backed cross-platform runtime by Expo for building web, macOS, iOS, and Linux apps without React. | `Framework/Harness` | [github.com/expo/exact](https://github.com/expo/exact) |
-| **drawDB** | Browser-based open-source database ERD editor and SQL generator requiring zero setup. | `App` | [github.com/drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) |
-| **Appwrite** | Open-source Backend-as-a-Service (BaaS) providing auth, databases, storage, functions, and hosting in one stack. | `Framework/Harness` | [github.com/appwrite/appwrite](https://github.com/appwrite/appwrite) |
-| **Floci** | Lightweight local cloud emulator for running AWS-shaped services (S3, etc.) locally with zero cloud account or paid gates. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | [github.com/floci-io/floci](https://github.com/floci-io/floci) |
-| **Arcane** | Clean, self-hosted web UI for managing Docker containers, volumes, networks, and Compose stacks. | `App` | [github.com/getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) |
-| **Coder** | Self-hosted platform provisioning isolated remote dev environments for developers and AI agents via Docker and Terraform. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1072)) | `Framework/Harness` | [github.com/coder/coder](https://github.com/coder/coder) |
-| **Supabase CLI** | Official command-line tool for managing Supabase database migrations, Edge Functions, and local stacks. | `Tool/CLI` | [github.com/supabase/cli](https://github.com/supabase/cli) |
-| **Vercel CLI** | Official CLI for controlling deployments, previews, and environment variables directly from agent loops. | `Tool/CLI` | [github.com/vercel/vercel](https://github.com/vercel/vercel) |
-| **GitHub CLI (gh)** | Official GitHub CLI for managing issues, pull requests, Actions workflows, and releases from the terminal. | `Tool/CLI` | [cli.github.com](https://cli.github.com/) |
+| Name | Description | Type | ⭐ Stars | URL |
+|---|---|---|---:|---|
+| **Expo Exact** | AI-friendly, Rust-backed cross-platform runtime by Expo for building web, macOS, iOS, and Linux apps without React. | `Framework/Harness` | 6k | [github.com/expo/exact](https://github.com/expo/exact) |
+| **drawDB** | Browser-based open-source database ERD editor and SQL generator requiring zero setup. | `App` | 40.5k | [github.com/drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) |
+| **Appwrite** | Open-source Backend-as-a-Service (BaaS) providing auth, databases, storage, functions, and hosting in one stack. | `Framework/Harness` | 58.9k | [github.com/appwrite/appwrite](https://github.com/appwrite/appwrite) |
+| **Floci** | Lightweight local cloud emulator for running AWS-shaped services (S3, etc.) locally with zero cloud account or paid gates. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 32.4k | [github.com/floci-io/floci](https://github.com/floci-io/floci) |
+| **Arcane** | Clean, self-hosted web UI for managing Docker containers, volumes, networks, and Compose stacks. | `App` | 10.9k | [github.com/getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) |
+| **Coder** | Self-hosted platform provisioning isolated remote dev environments for developers and AI agents via Docker and Terraform. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1072)) | `Framework/Harness` | 17.6k | [github.com/coder/coder](https://github.com/coder/coder) |
+| **Supabase CLI** | Official command-line tool for managing Supabase database migrations, Edge Functions, and local stacks. | `Tool/CLI` | 2.5k | [github.com/supabase/cli](https://github.com/supabase/cli) |
+| **Vercel CLI** | Official CLI for controlling deployments, previews, and environment variables directly from agent loops. | `Tool/CLI` | 16.7k | [github.com/vercel/vercel](https://github.com/vercel/vercel) |
+| **GitHub CLI (gh)** | Official GitHub CLI for managing issues, pull requests, Actions workflows, and releases from the terminal. | `Tool/CLI` | - | [cli.github.com](https://cli.github.com/) |
 
 ## MCP, APIs & Reference Collections
 
-| Name | Description | Type | URL |
-|---|---|---|---|
-| **Google MCP Toolbox (genai-toolbox)** | Open-source MCP server toolbox by Google for connecting AI agents to databases and cloud services. | `MCP` | [github.com/googleapis/genai-toolbox](https://github.com/googleapis/genai-toolbox) |
-| **awesome-mcp-servers** | Curated community directory of Model Context Protocol (MCP) servers organized by use case. | `Resource/Guide` | [github.com/punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) |
-| **public-apis** | Essential developer bookmark listing free public APIs across dozens of categories. | `Resource/Guide` | [github.com/public-apis/public-apis](https://github.com/public-apis/public-apis) |
-| **claude-quickstarts** | Official starter templates from Anthropic for rapidly building Claude API and agent projects. | `Resource/Guide` | [github.com/anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) |
-| **claude-code-tips** | Community guide compiling practical tips and workflow tricks for getting more out of Claude Code. | `Resource/Guide` | [github.com/ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips) |
-| **AG-UI** | Open standard protocol connecting AI agents to web and app frontends, designed to complement MCP and A2A. | `Framework/Harness` | [github.com/ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
+| Name | Description | Type | ⭐ Stars | URL |
+|---|---|---|---:|---|
+| **Google MCP Toolbox (genai-toolbox)** | Open-source MCP server toolbox by Google for connecting AI agents to databases and cloud services. | `MCP` | 17.1k | [github.com/googleapis/genai-toolbox](https://github.com/googleapis/genai-toolbox) |
+| **awesome-mcp-servers** | Curated community directory of Model Context Protocol (MCP) servers organized by use case. | `Resource/Guide` | 98.9k | [github.com/punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) |
+| **public-apis** | Essential developer bookmark listing free public APIs across dozens of categories. | `Resource/Guide` | 503.2k | [github.com/public-apis/public-apis](https://github.com/public-apis/public-apis) |
+| **claude-quickstarts** | Official starter templates from Anthropic for rapidly building Claude API and agent projects. | `Resource/Guide` | 22.1k | [github.com/anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) |
+| **claude-code-tips** | Community guide compiling practical tips and workflow tricks for getting more out of Claude Code. | `Resource/Guide` | 10.4k | [github.com/ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips) |
+| **AG-UI** | Open standard protocol connecting AI agents to web and app frontends, designed to complement MCP and A2A. | `Framework/Harness` | 22.7k | [github.com/ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
+| **MADR** | Markdown template standard for writing Architectural Decision Records (ADRs) and versioning them in Git, so agents and teammates share the context and trade-offs behind design decisions. ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-era-software-architecture-8-terms/)) | `Resource/Guide` | 2.7k | [github.com/adr/madr](https://github.com/adr/madr) |
 
 ## Systems, Compilers & Core Libraries
 
-| Name | Description | Type | URL |
-|---|---|---|---|
-| **RAD Debugger** | Native multi-process debugger open-sourced by Epic Games (Windows, with early Linux support). | `Tool/CLI` | [github.com/EpicGames/raddebugger](https://github.com/EpicGames/raddebugger) |
-| **LLVM Project** | Modular compiler and toolchain infrastructure powering Rust, Swift, Clang, and modern code optimization. | `Library` | [github.com/llvm/llvm-project](https://github.com/llvm/llvm-project) |
-| **{fmt}** | Modern open-source C++ text formatting library offering fast, safe, Python-like syntax. | `Library` | [github.com/fmtlib/fmt](https://github.com/fmtlib/fmt) |
-| **Modular Mojo** | High-performance programming language combining Python-friendly syntax with systems-level speed for AI. | `Library` | [github.com/modular/modular](https://github.com/modular/modular) |
+| Name | Description | Type | ⭐ Stars | URL |
+|---|---|---|---:|---|
+| **RAD Debugger** | Native multi-process debugger open-sourced by Epic Games (Windows, with early Linux support). | `Tool/CLI` | 8.9k | [github.com/EpicGames/raddebugger](https://github.com/EpicGames/raddebugger) |
+| **LLVM Project** | Modular compiler and toolchain infrastructure powering Rust, Swift, Clang, and modern code optimization. | `Library` | 41.7k | [github.com/llvm/llvm-project](https://github.com/llvm/llvm-project) |
+| **{fmt}** | Modern open-source C++ text formatting library offering fast, safe, Python-like syntax. | `Library` | 26.1k | [github.com/fmtlib/fmt](https://github.com/fmtlib/fmt) |
+| **Modular Mojo** | High-performance programming language combining Python-friendly syntax with systems-level speed for AI. | `Library` | 30.3k | [github.com/modular/modular](https://github.com/modular/modular) |
 
 ---
 

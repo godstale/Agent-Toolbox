@@ -7,7 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-224-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--06-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-227-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--06-orange?style=flat-square)
+
+> ⭐ GitHub star counts as of `2026-12-06` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -42,12 +44,12 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 71 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| 💻 **Coding & Dev Workflows** | 72 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
 | ⚡ **Productivity, Collaboration & Business** | 36 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
 | 🎨 **Media, Design & Creative** | 54 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
 | 🎮 **Game Dev & Assets** | 13 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
 | 📚 **Education, Learning & Research** | 13 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
-| 🖥️ **Local AI, Serving & Infrastructure** | 25 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
+| 🖥️ **Local AI, Serving & Infrastructure** | 27 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 12 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
 ## 📋 Quick Browse
@@ -55,7 +57,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (71)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (72)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -132,6 +134,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **fast-anything** | Targeted acceleration tool that rewrites only the performance-critical parts of a project into Rust. | [Link](https://github.com/EL4CTEO/fast-anything) |
 | **rust-anything** | CLI and agent skill for migrating apps to Rust piece by piece while automatically proving behavioral parity against the original code. | [Link](https://github.com/erkamyaman/rust-anything) |
 | **AppStoreCompliance** | Pre-submission checker and playbook detecting 120+ Apple App Store and Google Play rejection triggers, privacy manifests, and compliance gaps. | [Link](https://github.com/mjmirza/app-store-compliance) |
+| **MADR** | Markdown template standard for writing Architectural Decision Records (ADRs) and versioning them in Git, so agents and teammates share the context and trade-offs behind design decisions. | [Link](https://github.com/adr/madr) |
 
 </details>
 
@@ -292,7 +295,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>🖥️ Local AI, Serving & Infrastructure (25)</strong> — click to expand</summary>
+<summary><strong>🖥️ Local AI, Serving & Infrastructure (27)</strong> — click to expand</summary>
 
 👉 [Open full category page (`06-local-ai-and-infra/README.md`)](06-local-ai-and-infra/README.md)
 
@@ -323,6 +326,8 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **ggml** | Foundational C/C++ tensor library for machine learning and quantization that powers llama.cpp and local LLM runtimes. | [Link](https://github.com/ggml-org/ggml) |
 | **Magpie (yetone/magpie)** | Open-source local gateway pooling multiple AI coding subscriptions (Claude, ChatGPT, Copilot, etc.) with automatic quota fallback. | [Link](https://github.com/yetone/magpie) |
 | **SubQ Savant** | Ultra-long-context AI model capable of reading and reasoning over up to 4 million tokens in a single pass. | [Link](https://subq.ai/introducing-subq-savant) |
+| **FlashAttention** | Open-source kernel library that tiles attention in on-chip GPU memory (SRAM) to cut the memory I/O bottleneck of exact attention. | [Link](https://github.com/Dao-AILab/flash-attention) |
+| **DeepSeek-V3** | Open-weight Mixture-of-Experts language model that uses Multi-Head Latent Attention (MLA) to sharply reduce KV cache memory. | [Link](https://github.com/deepseek-ai/DeepSeek-V3) |
 
 </details>
 

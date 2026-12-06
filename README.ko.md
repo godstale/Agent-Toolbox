@@ -7,7 +7,9 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-224-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--06-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-227-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--06-orange?style=flat-square)
+
+> ⭐ GitHub 스타 수 기준일: `2026-12-06` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -42,12 +44,12 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
-| 💻 **IT · 코딩 & 개발 워크플로우** | 71개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
+| 💻 **IT · 코딩 & 개발 워크플로우** | 72개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
 | ⚡ **생산성 · 협업 & 비즈니스** | 36개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
 | 🎨 **미디어 · 디자인 & 크리에이티브** | 54개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
 | 🎮 **게임 개발 & 에셋 제작** | 13개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
 | 📚 **교육 · 학습 & 연구** | 13개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
-| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 25개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
+| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 27개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
 | 🛡️ **보안 · 역공학 & OSINT** | 12개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
 
 ## 📋 전체 목록 한눈에 보기 (Quick Browse)
@@ -55,7 +57,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 각 분야를 클릭해 펼쳐 보거나, 분야별 폴더의 `README.ko.md`에서 세부 분류별로 열람할 수 있습니다.
 
 <details>
-<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (71개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (72개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`01-coding-and-dev/README.ko.md`)](01-coding-and-dev/README.ko.md)
 
@@ -132,6 +134,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **fast-anything** | 기존 프로젝트에서 성능 병목이 되는 필요한 부분만 선별해 Rust로 변환·가속해 주는 도구. | [링크](https://github.com/EL4CTEO/fast-anything) |
 | **rust-anything** | 기존 앱(TS·Python·Go 등)을 Rust로 단계적 마이그레이션하면서 입출력 동작 동등성까지 자동 검증해 주는 CLI·에이전트 스킬. | [링크](https://github.com/erkamyaman/rust-anything) |
 | **AppStoreCompliance** | 애플 App Store·구글 Play 제출 전 120여 종 심사 거절 원인과 개인정보·규제 준수 여부를 사전 점검해 주는 도구·플레이북. | [링크](https://github.com/mjmirza/app-store-compliance) |
+| **MADR** | 마크다운으로 아키텍처 결정 기록(ADR)을 작성하고 Git으로 관리하는 오픈소스 템플릿 표준. AI 에이전트에게 설계 결정의 배경과 트레이드오프를 전달하는 데 유용. | [링크](https://github.com/adr/madr) |
 
 </details>
 
@@ -292,7 +295,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (25개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (27개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`06-local-ai-and-infra/README.ko.md`)](06-local-ai-and-infra/README.ko.md)
 
@@ -323,6 +326,8 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **ggml** | llama.cpp 등의 기반이 되는 C/C++ 텐서 연산·양자화 핵심 라이브러리. | [링크](https://github.com/ggml-org/ggml) |
 | **Magpie (yetone/magpie)** | Claude, ChatGPT, Copilot 등 여러 AI 코딩 구독을 로컬 게이트웨이 하나로 묶어 한도 소진 시 자동 전환·이어쓰기를 지원하는 도구. | [링크](https://github.com/yetone/magpie) |
 | **SubQ Savant** | 최대 400만 토큰의 초장문 컨텍스트를 한 번에 읽고 처리하는 장문 특화 AI 모델. | [링크](https://subq.ai/introducing-subq-savant) |
+| **FlashAttention** | GPU 온칩 메모리(SRAM) 타일링으로 정확한 어텐션 연산의 메모리 I/O 병목을 줄이는 오픈소스 커널 라이브러리. | [링크](https://github.com/Dao-AILab/flash-attention) |
+| **DeepSeek-V3** | Multi-Head Latent Attention(MLA)으로 KV 캐시 메모리를 크게 줄인 오픈 웨이트 MoE 언어 모델. | [링크](https://github.com/deepseek-ai/DeepSeek-V3) |
 
 </details>
 

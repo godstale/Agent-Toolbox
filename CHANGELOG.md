@@ -6,6 +6,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [Unreleased]
+
+### Added
+- **3 new entries** (catalog: **224 → 227 tools**), each linked to its Korean deep-dive post:
+  - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +1):** `MADR` — Markdown template standard for Architectural Decision Records (ADRs).
+  - **🖥️ Local AI, Serving & Infrastructure (`06-local-ai-and-infra`, +2):** `FlashAttention` — IO-aware exact-attention GPU kernels; `DeepSeek-V3` — open-weight MoE model using Multi-Head Latent Attention (MLA).
+- **GitHub popularity data:**
+  - New `scripts/update_stars.py` reads every entry with a `github.com` URL, fetches `stargazers_count` via `gh api`, appends a dated snapshot to the new `data/stars_history.json`, and writes `stars` / `stars_week_delta` (against the newest snapshot at least 7 days old; `null` until a week of history exists) plus `meta.stars_updated_at` into `data/tools.json`. Renamed repos follow the API redirect; missing or private repos are reported and skipped without failing the run.
+  - First snapshot (2026-12-06): 196 repos updated, 6 repos not found (HTTP 404).
+  - `scripts/build_docs.py` validates and carries the new fields, adds a **⭐ Stars** column to the category READMEs, and shows the star date in `README.md` / `README.ko.md`.
+  - The search web app (`docs/index.html`) gains **Sort: Popular (stars)** and **Sort: Rising this week** (also via `?sort=popular|rising`), plus a star count and weekly gain on each card.
+
+### Changed
+- Regenerated all bilingual READMEs and synced `docs/tools.json`.
+
+---
+
 ## [1.0.1] - 2026-12-06
 
 ### Added

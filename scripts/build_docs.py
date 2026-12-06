@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import shutil
+import re
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import quote_plus
@@ -34,8 +35,20 @@ def make_anchor(text: str) -> str:
     return "-".join(anchor.split())
 
 
+def fmt_stars(n: int | None) -> str:
+    """Compact star count for tables: 950 -> '950', 12345 -> '12.3k', None -> '-'."""
+    if n is None:
+        return "-"
+    if n >= 1000:
+        return f"{n / 1000:.1f}k".replace(".0k", "k")
+    return str(n)
+
+
 def validate_data(data: dict) -> None:
     cat_ids = {c["id"] for c in data["categories"]}
+    stars_date = data["meta"].get("stars_updated_at")
+    if stars_date is not None and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(stars_date)):
+        raise ValueError(f"meta.stars_updated_at must be YYYY-MM-DD, got {stars_date!r}")
     seen = set()
     for idx, t in enumerate(data["tools"]):
         for field in ("name", "description", "description_en", "url", "category"):
@@ -43,10 +56,29 @@ def validate_data(data: dict) -> None:
                 raise ValueError(f"Tool #{idx} missing required field '{field}': {t}")
         if t["category"] not in cat_ids:
             raise ValueError(f"Tool '{t['name']}' has unknown category '{t['category']}'")
+        # Optional popularity fields written by scripts/update_stars.py.
+        stars = t.get("stars")
+        if stars is not None and (not isinstance(stars, int) or isinstance(stars, bool) or stars < 0):
+            raise ValueError(f"Tool '{t['name']}' has invalid 'stars': {stars!r}")
+        delta = t.get("stars_week_delta")
+        if delta is not None and (not isinstance(delta, int) or isinstance(delta, bool)):
+            raise ValueError(f"Tool '{t['name']}' has invalid 'stars_week_delta': {delta!r}")
+        if delta is not None and stars is None:
+            raise ValueError(f"Tool '{t['name']}' has 'stars_week_delta' without 'stars'")
         key = (t["name"].lower(), t["url"].lower())
         if key in seen:
             raise ValueError(f"Duplicate tool entry: {t['name']} ({t['url']})")
         seen.add(key)
+
+
+def stars_note_en(meta: dict) -> str:
+    d = meta.get("stars_updated_at")
+    return f" · ⭐ GitHub stars as of `{d}`" if d else ""
+
+
+def stars_note_ko(meta: dict) -> str:
+    d = meta.get("stars_updated_at")
+    return f" · ⭐ GitHub 스타 기준일: `{d}`" if d else ""
 
 
 def lang_switcher(lang: str) -> str:
@@ -78,7 +110,7 @@ def build_category_readme(
             f"[📂 Search in GitHub]({meta['repo_url']}/search?q=path%3A{cat['id']})"
         )
         lines.append("")
-        lines.append(f"**{len(tools)} tools** listed · Last updated: `{meta['updated_at']}`")
+        lines.append(f"**{len(tools)} tools** listed · Last updated: `{meta['updated_at']}`{stars_note_en(meta)}")
         lines.append("")
         lines.append("## Subcategories")
     else:
@@ -88,7 +120,7 @@ def build_category_readme(
             f"[📂 GitHub 내 검색]({meta['repo_url']}/search?q=path%3A{cat['id']})"
         )
         lines.append("")
-        lines.append(f"총 **{len(tools)}개** 항목 수록 · 최종 업데이트: `{meta['updated_at']}`")
+        lines.append(f"총 **{len(tools)}개** 항목 수록 · 최종 업데이트: `{meta['updated_at']}`{stars_note_ko(meta)}")
         lines.append("")
         lines.append("## 세부 분류 목차")
 
@@ -106,10 +138,10 @@ def build_category_readme(
         lines.append(f"## {sub}")
         lines.append("")
         if is_en:
-            lines.append("| Name | Description | Type | URL |")
+            lines.append("| Name | Description | Type | ⭐ Stars | URL |")
         else:
-            lines.append("| 이름 (Name) | 설명 (Description) | 유형 | 바로가기 (URL) |")
-        lines.append("|---|---|---|---|")
+            lines.append("| 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |")
+        lines.append("|---|---|---|---:|---|")
         for t in items:
             raw_name = t.get("name_en", t["name"]) if is_en else t["name"]
             raw_desc = t["description_en"] if is_en else t["description"]
@@ -123,7 +155,7 @@ def build_category_readme(
             short_link = url.replace("https://", "").replace("http://", "").rstrip("/")
             if len(short_link) > 42:
                 short_link = short_link[:39] + "..."
-            lines.append(f"| **{name}** | {desc} | {ttype} | [{short_link}]({url}) |")
+            lines.append(f"| **{name}** | {desc} | {ttype} | {fmt_stars(t.get('stars'))} | [{short_link}]({url}) |")
         lines.append("")
 
     lines.append("---")
@@ -291,6 +323,18 @@ def build_root_readme(data: dict, lang: str, guides_data: dict | None = None) ->
         f"![Updated](https://img.shields.io/badge/Updated-{meta['updated_at'].replace('-', '--')}-orange?style=flat-square)"
     )
     lines.append("")
+    if meta.get("stars_updated_at"):
+        if is_en:
+            lines.append(
+                f"> ⭐ GitHub star counts as of `{meta['stars_updated_at']}` "
+                "(refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**."
+            )
+        else:
+            lines.append(
+                f"> ⭐ GitHub 스타 수 기준일: `{meta['stars_updated_at']}` "
+                "(`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다."
+            )
+        lines.append("")
 
     # Search section
     if is_en:
