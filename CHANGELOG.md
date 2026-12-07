@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+- **Moved GitHub repos (2026-12-07):** `Ponytail` → `https://github.com/DietrichGebert/ponytail` and `HyperFrames` → `https://github.com/heygen-com/hyperframes` (old URLs returned 404); star counts refreshed (5 other 404 entries left unchanged).
+
 ### Added
 - **3 new entries** (catalog: **224 → 227 tools**), each linked to its Korean deep-dive post:
   - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +1):** `MADR` — Markdown template standard for Architectural Decision Records (ADRs).

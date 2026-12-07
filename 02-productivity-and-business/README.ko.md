@@ -27,7 +27,7 @@
 | **Meetily** | 클라우드 전송 없이 로컬에서 회의를 실시간 받아쓰고 화자 구분과 요약까지 처리하는 오픈소스 AI 회의 비서. | `App` | - | [github.com/meetily-ai/meetily](https://github.com/meetily-ai/meetily) |
 | **i-have-adhd** | AI 에이전트가 긴 서론에 핵심을 묻어버리지 않고 결론부터 명확하게 답하도록 유도하는 응답 스타일 스킬. | `Skill` | 65.1k | [github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
 | **Univer** | 엑셀 스프레드시트, 워드 문서, 슬라이드 편집기를 웹 애플리케이션에 직접 내장할 수 있는 오픈소스 라이브러리. | `Library` | 32.6k | [github.com/dream-num/univer](https://github.com/dream-num/univer) |
-| **Ghost Downloader 3** | 일반 파일, 토렌트(Magnet/BT), 스트림 영상(M3U8/DASH)까지 앱 하나로 고속 멀티스레드 다운로드하는 크로스플랫폼 오픈소스 앱. | `App` | 25k | [github.com/XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
+| **Ghost Downloader 3** | 일반 파일, 토렌트(Magnet/BT), 스트림 영상(M3U8/DASH)까지 앱 하나로 고속 멀티스레드 다운로드하는 크로스플랫폼 오픈소스 앱. | `App` | 25.1k | [github.com/XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
 
 ## 에이전트 메모리 · 위키 & 컨텍스트
 
@@ -39,7 +39,7 @@
 | **context-mode** | 코딩 에이전트의 컨텍스트 창이 불필요한 출력으로 빠르게 차는 현상을 줄여주는 보조 도구. | `Tool/CLI` | 35k | [github.com/mksglu/context-mode](https://github.com/mksglu/context-mode) |
 | **WeKnora** | 사내 문서를 넣으면 AI 에이전트가 상호 연결된 구조화 위키로 자동 정리해 주는 텐센트 오픈소스 지식 플랫폼. | `App` | 39k | [github.com/Tencent/WeKnora](https://github.com/Tencent/WeKnora) |
 | **Semantica** | AI가 대화와 문서의 맥락을 지식 그래프로 기억하고 답변의 출처 근거까지 추적하게 하는 메모리 인프라. | `Framework/Harness` | - | [github.com/semantica-ai](https://github.com/semantica-ai) |
-| **NVIDIA Auto-Ontology** | 사내 DB 스키마와 비즈니스 용어를 온톨로지로 컴파일해 자연어 질문을 정확한 SQL로 변환하는 오픈소스 프레임워크. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 19.5k | [github.com/NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) |
+| **NVIDIA Auto-Ontology** | 사내 DB 스키마와 비즈니스 용어를 온톨로지로 컴파일해 자연어 질문을 정확한 SQL로 변환하는 오픈소스 프레임워크. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 19.6k | [github.com/NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) |
 | **Headroom** | 도구 출력·로그·JSON·RAG 청크를 LLM에 보내기 전에 로컬에서 압축해 입력 토큰을 줄이는 라이브러리·프록시·MCP 서버 (Apache-2.0, 효과는 제작자 벤치마크 기준). ([심층 가이드](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Library` | 81.7k | [github.com/headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) |
 
 ## 웹 수집 · 리서치 & 자동화

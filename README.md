@@ -68,7 +68,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **addyosmani/agent-skills** | Production-grade coding agent skills by Addy Osmani covering spec, plan, build, test, review, simplify, and ship stages. | [Link](https://github.com/addyosmani/agent-skills) |
 | **pstack (Lauren Tan)** | Practical coding agent plugin and skill suite by Lauren Tan for structured implementation and verification loops. | [Link](https://github.com/cursor/plugins/tree/main/pstack) |
 | **Andrej Karpathy Skills** | Coding efficiency skills inspired by Andrej Karpathy to prevent code bloat and unnecessary edits to surrounding files. | [Link](https://github.com/forrestchang/andrej-karpathy-skills) |
-| **Ponytail** | Concise senior-developer style coding skill focused on saving tokens and avoiding over-engineered code. | [Link](https://github.com/alexphelps/ponytail) |
+| **Ponytail** | Concise senior-developer style coding skill focused on saving tokens and avoiding over-engineered code. | [Link](https://github.com/DietrichGebert/ponytail) |
 | **unclebob/ub-mode** | Agent skill applying Robert C. Martin's (Uncle Bob) Clean Code discipline and TDD workflow. | [Link](https://github.com/unclebob/ub-mode) |
 | **GoogleChrome/modern-web-guidance-src** | Official Google Chrome skill and CLI guiding coding agents to use modern HTML, CSS, native browser APIs, and Baseline standards. | [Link](https://github.com/GoogleChrome/modern-web-guidance-src) |
 | **anthropics/skills (incl. Skill Creator)** | Official Anthropic agent skills repository, including document workflows (pptx, xlsx) and Skill Creator for building and evaluating skills. | [Link](https://github.com/anthropics/skills) |
@@ -196,7 +196,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 
 | Name | Description | URL |
 |---|---|---|
-| **HyperFrames** | Deterministic code-to-video engine that renders agent-written HTML/CSS/GSAP animations via headless Chrome. | [Link](https://github.com/heygen/hyperframes) |
+| **HyperFrames** | Deterministic code-to-video engine that renders agent-written HTML/CSS/GSAP animations via headless Chrome. | [Link](https://github.com/heygen-com/hyperframes) |
 | **Remotion** | Leading open-source framework for creating and rendering motion graphics and videos programmatically with React. | [Link](https://www.remotion.dev/showcase) |
 | **OpenMontage** | Multi-agent open-source video pipeline that analyzes reference reels, plans scenes, and edits complete videos. | [Link](https://github.com/calesthio/OpenMontage) |
 | **MoneyPrinterTurbo** | Open-source tool that generates full short-form videos (script, voiceover, subtitles, music) from a single topic line. | [Link](https://github.com/harry0703/MoneyPrinterTurbo) |

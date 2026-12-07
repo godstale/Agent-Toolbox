@@ -27,7 +27,7 @@
 | **Meetily** | Local-first open-source AI meeting assistant providing real-time transcription, speaker diarization, and summaries without cloud upload. | `App` | - | [github.com/meetily-ai/meetily](https://github.com/meetily-ai/meetily) |
 | **i-have-adhd** | Response-style skill that forces AI agents to lead with the conclusion instead of burying answers under long preambles. | `Skill` | 65.1k | [github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
 | **Univer** | Open-source full-stack library for embedding Excel-like spreadsheets, docs, and slide editors directly into web apps. | `Library` | 32.6k | [github.com/dream-num/univer](https://github.com/dream-num/univer) |
-| **Ghost Downloader 3** | Cross-platform open-source multi-threaded download manager handling HTTP files, BitTorrent/Magnet, and M3U8/DASH video streams in one app. | `App` | 25k | [github.com/XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
+| **Ghost Downloader 3** | Cross-platform open-source multi-threaded download manager handling HTTP files, BitTorrent/Magnet, and M3U8/DASH video streams in one app. | `App` | 25.1k | [github.com/XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
 
 ## Agent Memory, Wikis & Context
 
@@ -39,7 +39,7 @@
 | **context-mode** | Utility that prevents coding agents from quickly exhausting their context window with verbose tool output. | `Tool/CLI` | 35k | [github.com/mksglu/context-mode](https://github.com/mksglu/context-mode) |
 | **WeKnora** | Open-source Tencent platform that turns internal documents into an interlinked wiki maintained by agents. | `App` | 39k | [github.com/Tencent/WeKnora](https://github.com/Tencent/WeKnora) |
 | **Semantica** | Graph-based memory infrastructure allowing AI agents to recall context while tracking source provenance. | `Framework/Harness` | - | [github.com/semantica-ai](https://github.com/semantica-ai) |
-| **NVIDIA Auto-Ontology** | Open-source framework that compiles database schemas and business terms into an ontology for reliable natural-language Text-to-SQL. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 19.5k | [github.com/NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) |
+| **NVIDIA Auto-Ontology** | Open-source framework that compiles database schemas and business terms into an ontology for reliable natural-language Text-to-SQL. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 19.6k | [github.com/NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) |
 | **Headroom** | Library, local proxy, and MCP server that compresses tool outputs, logs, JSON, and RAG chunks before they reach the LLM to cut input tokens (Apache-2.0; savings are the maintainers' own benchmarks). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Library` | 81.7k | [github.com/headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) |
 
 ## Web Scraping, Research & Automation

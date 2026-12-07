@@ -29,7 +29,7 @@
 | **addyosmani/agent-skills** | 애디 오스마니가 정리한 프로덕트 수준 에이전트 스킬 모음 (spec, plan, build, test, review, simplify, ship 단계 지원). ([심층 가이드](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 123.2k | [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) |
 | **pstack (Lauren Tan)** | 로렌 탄이 공개한 실전 코딩 에이전트 플러그인·스킬 묶음. 단계별 구현과 검증 루프를 구조화. ([심층 가이드](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 22.2k | [github.com/cursor/plugins/tree/main/pstack](https://github.com/cursor/plugins/tree/main/pstack) |
 | **Andrej Karpathy Skills** | 안드레이 카파시의 조언을 바탕으로 AI가 과도하게 코드를 부풀리거나 주변 코드를 건드리지 않게 제어하는 코딩 효율화 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=801)) | `Skill` | 239.1k | [github.com/forrestchang/andrej-karpathy...](https://github.com/forrestchang/andrej-karpathy-skills) |
-| **Ponytail** | 토큰 절약과 불필요한 코드 작성을 줄이기 위한 간결한 시니어 개발자 스타일 코딩 스킬. | `Skill` | - | [github.com/alexphelps/ponytail](https://github.com/alexphelps/ponytail) |
+| **Ponytail** | 토큰 절약과 불필요한 코드 작성을 줄이기 위한 간결한 시니어 개발자 스타일 코딩 스킬. | `Skill` | 206.3k | [github.com/DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
 | **unclebob/ub-mode** | '클린 코드' 저자 로버트 C. 마틴(엉클 밥)의 개발 규율과 TDD 원칙을 에이전트에 적용하는 스킬. | `Skill` | 9.3k | [github.com/unclebob/ub-mode](https://github.com/unclebob/ub-mode) |
 | **Vercel Skills CLI** | 여러 AI 코딩 에이전트에 Agent Skills를 설치·관리하는 Vercel Labs의 공개 CLI (npx skills, MIT). OpenGame 진입 스킬 설치에도 사용. ([심층 가이드](https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/)) | `Tool/CLI` | 42.7k | [github.com/vercel-labs/skills](https://github.com/vercel-labs/skills) |
 
@@ -63,7 +63,7 @@
 | **Nodeterm** | 여러 AI 에이전트 터미널을 무한 캔버스 위에 노드 형태로 띄워두고 상태를 한눈에 모니터링하는 앱. ([심층 가이드](https://godstale.mycafe24.com/?p=848)) | `App` | 2.6k | [github.com/eneskirca/nodeterm](https://github.com/eneskirca/nodeterm) |
 | **Hermes Agent** | Nous Research의 오픈소스 로컬 AI 에이전트 및 봇 모드 실행 프레임워크. ([심층 가이드](https://godstale.mycafe24.com/?p=804)) | `Framework/Harness` | 268.9k | [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) |
 | **LoopForge** | 텐센트가 공개한 AI 에이전트 팀 협업·위임 워크스페이스. 여러 에이전트에게 팀 단위 작업을 체계적으로 맡기고 관리. | `Framework/Harness` | 6.5k | [github.com/Tencent/LoopForge](https://github.com/Tencent/LoopForge) |
-| **Orca** | Claude Code, Codex, Grok 등 본인 구독 에이전트를 데스크톱·모바일·원격 런타임에서 병렬 실행하고 Git 워크트리 격리·봇으로 자동화하는 오픈소스 에이전트 IDE (MIT). ([심층 가이드](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `App` | 162.2k | [github.com/stablyai/orca](https://github.com/stablyai/orca) |
+| **Orca** | Claude Code, Codex, Grok 등 본인 구독 에이전트를 데스크톱·모바일·원격 런타임에서 병렬 실행하고 Git 워크트리 격리·봇으로 자동화하는 오픈소스 에이전트 IDE (MIT). ([심층 가이드](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `App` | 162.3k | [github.com/stablyai/orca](https://github.com/stablyai/orca) |
 
 ## 코드 리뷰 · 분석 · 지식 그래프
 
@@ -96,7 +96,7 @@
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **CLI-Anything** | GUI 프로그램이나 일반 소프트웨어를 CLI 명령으로 감싸 에이전트가 실행할 수 있게 해주는 스킬·도구. | `Skill` | 71.6k | [github.com/HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) |
+| **CLI-Anything** | GUI 프로그램이나 일반 소프트웨어를 CLI 명령으로 감싸 에이전트가 실행할 수 있게 해주는 스킬·도구. | `Skill` | 71.7k | [github.com/HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) |
 | **JetBrains Thinkrail** | JetBrains 인큐베이터에서 공개한 가벼운 데스크톱 AI 코딩 도구 (오픈소스 코딩 에이전트 pi 내장). | `App` | 8.6k | [github.com/JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) |
 | **Open Interpreter** | 로컬 및 오픈 모델이 터미널에서 직접 코드를 실행해 작업을 처리하도록 돕는 오픈소스 코딩 에이전트. | `Tool/CLI` | 69k | [github.com/OpenInterpreter/open-interpr...](https://github.com/OpenInterpreter/open-interpreter) |
 | **Ghostty** | GPU 가속과 네이티브 UI를 지원하는 빠르고 가벼운 macOS·Linux용 터미널 에뮬레이터. | `App` | 65k | [github.com/ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) |

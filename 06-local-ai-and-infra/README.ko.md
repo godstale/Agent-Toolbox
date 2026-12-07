@@ -21,7 +21,7 @@
 |---|---|---|---:|---|
 | **llama.cpp** | GGUF 포맷 기반으로 일반 PC와 서버에서 로컬 LLM을 빠르고 정밀하게 추론하는 C/C++ 표준 엔진. ([심층 가이드](https://godstale.mycafe24.com/?p=1100)) | `Framework/Harness` | 138k | [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) |
 | **vLLM** | PagedAttention 기반으로 대규모 동시 요청을 고처리량으로 서빙하는 프로덕션 LLM 추론 엔진. ([심층 가이드](https://godstale.mycafe24.com/?p=1100)) | `Framework/Harness` | 98.4k | [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm) |
-| **Strata** | 초거대 로컬 MoE 모델을 소비자 하드웨어에서 효율적으로 구동하기 위한 로컬 추론 엔진. ([심층 가이드](https://godstale.mycafe24.com/?p=1100)) | `Framework/Harness` | 55.5k | [github.com/Niko1221/Strata](https://github.com/Niko1221/Strata) |
+| **Strata** | 초거대 로컬 MoE 모델을 소비자 하드웨어에서 효율적으로 구동하기 위한 로컬 추론 엔진. ([심층 가이드](https://godstale.mycafe24.com/?p=1100)) | `Framework/Harness` | 55.6k | [github.com/Niko1221/Strata](https://github.com/Niko1221/Strata) |
 | **Colibri** | 수천억 파라미터급 초대형 모델을 RAM에 다 올리지 않고 필요한 부분만 SSD 디스크에서 꺼내 구동하는 로컬 LLM 엔진. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 55.2k | [github.com/JustVugg/colibri](https://github.com/JustVugg/colibri) |
 | **AirLLM** | 모델 레이어를 한 장씩만 GPU 메모리에 올려 적은 VRAM에서도 대형 LLM을 추론할 수 있게 해주는 도구. | `Library` | 44k | [github.com/lyogavin/airllm](https://github.com/lyogavin/airllm) |
 | **FreeToken** | 자주 쓰는 모델 가중치만 GPU에 올려 8GB 노트북에서도 로컬 대형 코딩 모델을 빠르게 실행하는 추론 도구 (Linux+NVIDIA). ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 17.9k | [github.com/FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) |

@@ -21,7 +21,7 @@
 | **openai/codex-security** | 저장소의 위협 모델을 세우고 취약점 후보를 샌드박스에서 검증한 뒤 패치까지 제안하는 OpenAI 공식 보안 CLI·SDK. ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | 14.6k | [github.com/openai/codex-security](https://github.com/openai/codex-security) |
 | **Cloudflare security-audit-skill** | 코딩 에이전트를 독립적이고 일관된 보안 감사관으로 동작하게 만드는 Cloudflare 오픈소스 다단계 감사 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Skill` | 83k | [github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
 | **NVIDIA SkillSpector** | 외부에서 받은 AI 에이전트 스킬 내부의 악성 명령이나 프롬프트 인젝션을 탐지하는 NVIDIA 보안 스캐너. | `Tool/CLI` | 29.1k | [github.com/NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
-| **Claude-BugHunter** | 버그 바운티와 모의 해킹 점검 절차를 정리한 스킬 묶음 (반드시 본인 소유 또는 서면 허가를 받은 자산에만 사용). ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `Skill` | 36.1k | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
+| **Claude-BugHunter** | 버그 바운티와 모의 해킹 점검 절차를 정리한 스킬 묶음 (반드시 본인 소유 또는 서면 허가를 받은 자산에만 사용). ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `Skill` | 36.2k | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
 
 ## 리버스 엔지니어링 & 클린룸 분석
 

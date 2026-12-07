@@ -19,7 +19,7 @@
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **HyperFrames** | 에이전트가 작성한 HTML/CSS/GSAP 코드를 헤드리스 크롬으로 결정론적 영상으로 렌더링하는 코드형 비디오 엔진. ([심층 가이드](https://godstale.mycafe24.com/?p=1071)) | `Framework/Harness` | - | [github.com/heygen/hyperframes](https://github.com/heygen/hyperframes) |
+| **HyperFrames** | 에이전트가 작성한 HTML/CSS/GSAP 코드를 헤드리스 크롬으로 결정론적 영상으로 렌더링하는 코드형 비디오 엔진. ([심층 가이드](https://godstale.mycafe24.com/?p=1071)) | `Framework/Harness` | 96.9k | [github.com/heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | **Remotion** | React 코드로 모션그래픽과 영상을 프로그래밍 방식으로 제작·렌더링하는 대표 오픈소스 프레임워크. ([심층 가이드](https://godstale.mycafe24.com/?p=1086)) | `Framework/Harness` | - | [www.remotion.dev/showcase](https://www.remotion.dev/showcase) |
 | **OpenMontage** | 참고 릴스 분석부터 기획·편집까지 다중 에이전트 파이프라인으로 영상을 자동 제작하는 오픈소스 도구. | `Framework/Harness` | 86.1k | [github.com/calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) |
 | **MoneyPrinterTurbo** | 주제 한 줄만 입력하면 대본, 음성, 자막, 배경음악까지 결합된 숏폼 영상을 자동 생성하는 오픈소스 도구. ([심층 가이드](https://godstale.mycafe24.com/?p=852)) | `App` | 148.2k | [github.com/harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) |
@@ -63,7 +63,7 @@
 | **TRELLIS.2 (Microsoft)** | 사진이나 문장으로 고품질 3D 에셋을 생성하고 재질이나 일부 영역만 부분 수정할 수 있는 마이크로소프트 오픈소스 3D 모델. ([심층 가이드](https://godstale.mycafe24.com/?p=855)) | `Model` | 13.5k | [github.com/microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) |
 | **Modly** | 로컬 그래픽카드를 활용해 이미지나 프롬프트에서 3D 모델을 생성하는 오픈소스 도구. | `App` | 8.9k | [github.com/lightningpixel/modly](https://github.com/lightningpixel/modly) |
 | **Rodin Gen-2.5 (Hyper3D)** | 단일 이미지나 텍스트에서 정교한 3D 메시와 텍스처를 생성하는 상용 3D 생성 플랫폼. | `App` | - | [hyper3d.ai](https://hyper3d.ai/) |
-| **text-to-cad** | 자연어 설명으로 3D 부품을 설계하고 STEP·STL·3MF·GLB 파일로 출력하는 오픈소스 CAD 도구. | `Tool/CLI` | 28.2k | [github.com/earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
+| **text-to-cad** | 자연어 설명으로 3D 부품을 설계하고 STEP·STL·3MF·GLB 파일로 출력하는 오픈소스 CAD 도구. | `Tool/CLI` | 28.3k | [github.com/earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
 | **Pascal Editor** | 브라우저에서 바로 실행되며 MCP와 에이전트 스킬을 기본 지원하는 오픈소스 3D 건축 설계 도구. | `App` | 26.1k | [github.com/pascalorg/editor](https://github.com/pascalorg/editor) |
 | **Three.js** | 웹 브라우저에서 WebGL·WebGPU 기반 3D 씬과 인터랙티브 그래픽을 구현하는 표준 자바스크립트 라이브러리. | `Library` | 120.6k | [github.com/mrdoob/three.js](https://github.com/mrdoob/three.js) |
 | **Anime.js** | 가볍고 직관적인 문법으로 웹 2D·SVG·CSS 애니메이션을 구현하는 MIT 라이선스 라이브러리. | `Library` | 75.6k | [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) |
@@ -88,7 +88,7 @@
 | **diagram-design** | Claude Code로 27종의 고품질 아키텍처·개념 다이어그램을 자체완결 HTML로 생성하는 스킬. | `Skill` | 80.2k | [github.com/cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) |
 | **kill-ai-slop** | AI가 생성한 UI와 디자인 결과물에서 천편일률적인 AI 특유의 느낌을 걷어내는 보정 스킬. | `Skill` | 1.5k | [github.com/yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) |
 | **im-not-ai / humanizer** | AI가 작성한 글의 번역투와 기계적 패턴을 자연스러운 사람 문체로 다듬어 주는 글쓰기 후처리 스킬. | `Skill` | 77.9k | [github.com/blader/humanizer](https://github.com/blader/humanizer) |
-| **VoltAgent/awesome-design-md** | 유명 서비스들의 디자인 시스템과 UI 규칙을 AI 에이전트가 바로 읽을 수 있는 마크다운(DESIGN.md)으로 정리한 큐레이션 저장소. | `Resource/Guide` | 136.4k | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
+| **VoltAgent/awesome-design-md** | 유명 서비스들의 디자인 시스템과 UI 규칙을 AI 에이전트가 바로 읽을 수 있는 마크다운(DESIGN.md)으로 정리한 큐레이션 저장소. | `Resource/Guide` | 136.5k | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
 | **OpenDesign** | OpenGame을 만든 nexu-io의 로컬 우선 오픈소스 협업 AI 디자인 워크스페이스. 모션·프로토타입·웹사이트·영상 등을 에이전트와 함께 제작 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/)) | `App` | 111.4k | [github.com/nexu-io/open-design](https://github.com/nexu-io/open-design) |
 
 ---

@@ -21,7 +21,7 @@
 | **openai/codex-security** | Official OpenAI AppSec CLI and SDK that builds threat models, verifies vulnerabilities in sandboxes, and proposes patches. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | 14.6k | [github.com/openai/codex-security](https://github.com/openai/codex-security) |
 | **Cloudflare security-audit-skill** | Open-source multi-stage security audit skill from Cloudflare turning coding agents into consistent security reviewers. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Skill` | 83k | [github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
 | **NVIDIA SkillSpector** | Security scanner from NVIDIA that inspects third-party agent skills for hidden malware and prompt injection. | `Tool/CLI` | 29.1k | [github.com/NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
-| **Claude-BugHunter** | Bug bounty and penetration-testing workflow skills (use strictly on owned or written-authorized targets). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Skill` | 36.1k | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
+| **Claude-BugHunter** | Bug bounty and penetration-testing workflow skills (use strictly on owned or written-authorized targets). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Skill` | 36.2k | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
 
 ## Reverse Engineering & Clean-Room Analysis
 

@@ -68,7 +68,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **addyosmani/agent-skills** | 애디 오스마니가 정리한 프로덕트 수준 에이전트 스킬 모음 (spec, plan, build, test, review, simplify, ship 단계 지원). | [링크](https://github.com/addyosmani/agent-skills) |
 | **pstack (Lauren Tan)** | 로렌 탄이 공개한 실전 코딩 에이전트 플러그인·스킬 묶음. 단계별 구현과 검증 루프를 구조화. | [링크](https://github.com/cursor/plugins/tree/main/pstack) |
 | **Andrej Karpathy Skills** | 안드레이 카파시의 조언을 바탕으로 AI가 과도하게 코드를 부풀리거나 주변 코드를 건드리지 않게 제어하는 코딩 효율화 스킬. | [링크](https://github.com/forrestchang/andrej-karpathy-skills) |
-| **Ponytail** | 토큰 절약과 불필요한 코드 작성을 줄이기 위한 간결한 시니어 개발자 스타일 코딩 스킬. | [링크](https://github.com/alexphelps/ponytail) |
+| **Ponytail** | 토큰 절약과 불필요한 코드 작성을 줄이기 위한 간결한 시니어 개발자 스타일 코딩 스킬. | [링크](https://github.com/DietrichGebert/ponytail) |
 | **unclebob/ub-mode** | '클린 코드' 저자 로버트 C. 마틴(엉클 밥)의 개발 규율과 TDD 원칙을 에이전트에 적용하는 스킬. | [링크](https://github.com/unclebob/ub-mode) |
 | **GoogleChrome/modern-web-guidance-src** | 코딩 에이전트가 오래된 폴리필 대신 최신 HTML·CSS·네이티브 브라우저 API와 Baseline 기준을 쓰도록 돕는 구글 크롬 공식 스킬·CLI. | [링크](https://github.com/GoogleChrome/modern-web-guidance-src) |
 | **anthropics/skills (Skill Creator 포함)** | 앤트로픽 공식 에이전트 스킬 모음. 문서(pptx·xlsx 등) 작업 스킬과 스킬 제작·평가용 Skill Creator를 포함. | [링크](https://github.com/anthropics/skills) |
@@ -196,7 +196,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 | 이름 (Name) | 설명 (Description) | URL |
 |---|---|---|
-| **HyperFrames** | 에이전트가 작성한 HTML/CSS/GSAP 코드를 헤드리스 크롬으로 결정론적 영상으로 렌더링하는 코드형 비디오 엔진. | [링크](https://github.com/heygen/hyperframes) |
+| **HyperFrames** | 에이전트가 작성한 HTML/CSS/GSAP 코드를 헤드리스 크롬으로 결정론적 영상으로 렌더링하는 코드형 비디오 엔진. | [링크](https://github.com/heygen-com/hyperframes) |
 | **Remotion** | React 코드로 모션그래픽과 영상을 프로그래밍 방식으로 제작·렌더링하는 대표 오픈소스 프레임워크. | [링크](https://www.remotion.dev/showcase) |
 | **OpenMontage** | 참고 릴스 분석부터 기획·편집까지 다중 에이전트 파이프라인으로 영상을 자동 제작하는 오픈소스 도구. | [링크](https://github.com/calesthio/OpenMontage) |
 | **MoneyPrinterTurbo** | 주제 한 줄만 입력하면 대본, 음성, 자막, 배경음악까지 결합된 숏폼 영상을 자동 생성하는 오픈소스 도구. | [링크](https://github.com/harry0703/MoneyPrinterTurbo) |

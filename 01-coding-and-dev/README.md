@@ -29,7 +29,7 @@
 | **addyosmani/agent-skills** | Production-grade coding agent skills by Addy Osmani covering spec, plan, build, test, review, simplify, and ship stages. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 123.2k | [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) |
 | **pstack (Lauren Tan)** | Practical coding agent plugin and skill suite by Lauren Tan for structured implementation and verification loops. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 22.2k | [github.com/cursor/plugins/tree/main/pstack](https://github.com/cursor/plugins/tree/main/pstack) |
 | **Andrej Karpathy Skills** | Coding efficiency skills inspired by Andrej Karpathy to prevent code bloat and unnecessary edits to surrounding files. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | 239.1k | [github.com/forrestchang/andrej-karpathy...](https://github.com/forrestchang/andrej-karpathy-skills) |
-| **Ponytail** | Concise senior-developer style coding skill focused on saving tokens and avoiding over-engineered code. | `Skill` | - | [github.com/alexphelps/ponytail](https://github.com/alexphelps/ponytail) |
+| **Ponytail** | Concise senior-developer style coding skill focused on saving tokens and avoiding over-engineered code. | `Skill` | 206.3k | [github.com/DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
 | **unclebob/ub-mode** | Agent skill applying Robert C. Martin's (Uncle Bob) Clean Code discipline and TDD workflow. | `Skill` | 9.3k | [github.com/unclebob/ub-mode](https://github.com/unclebob/ub-mode) |
 | **Vercel Skills CLI** | Vercel Labs' open CLI (npx skills, MIT) for installing and managing agent skills across many AI coding agents; also used to install OpenGame's entry skill. ([Deep Dive (KR)](https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/)) | `Tool/CLI` | 42.7k | [github.com/vercel-labs/skills](https://github.com/vercel-labs/skills) |
 
@@ -63,7 +63,7 @@
 | **Nodeterm** | Infinite-canvas desktop app displaying multiple AI agent terminals as visual nodes for at-a-glance monitoring. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=848)) | `App` | 2.6k | [github.com/eneskirca/nodeterm](https://github.com/eneskirca/nodeterm) |
 | **Hermes Agent** | Open-source local AI agent and bot-mode execution framework by Nous Research. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=804)) | `Framework/Harness` | 268.9k | [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) |
 | **LoopForge** | Open-source workspace by Tencent for delegating and coordinating team-level software tasks across AI agents. | `Framework/Harness` | 6.5k | [github.com/Tencent/LoopForge](https://github.com/Tencent/LoopForge) |
-| **Orca** | Open-source agent IDE that runs your own Claude Code, Codex, Grok and other subscribed agents in parallel on desktop, mobile, and remote runtimes with Git worktree isolation and bots (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `App` | 162.2k | [github.com/stablyai/orca](https://github.com/stablyai/orca) |
+| **Orca** | Open-source agent IDE that runs your own Claude Code, Codex, Grok and other subscribed agents in parallel on desktop, mobile, and remote runtimes with Git worktree isolation and bots (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `App` | 162.3k | [github.com/stablyai/orca](https://github.com/stablyai/orca) |
 
 ## Code Review, Analysis & Knowledge Graphs
 
@@ -96,7 +96,7 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **CLI-Anything** | Skill and wrapper toolkit that exposes GUI programs and general software as agent-friendly CLI commands. | `Skill` | 71.6k | [github.com/HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) |
+| **CLI-Anything** | Skill and wrapper toolkit that exposes GUI programs and general software as agent-friendly CLI commands. | `Skill` | 71.7k | [github.com/HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) |
 | **JetBrains Thinkrail** | Lightweight desktop AI coding tool from JetBrains Incubator with the open-source pi coding agent built in. | `App` | 8.6k | [github.com/JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) |
 | **Open Interpreter** | Open-source terminal coding agent that lets local and open-weight models write and execute code directly. | `Tool/CLI` | 69k | [github.com/OpenInterpreter/open-interpr...](https://github.com/OpenInterpreter/open-interpreter) |
 | **Ghostty** | Fast, lightweight, GPU-accelerated native terminal emulator for macOS and Linux. | `App` | 65k | [github.com/ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) |

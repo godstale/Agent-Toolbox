@@ -19,7 +19,7 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **HyperFrames** | Deterministic code-to-video engine that renders agent-written HTML/CSS/GSAP animations via headless Chrome. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1071)) | `Framework/Harness` | - | [github.com/heygen/hyperframes](https://github.com/heygen/hyperframes) |
+| **HyperFrames** | Deterministic code-to-video engine that renders agent-written HTML/CSS/GSAP animations via headless Chrome. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1071)) | `Framework/Harness` | 96.9k | [github.com/heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | **Remotion** | Leading open-source framework for creating and rendering motion graphics and videos programmatically with React. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1086)) | `Framework/Harness` | - | [www.remotion.dev/showcase](https://www.remotion.dev/showcase) |
 | **OpenMontage** | Multi-agent open-source video pipeline that analyzes reference reels, plans scenes, and edits complete videos. | `Framework/Harness` | 86.1k | [github.com/calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) |
 | **MoneyPrinterTurbo** | Open-source tool that generates full short-form videos (script, voiceover, subtitles, music) from a single topic line. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=852)) | `App` | 148.2k | [github.com/harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) |
@@ -63,7 +63,7 @@
 | **TRELLIS.2 (Microsoft)** | Microsoft's open-source 3D asset generator supporting image/text-to-3D and localized material or part editing. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=855)) | `Model` | 13.5k | [github.com/microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) |
 | **Modly** | Open-source tool that generates 3D models from images or prompts using a local GPU. | `App` | 8.9k | [github.com/lightningpixel/modly](https://github.com/lightningpixel/modly) |
 | **Rodin Gen-2.5 (Hyper3D)** | Commercial 3D generation platform producing detailed meshes and textures from single images or text. | `App` | - | [hyper3d.ai](https://hyper3d.ai/) |
-| **text-to-cad** | Open-source CAD generator that turns natural-language descriptions into STEP, STL, 3MF, and GLB 3D parts. | `Tool/CLI` | 28.2k | [github.com/earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
+| **text-to-cad** | Open-source CAD generator that turns natural-language descriptions into STEP, STL, 3MF, and GLB 3D parts. | `Tool/CLI` | 28.3k | [github.com/earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
 | **Pascal Editor** | Browser-first open-source 3D architectural editor with native MCP and agent-skill support. | `App` | 26.1k | [github.com/pascalorg/editor](https://github.com/pascalorg/editor) |
 | **Three.js** | Standard JavaScript library for building WebGL and WebGPU 3D scenes in the browser. | `Library` | 120.6k | [github.com/mrdoob/three.js](https://github.com/mrdoob/three.js) |
 | **Anime.js** | Lightweight MIT-licensed JavaScript library for 2D, SVG, and CSS web animations. | `Library` | 75.6k | [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) |
@@ -88,7 +88,7 @@
 | **diagram-design** | Claude Code skill generating 27 types of clean, self-contained HTML architecture and concept diagrams. | `Skill` | 80.2k | [github.com/cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) |
 | **kill-ai-slop** | Post-processing design skill focused on stripping generic AI visual clichés from generated interfaces. | `Skill` | 1.5k | [github.com/yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) |
 | **im-not-ai / humanizer** | Writing polish skill that removes mechanical AI phrasing and translation-like patterns for natural prose. | `Skill` | 77.9k | [github.com/blader/humanizer](https://github.com/blader/humanizer) |
-| **VoltAgent/awesome-design-md** | Curated repository documenting design systems and visual guidelines from well-known products as agent-readable DESIGN.md files. | `Resource/Guide` | 136.4k | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
+| **VoltAgent/awesome-design-md** | Curated repository documenting design systems and visual guidelines from well-known products as agent-readable DESIGN.md files. | `Resource/Guide` | 136.5k | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
 | **OpenDesign** | Local-first open-source collaborative AI design workspace from nexu-io, the makers of OpenGame, for creating motion, prototypes, websites, and videos with agents (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/)) | `App` | 111.4k | [github.com/nexu-io/open-design](https://github.com/nexu-io/open-design) |
 
 ---
