@@ -6,24 +6,24 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=04-game-dev) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A04-game-dev)
 
-총 **13개** 항목 수록 · 최종 업데이트: `2026-12-06` · ⭐ GitHub 스타 기준일: `2026-12-06`
+총 **14개** 항목 수록 · 최종 업데이트: `2026-12-07` · ⭐ GitHub 스타 기준일: `2026-12-07`
 
 ## 세부 분류 목차
 
 - [픽셀 이펙트 & 스프라이트 생성](#픽셀-이펙트-스프라이트-생성) (7)
-- [게임 엔진 스킬 & 스튜디오 오케스트레이션](#게임-엔진-스킬-스튜디오-오케스트레이션) (2)
+- [게임 엔진 스킬 & 스튜디오 오케스트레이션](#게임-엔진-스킬-스튜디오-오케스트레이션) (3)
 - [무료 에셋 & 플레이어블 프로토타이핑](#무료-에셋-플레이어블-프로토타이핑) (4)
 
 ## 픽셀 이펙트 & 스프라이트 생성
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **pixelfx** | 이미지 파일 없이 코드로 불·폭발·얼음·번개 등 244종 픽셀 이펙트를 렌더링하고 투명 스프라이트 시트로 내보내는 MIT 라이브러리. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Library` | 11.5k | [github.com/patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) |
+| **pixelfx** | 이미지 파일 없이 코드로 불·폭발·얼음·번개 등 244종 픽셀 이펙트를 렌더링하고 투명 스프라이트 시트로 내보내는 MIT 라이브러리. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Library` | 11.7k | [github.com/patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) |
 | **sprite-gen** | 그림 한 장에서 배경이 투명한 2D 게임 스프라이트 시트와 반복 동작 아틀라스를 생성·정렬하는 Python CLI 및 에이전트 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 4.5k | [github.com/aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) |
-| **PerfectPixel Studio** | AI 생성 스프라이트의 배경 번짐과 프레임 떨림을 크로마키 매팅·무게중심 정렬·자동 검증 루프로 보정하는 스튜디오 앱. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `App` | 655 | [github.com/gykim80/perfectpixel-studio](https://github.com/gykim80/perfectpixel-studio) |
-| **Agent Sprite Forge** | 마스터 캐릭터 이미지 한 장으로 대기·걷기·달리기·공격 동작 시트와 맵·타일 리소스를 투명 PNG·GIF로 제작하는 에이전트 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 6.5k | [github.com/0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) |
-| **Codixel** | 참고 이미지를 도트 캐릭터로 변환하고 배경 제거·색상 양자화·코드 기반 애니메이션을 붙이는 Claude Code 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 394 | [github.com/mankidev/codixel](https://github.com/mankidev/codixel) |
-| **Pixelbolt** | 색·모양·움직임이 담긴 JSON 설계도로 결정론적 도트 스프라이트·타일·이펙트를 렌더링하는 CLI·웹 스튜디오·MCP 서버. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `MCP` | 164 | [github.com/skulitom/Pixelbolt](https://github.com/skulitom/Pixelbolt) |
+| **PerfectPixel Studio** | AI 생성 스프라이트의 배경 번짐과 프레임 떨림을 크로마키 매팅·무게중심 정렬·자동 검증 루프로 보정하는 스튜디오 앱. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `App` | 656 | [github.com/gykim80/perfectpixel-studio](https://github.com/gykim80/perfectpixel-studio) |
+| **Agent Sprite Forge** | 마스터 캐릭터 이미지 한 장으로 대기·걷기·달리기·공격 동작 시트와 맵·타일 리소스를 투명 PNG·GIF로 제작하는 에이전트 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 6.6k | [github.com/0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) |
+| **Codixel** | 참고 이미지를 도트 캐릭터로 변환하고 배경 제거·색상 양자화·코드 기반 애니메이션을 붙이는 Claude Code 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 408 | [github.com/mankidev/codixel](https://github.com/mankidev/codixel) |
+| **Pixelbolt** | 색·모양·움직임이 담긴 JSON 설계도로 결정론적 도트 스프라이트·타일·이펙트를 렌더링하는 CLI·웹 스튜디오·MCP 서버. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `MCP` | 165 | [github.com/skulitom/Pixelbolt](https://github.com/skulitom/Pixelbolt) |
 | **Sprite Sheet Diffusion** | 로컬 GPU에서 캐릭터 참고 이미지와 자세 순서를 입력해 일관된 2D 동작 프레임을 생성하는 확산 모델. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Model` | 52 | [github.com/chenganhsieh/Sprite-Sheet-Di...](https://github.com/chenganhsieh/Sprite-Sheet-Diffusion) |
 
 ## 게임 엔진 스킬 & 스튜디오 오케스트레이션
@@ -31,7 +31,8 @@
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
 | **Game-Dev Agentic Skills** | Godot 4.7+와 Bevy 엔진용 에이전트 스킬 및 장르별 설계도 모음 (필요한 스킬을 골라 선택 설치 권장). | `Skill` | 1k | [github.com/thedivergentai/Game-Dev-Agen...](https://github.com/thedivergentai/Game-Dev-Agentic-Skills) |
-| **Claude Code Game Studios** | 기획·엔지니어링·QA 등 역할별 서브에이전트 체계를 구성해 Claude Code를 1인 게임 개발 스튜디오처럼 운영하는 프레임워크. | `Framework/Harness` | 42.3k | [github.com/Donchitos/Claude-Code-Game-S...](https://github.com/Donchitos/Claude-Code-Game-Studios) |
+| **Claude Code Game Studios** | 기획·엔지니어링·QA 등 역할별 서브에이전트 체계를 구성해 Claude Code를 1인 게임 개발 스튜디오처럼 운영하는 프레임워크. | `Framework/Harness` | 42.4k | [github.com/Donchitos/Claude-Code-Game-S...](https://github.com/Donchitos/Claude-Code-Game-Studios) |
+| **OpenGame** | Claude Code, Codex, Cursor 등 22종 로컬 AI 코딩 에이전트에 웹 게임 템플릿, 자동 플레이테스트, 예고편 렌더링 MCP 도구를 연결하는 오픈소스 게임 스튜디오 (Apache-2.0, 0.0.1 초기 단계). ([심층 가이드](https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/)) | `Tool/CLI` | 6k | [github.com/nexu-io/opengame](https://github.com/nexu-io/opengame) |
 
 ## 무료 에셋 & 플레이어블 프로토타이핑
 

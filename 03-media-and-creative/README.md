@@ -6,14 +6,14 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=03-media-and-creative) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A03-media-and-creative)
 
-**54 tools** listed · Last updated: `2026-12-06` · ⭐ GitHub stars as of `2026-12-06`
+**56 tools** listed · Last updated: `2026-12-07` · ⭐ GitHub stars as of `2026-12-07`
 
 ## Subcategories
 
 - [Video Production, Editing & Motion Graphics](#video-production-editing-motion-graphics) (18)
 - [Voice (TTS/STT), Audio & Music](#voice-ttsstt-audio-music) (8)
-- [Image, 3D, CAD & Web Graphics](#image-3d-cad-web-graphics) (17)
-- [UI/UX Design Skills & Anti-Slop](#uiux-design-skills-anti-slop) (11)
+- [Image, 3D, CAD & Web Graphics](#image-3d-cad-web-graphics) (18)
+- [UI/UX Design Skills & Anti-Slop](#uiux-design-skills-anti-slop) (12)
 
 ## Video Production, Editing & Motion Graphics
 
@@ -21,21 +21,21 @@
 |---|---|---|---:|---|
 | **HyperFrames** | Deterministic code-to-video engine that renders agent-written HTML/CSS/GSAP animations via headless Chrome. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1071)) | `Framework/Harness` | - | [github.com/heygen/hyperframes](https://github.com/heygen/hyperframes) |
 | **Remotion** | Leading open-source framework for creating and rendering motion graphics and videos programmatically with React. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1086)) | `Framework/Harness` | - | [www.remotion.dev/showcase](https://www.remotion.dev/showcase) |
-| **OpenMontage** | Multi-agent open-source video pipeline that analyzes reference reels, plans scenes, and edits complete videos. | `Framework/Harness` | 85.8k | [github.com/calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) |
-| **MoneyPrinterTurbo** | Open-source tool that generates full short-form videos (script, voiceover, subtitles, music) from a single topic line. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=852)) | `App` | 147.8k | [github.com/harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) |
+| **OpenMontage** | Multi-agent open-source video pipeline that analyzes reference reels, plans scenes, and edits complete videos. | `Framework/Harness` | 86.1k | [github.com/calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) |
+| **MoneyPrinterTurbo** | Open-source tool that generates full short-form videos (script, voiceover, subtitles, music) from a single topic line. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=852)) | `App` | 148.2k | [github.com/harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) |
 | **video-use** | Tool letting coding agents edit videos by reading word-level timestamped transcripts and building cut lists. | `Tool/CLI` | 32k | [github.com/browser-use/video-use](https://github.com/browser-use/video-use) |
-| **claude-video** | Extracts video frames and subtitles so Claude can inspect and analyze video content visually. | `Tool/CLI` | 22.9k | [github.com/bradautomates/claude-video](https://github.com/bradautomates/claude-video) |
-| **OpenCut** | Lightweight open-source video editor running directly in the web browser. | `App` | 99.9k | [github.com/opencut-app/opencut](https://github.com/opencut-app/opencut) |
-| **ArtCraft** | Open-source desktop IDE for 2D compositing and 3D pose/camera staging that renders video across 60+ AI models. | `App` | 43.1k | [github.com/storytold/artcraft](https://github.com/storytold/artcraft) |
-| **Lemo-Opuscar** | Film-style creative direction toolkit designed for Claude Code. | `Skill` | 26.1k | [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) |
-| **Manim (Community)** | Open-source Python animation engine for math, algorithm, and technical explainers (pairs well with Claude Code). | `Library` | 43.6k | [github.com/ManimCommunity/manim](https://github.com/ManimCommunity/manim) |
+| **claude-video** | Extracts video frames and subtitles so Claude can inspect and analyze video content visually. | `Tool/CLI` | 23k | [github.com/bradautomates/claude-video](https://github.com/bradautomates/claude-video) |
+| **OpenCut** | Lightweight open-source video editor running directly in the web browser. | `App` | 100k | [github.com/opencut-app/opencut](https://github.com/opencut-app/opencut) |
+| **ArtCraft** | Open-source desktop IDE for 2D compositing and 3D pose/camera staging that renders video across 60+ AI models. | `App` | 43.2k | [github.com/storytold/artcraft](https://github.com/storytold/artcraft) |
+| **Lemo-Opuscar** | Film-style creative direction toolkit designed for Claude Code. | `Skill` | 26.6k | [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) |
+| **Manim (Community)** | Open-source Python animation engine for math, algorithm, and technical explainers (pairs well with Claude Code). | `Library` | 43.7k | [github.com/ManimCommunity/manim](https://github.com/ManimCommunity/manim) |
 | **Opus 5.5 Motion Graphic Collection (claudevideo.org)** | Community index showcasing code-rendered motion graphics and prompts created with Claude Opus 5.5. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1111)) | `Resource/Guide` | - | [claudevideo.org](https://claudevideo.org/) |
-| **awesome-opus5-5-videos** | Curated GitHub collection of notable motion graphic videos and prompts built with Claude Opus 5.5. | `Resource/Guide` | 17.2k | [github.com/yihui-dev/awesome-opus5-5-vi...](https://github.com/yihui-dev/awesome-opus5-5-videos) |
+| **awesome-opus5-5-videos** | Curated GitHub collection of notable motion graphic videos and prompts built with Claude Opus 5.5. | `Resource/Guide` | 17.3k | [github.com/yihui-dev/awesome-opus5-5-vi...](https://github.com/yihui-dev/awesome-opus5-5-videos) |
 | **Skillry Motion Graphics Reference** | Reference gallery displaying Opus 5.5 code-rendered AI videos alongside their prompts. | `Resource/Guide` | - | [skillry.dev/ai-videos/opus-5-5](https://skillry.dev/ai-videos/opus-5-5) |
 | **Prompt Motion** | Collection of prompt patterns and visual references for code-driven AI motion graphics. | `Resource/Guide` | - | [prompt-motion.com](https://prompt-motion.com/) |
 | **REATIC Font** | Free commercial Korean display font family (9 styles) built specifically for bold titles and motion-graphic stretch effects. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1167)) | `Resource/Guide` | - | [noonnu.cc](https://noonnu.cc/) |
-| **ffmpeg-skill** | Local FFmpeg agent skill and MCP server exposing 42 video-editing tools (cutting, subtitles, reframing, loudness) with zero cloud or API keys. | `Skill` | 14.6k | [github.com/kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
-| **video-shotcraft** | Agent skill for Claude Code and Codex packing 150+ promo-video recipes to capture product sites and render beat-synced Remotion promo videos. | `Skill` | 25.3k | [github.com/vincentwei1021/video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) |
+| **ffmpeg-skill** | Local FFmpeg agent skill and MCP server exposing 42 video-editing tools (cutting, subtitles, reframing, loudness) with zero cloud or API keys. | `Skill` | 14.9k | [github.com/kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
+| **video-shotcraft** | Agent skill for Claude Code and Codex packing 150+ promo-video recipes to capture product sites and render beat-synced Remotion promo videos. | `Skill` | 25.5k | [github.com/vincentwei1021/video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) |
 | **DriveBlox** | Driving video diffusion model that converts driving scenes into code-defined blocks worlds with instance-level memory for consistent rollouts. | `Model` | - | [minseop-kwak.github.io/DriveBlox](https://minseop-kwak.github.io/DriveBlox/) |
 
 ## Voice (TTS/STT), Audio & Music
@@ -55,39 +55,41 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **ComfyUI** | Leading open-source node-graph GUI and inference engine for building custom image, video, 3D, and audio AI workflows. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=855)) | `App` | 150.2k | [github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) |
+| **ComfyUI** | Leading open-source node-graph GUI and inference engine for building custom image, video, 3D, and audio AI workflows. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=855)) | `App` | 150.3k | [github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) |
 | **Meta Segment Anything (SAM)** | Meta's segmentation model for isolating objects and removing backgrounds from images or video via text or clicks. | `Model` | 55.2k | [github.com/facebookresearch/segment-any...](https://github.com/facebookresearch/segment-anything) |
 | **HiDream** | Open-source high-quality image generation model designed to run on local GPUs. | `Model` | 2.5k | [github.com/HiDream-ai/HiDream-I1](https://github.com/HiDream-ai/HiDream-I1) |
-| **Compositor** | Ultra-lightweight (~8-10MB) open-source Photoshop alternative for macOS. | `App` | 19k | [github.com/robbietilton/Compositor](https://github.com/robbietilton/Compositor) |
-| **WaterMarks-Remover** | Open-source utility for removing image watermarks and cleaning file metadata. | `Tool/CLI` | 29.8k | [github.com/guillaumemeyer/watermarks-re...](https://github.com/guillaumemeyer/watermarks-remover) |
+| **Compositor** | Ultra-lightweight (~8-10MB) open-source Photoshop alternative for macOS. | `App` | 19.1k | [github.com/robbietilton/Compositor](https://github.com/robbietilton/Compositor) |
+| **WaterMarks-Remover** | Open-source utility for removing image watermarks and cleaning file metadata. | `Tool/CLI` | 29.9k | [github.com/guillaumemeyer/watermarks-re...](https://github.com/guillaumemeyer/watermarks-remover) |
 | **TRELLIS.2 (Microsoft)** | Microsoft's open-source 3D asset generator supporting image/text-to-3D and localized material or part editing. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=855)) | `Model` | 13.5k | [github.com/microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) |
 | **Modly** | Open-source tool that generates 3D models from images or prompts using a local GPU. | `App` | 8.9k | [github.com/lightningpixel/modly](https://github.com/lightningpixel/modly) |
 | **Rodin Gen-2.5 (Hyper3D)** | Commercial 3D generation platform producing detailed meshes and textures from single images or text. | `App` | - | [hyper3d.ai](https://hyper3d.ai/) |
 | **text-to-cad** | Open-source CAD generator that turns natural-language descriptions into STEP, STL, 3MF, and GLB 3D parts. | `Tool/CLI` | 28.2k | [github.com/earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
-| **Pascal Editor** | Browser-first open-source 3D architectural editor with native MCP and agent-skill support. | `App` | 26k | [github.com/pascalorg/editor](https://github.com/pascalorg/editor) |
-| **Three.js** | Standard JavaScript library for building WebGL and WebGPU 3D scenes in the browser. | `Library` | 120.4k | [github.com/mrdoob/three.js](https://github.com/mrdoob/three.js) |
-| **Anime.js** | Lightweight MIT-licensed JavaScript library for 2D, SVG, and CSS web animations. | `Library` | 75.5k | [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) |
+| **Pascal Editor** | Browser-first open-source 3D architectural editor with native MCP and agent-skill support. | `App` | 26.1k | [github.com/pascalorg/editor](https://github.com/pascalorg/editor) |
+| **Three.js** | Standard JavaScript library for building WebGL and WebGPU 3D scenes in the browser. | `Library` | 120.6k | [github.com/mrdoob/three.js](https://github.com/mrdoob/three.js) |
+| **Anime.js** | Lightweight MIT-licensed JavaScript library for 2D, SVG, and CSS web animations. | `Library` | 75.6k | [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) |
 | **react-force-graph** | React library for interactive 2D, 3D, and VR node-edge graph visualization. | `Library` | 3.4k | [github.com/vasturiano/react-force-graph](https://github.com/vasturiano/react-force-graph) |
 | **Baidu Unlimited-SVG** | Open-source model by Baidu that reconstructs raster images into clean, scalable vector SVG files. | `Model` | - | [unlimited-svg.github.io](https://unlimited-svg.github.io/) |
 | **ArtReveal** | 3D generation model creating articulated furniture assets with interactive doors and drawers that actually open and close. | `Model` | - | [learnsyslab.github.io/artreveal](https://learnsyslab.github.io/artreveal/) |
 | **SAFE-Hair** | Strand-level 3D hair reconstruction model generating detailed individual hair strands from portrait photographs. | `Model` | - | [safe-hair.github.io](https://safe-hair.github.io/) |
 | **GaussianDiT** | 3D scene generation model combining Gaussian Splatting and Diffusion Transformers to synthesize complete 3D rooms. | `Model` | - | [gaussiandit.github.io](https://gaussiandit.github.io/) |
+| **Forma** | Ultra-light headless 3D modeling engine, CLI, and MCP server written in pure Rust for AI agents; also runnable as the forma-3d WebAssembly npm package (GPL-3.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)) | `Tool/CLI` | 12.2k | [github.com/wrong-nebula/forma](https://github.com/wrong-nebula/forma) |
 
 ## UI/UX Design Skills & Anti-Slop
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **Meta Astryx** | Meta's internal React 19 + StyleX design system featuring a CLI and MCP server so agents query real components without hallucinating. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Library` | 35.2k | [github.com/meta/astryx](https://github.com/meta/astryx) |
-| **impeccable** | Design language skill offering polish, bolder, critique, and audit commands to elevate agent-generated UIs. | `Skill` | 122.8k | [github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
-| **taste-skill** | Anti-slop frontend design skill instilling clear visual taste and layout discipline into coding agents. | `Skill` | 126.2k | [github.com/Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
-| **ui-ux-pro-max-skill** | Comprehensive UI/UX design intelligence skill packing 50+ styles, palettes, typography pairings, and framework guidelines. | `Skill` | 159.7k | [github.com/nextlevelbuilder/ui-ux-pro-m...](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
-| **Nutlope/hallmark** | Design review skill from Together AI that checks fonts, colors, 50 theme candidates, and 8 browser viewports to eliminate AI slop. | `Skill` | 67.6k | [github.com/Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
+| **Meta Astryx** | Meta's internal React 19 + StyleX design system featuring a CLI and MCP server so agents query real components without hallucinating. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Library` | 35.3k | [github.com/meta/astryx](https://github.com/meta/astryx) |
+| **impeccable** | Design language skill offering polish, bolder, critique, and audit commands to elevate agent-generated UIs. | `Skill` | 123.3k | [github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
+| **taste-skill** | Anti-slop frontend design skill instilling clear visual taste and layout discipline into coding agents. | `Skill` | 126.6k | [github.com/Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
+| **ui-ux-pro-max-skill** | Comprehensive UI/UX design intelligence skill packing 50+ styles, palettes, typography pairings, and framework guidelines. | `Skill` | 160.2k | [github.com/nextlevelbuilder/ui-ux-pro-m...](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| **Nutlope/hallmark** | Design review skill from Together AI that checks fonts, colors, 50 theme candidates, and 8 browser viewports to eliminate AI slop. | `Skill` | 68.1k | [github.com/Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
 | **jakubkrehel/skills** | 14 UI craftsmanship skills by design engineer Jakub Krehel covering spacing, typography, color, accessibility, and copy. | `Skill` | 13.7k | [github.com/jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
-| **google-labs-code/stitch-skills** | Official Google Labs skills integrating Stitch MCP for cohesive multi-page UI generation. | `Skill` | 16.9k | [github.com/google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) |
-| **diagram-design** | Claude Code skill generating 27 types of clean, self-contained HTML architecture and concept diagrams. | `Skill` | 79.7k | [github.com/cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) |
+| **google-labs-code/stitch-skills** | Official Google Labs skills integrating Stitch MCP for cohesive multi-page UI generation. | `Skill` | 17.1k | [github.com/google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) |
+| **diagram-design** | Claude Code skill generating 27 types of clean, self-contained HTML architecture and concept diagrams. | `Skill` | 80.2k | [github.com/cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) |
 | **kill-ai-slop** | Post-processing design skill focused on stripping generic AI visual clichés from generated interfaces. | `Skill` | 1.5k | [github.com/yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) |
-| **im-not-ai / humanizer** | Writing polish skill that removes mechanical AI phrasing and translation-like patterns for natural prose. | `Skill` | 77.5k | [github.com/blader/humanizer](https://github.com/blader/humanizer) |
-| **VoltAgent/awesome-design-md** | Curated repository documenting design systems and visual guidelines from well-known products as agent-readable DESIGN.md files. | `Resource/Guide` | 135.4k | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
+| **im-not-ai / humanizer** | Writing polish skill that removes mechanical AI phrasing and translation-like patterns for natural prose. | `Skill` | 77.9k | [github.com/blader/humanizer](https://github.com/blader/humanizer) |
+| **VoltAgent/awesome-design-md** | Curated repository documenting design systems and visual guidelines from well-known products as agent-readable DESIGN.md files. | `Resource/Guide` | 136.4k | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
+| **OpenDesign** | Local-first open-source collaborative AI design workspace from nexu-io, the makers of OpenGame, for creating motion, prototypes, websites, and videos with agents (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/)) | `App` | 111.4k | [github.com/nexu-io/open-design](https://github.com/nexu-io/open-design) |
 
 ---
 

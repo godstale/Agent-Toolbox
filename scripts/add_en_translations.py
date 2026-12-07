@@ -11,16 +11,16 @@ DATA_FILE = ROOT / "data" / "tools.json"
 
 TRENDS_EN = [
     (
+        "Agent-Operated Domain Engines & Studios via CLI/MCP",
+        "Forma, a pure-Rust headless 3D engine alternative to Blender that passed 10,000 stars within five days, and OpenGame, which turns 22 coding agents into a web game studio, show a fast-growing wave of dedicated engines that agents drive directly through CLI, MCP, and skills instead of heavy GUIs.",
+    ),
+    (
         "Big Tech Releasing Agent-Native Tools Directly",
         "Google Chrome (modern-web-guidance-src), OpenAI (codex-security), Meta (astryx), and NVIDIA (SkillEvaluator & Auto-Ontology) are increasingly releasing official open-source skills and CLIs built specifically for coding agents.",
     ),
     (
         "Parallel Multi-Agent Execution & Worktree Orchestration",
         "Instead of running a single agent session, workspaces and CLIs like Paseo, Worktrunk, ECC, OpenRig, and Harness² isolate parallel Claude Code and Codex tasks in separate Git worktrees.",
-    ),
-    (
-        "Anti-Slop Design Systems & Code-Driven Motion Graphics",
-        "Design skills like impeccable, taste-skill, ui-ux-pro-max, and hallmark raise frontend quality, while HyperFrames, Remotion, and REATIC Font power deterministic code-to-video workflows.",
     ),
     (
         "Open-Source Game Dev & Sprite Asset Pipelines",
@@ -303,10 +303,12 @@ def main() -> None:
         if t["subcategory"] not in SUBCAT_EN:
             raise ValueError(f"Missing subcategory_en: {t['subcategory']}")
         t["subcategory_en"] = SUBCAT_EN[t["subcategory"]]
-        if t["name"] not in DESC_EN:
-            missing.append(t["name"])
-        else:
+        if t.get("description_en"):
+            continue  # inline description_en in data/tools.json wins over the table above
+        if t["name"] in DESC_EN:
             t["description_en"] = DESC_EN[t["name"]]
+        else:
+            missing.append(t["name"])
 
     if missing:
         raise ValueError(f"Missing English descriptions for {len(missing)} tools: {missing}")

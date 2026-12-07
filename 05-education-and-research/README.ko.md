@@ -6,7 +6,7 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=05-education-and-research) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A05-education-and-research)
 
-총 **13개** 항목 수록 · 최종 업데이트: `2026-12-06` · ⭐ GitHub 스타 기준일: `2026-12-06`
+총 **13개** 항목 수록 · 최종 업데이트: `2026-12-07` · ⭐ GitHub 스타 기준일: `2026-12-07`
 
 ## 세부 분류 목차
 
@@ -22,25 +22,25 @@
 | **Microsoft AI-For-Beginners** | PyTorch와 TensorFlow를 함께 다루는 마이크로소프트의 24강 무료 AI 입문 커리큘럼. ([심층 가이드](https://godstale.mycafe24.com/?p=853)) | `Resource/Guide` | 71.6k | [github.com/microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) |
 | **LLM Agent Book (AI-Agent-Book)** | AI 에이전트 아키텍처 설계 이론과 90여 개 실습 코드를 무료 공개한 오픈소스 교재. ([심층 가이드](https://godstale.mycafe24.com/?p=853)) | `Resource/Guide` | - | [github.com/kyopark2014/llm-agent-book](https://github.com/kyopark2014/llm-agent-book) |
 | **500+ AI/ML/DL Projects with Code** | 기초 선형대수부터 딥러닝·컴퓨터 비전·자율 에이전트까지 수백 개 실습 코드를 모은 오픈 학습 저장소. | `Resource/Guide` | 38k | [github.com/ashishpatel26/500-AI-Machine...](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) |
-| **awesome-llm-apps** | 100개 이상의 AI 에이전트와 RAG 앱 예제를 복제해 바로 실행해 볼 수 있는 실전 레퍼런스 저장소. ([심층 가이드](https://godstale.mycafe24.com/?p=801)) | `Resource/Guide` | 147k | [github.com/Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) |
-| **nanochat (Andrej Karpathy)** | 단일 스크립트로 데이터 준비부터 학습·대화까지 미니 ChatGPT를 직접 만들어 보는 카파시의 교육용 오픈소스. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Resource/Guide` | 61.1k | [github.com/karpathy/nanochat](https://github.com/karpathy/nanochat) |
-| **MiniMind** | 순수 PyTorch로 토크나이저부터 사전학습·SFT·DPO·RL까지 초경량 LLM을 처음부터 직접 학습하며 원리를 배우는 오픈소스 저장소. | `Resource/Guide` | 75.7k | [github.com/jingyaogong/minimind](https://github.com/jingyaogong/minimind) |
+| **awesome-llm-apps** | 100개 이상의 AI 에이전트와 RAG 앱 예제를 복제해 바로 실행해 볼 수 있는 실전 레퍼런스 저장소. ([심층 가이드](https://godstale.mycafe24.com/?p=801)) | `Resource/Guide` | 147.1k | [github.com/Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) |
+| **nanochat (Andrej Karpathy)** | 단일 스크립트로 데이터 준비부터 학습·대화까지 미니 ChatGPT를 직접 만들어 보는 카파시의 교육용 오픈소스. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Resource/Guide` | 61.2k | [github.com/karpathy/nanochat](https://github.com/karpathy/nanochat) |
+| **MiniMind** | 순수 PyTorch로 토크나이저부터 사전학습·SFT·DPO·RL까지 초경량 LLM을 처음부터 직접 학습하며 원리를 배우는 오픈소스 저장소. | `Resource/Guide` | 75.9k | [github.com/jingyaogong/minimind](https://github.com/jingyaogong/minimind) |
 
 ## AI 튜터 · 교실 & 학습 보조 스킬
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **DeepTutor** | 학습자의 이력을 누적 기억해 개인 맞춤형 커리큘럼을 생성해 주는 오픈소스 개인 과외 AI. ([심층 가이드](https://godstale.mycafe24.com/?p=853)) | `App` | 65.9k | [github.com/HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
+| **DeepTutor** | 학습자의 이력을 누적 기억해 개인 맞춤형 커리큘럼을 생성해 주는 오픈소스 개인 과외 AI. ([심층 가이드](https://godstale.mycafe24.com/?p=853)) | `App` | 66.1k | [github.com/HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
 | **OpenMAIC** | 주제를 입력하면 슬라이드·퀴즈·시뮬레이션을 만들고 AI 선생님과 반 친구들이 토론 수업을 진행하는 AI 교실 플랫폼. ([심층 가이드](https://godstale.mycafe24.com/?p=853)) | `App` | - | [github.com/OpenMAIC/OpenMAIC](https://github.com/OpenMAIC/OpenMAIC) |
-| **book-to-skill** | 기술서 PDF를 챕터별로 분할해 필요할 때만 적은 토큰으로 호출하는 에이전트 스킬로 변환 (저작권상 무단 배포 금지). | `Tool/CLI` | 39.8k | [github.com/virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
+| **book-to-skill** | 기술서 PDF를 챕터별로 분할해 필요할 때만 적은 토큰으로 호출하는 에이전트 스킬로 변환 (저작권상 무단 배포 금지). | `Tool/CLI` | 39.9k | [github.com/virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
 
 ## 학술 논문 & 과학 연구 파이프라인
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **academic-research-skills** | 문헌 조사부터 구조화, 초안 작성, 마무리 검증까지 이어지는 학술 논문 연구 파이프라인 스킬. | `Skill` | 59.8k | [github.com/Imbad0202/academic-research-...](https://github.com/Imbad0202/academic-research-skills) |
+| **academic-research-skills** | 문헌 조사부터 구조화, 초안 작성, 마무리 검증까지 이어지는 학술 논문 연구 파이프라인 스킬. | `Skill` | 59.9k | [github.com/Imbad0202/academic-research-...](https://github.com/Imbad0202/academic-research-skills) |
 | **PaperOrchestra** | 문헌 조사·도표 생성·개요·집필 역할을 여러 에이전트로 분담해 학술 논문 작성을 보조하는 멀티 에이전트 파이프라인. | `Framework/Harness` | 825 | [github.com/Ar9av/PaperOrchestra](https://github.com/Ar9av/PaperOrchestra) |
-| **Scientific Agent Skills** | 생물·화학·의학·물리·데이터 분석 도구 사용법과 검증 절차를 160여 종의 스킬로 정리한 과학 연구 저장소. | `Skill` | 59.7k | [github.com/K-Dense-AI/scientific-agent-...](https://github.com/K-Dense-AI/scientific-agent-skills) |
+| **Scientific Agent Skills** | 생물·화학·의학·물리·데이터 분석 도구 사용법과 검증 절차를 160여 종의 스킬로 정리한 과학 연구 저장소. | `Skill` | 59.8k | [github.com/K-Dense-AI/scientific-agent-...](https://github.com/K-Dense-AI/scientific-agent-skills) |
 
 ## 프롬프트 참고 자료
 

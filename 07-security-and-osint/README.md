@@ -6,7 +6,7 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=07-security-and-osint) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A07-security-and-osint)
 
-**12 tools** listed · Last updated: `2026-12-06` · ⭐ GitHub stars as of `2026-12-06`
+**12 tools** listed · Last updated: `2026-12-07` · ⭐ GitHub stars as of `2026-12-07`
 
 ## Subcategories
 
@@ -19,27 +19,27 @@
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
 | **openai/codex-security** | Official OpenAI AppSec CLI and SDK that builds threat models, verifies vulnerabilities in sandboxes, and proposes patches. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | 14.6k | [github.com/openai/codex-security](https://github.com/openai/codex-security) |
-| **Cloudflare security-audit-skill** | Open-source multi-stage security audit skill from Cloudflare turning coding agents into consistent security reviewers. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Skill` | 82.6k | [github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
-| **NVIDIA SkillSpector** | Security scanner from NVIDIA that inspects third-party agent skills for hidden malware and prompt injection. | `Tool/CLI` | 28.9k | [github.com/NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
-| **Claude-BugHunter** | Bug bounty and penetration-testing workflow skills (use strictly on owned or written-authorized targets). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Skill` | 35.7k | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
+| **Cloudflare security-audit-skill** | Open-source multi-stage security audit skill from Cloudflare turning coding agents into consistent security reviewers. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Skill` | 83k | [github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
+| **NVIDIA SkillSpector** | Security scanner from NVIDIA that inspects third-party agent skills for hidden malware and prompt injection. | `Tool/CLI` | 29.1k | [github.com/NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
+| **Claude-BugHunter** | Bug bounty and penetration-testing workflow skills (use strictly on owned or written-authorized targets). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Skill` | 36.1k | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
 
 ## Reverse Engineering & Clean-Room Analysis
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **Craft Anything** | Rust-based MCP and CLI engine performing clean-room (Study→Build→Check) software analysis and reconstruction (respect copyright/ToS). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `MCP` | 49.4k | [github.com/storytold/craft-anything](https://github.com/storytold/craft-anything) |
-| **REA (Reverse Engineer Anything)** | Local-first MCP tool and skill for analyzing binaries, apps, and websites (verify legal and license scope). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1113)) | `MCP` | 490.9k | [github.com/morluto/rea](https://github.com/morluto/rea) |
-| **reverse-skill** | Single-router skill collection unifying 20+ reverse-engineering and pentesting workflows for IDA and Ghidra. | `Skill` | 45.8k | [github.com/zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) |
-| **Ghidra** | Open-source software reverse-engineering framework developed by the NSA. | `App` | 102.3k | [github.com/NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) |
+| **Craft Anything** | Rust-based MCP and CLI engine performing clean-room (Study→Build→Check) software analysis and reconstruction (respect copyright/ToS). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `MCP` | 49.9k | [github.com/storytold/craft-anything](https://github.com/storytold/craft-anything) |
+| **REA (Reverse Engineer Anything)** | Local-first MCP tool and skill for analyzing binaries, apps, and websites (verify legal and license scope). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1113)) | `MCP` | 492.1k | [github.com/morluto/rea](https://github.com/morluto/rea) |
+| **reverse-skill** | Single-router skill collection unifying 20+ reverse-engineering and pentesting workflows for IDA and Ghidra. | `Skill` | 45.9k | [github.com/zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) |
+| **Ghidra** | Open-source software reverse-engineering framework developed by the NSA. | `App` | 102.4k | [github.com/NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) |
 
 ## OSINT, Account Checks & Self-Hosted Auth
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **Sherlock** | Open-source OSINT tool that checks username availability across 400+ websites. | `Tool/CLI` | 121.5k | [github.com/sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) |
+| **Sherlock** | Open-source OSINT tool that checks username availability across 400+ websites. | `Tool/CLI` | 121.8k | [github.com/sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) |
 | **Holehe** | OSINT security-check CLI verifying which online services an email address is registered on. | `Tool/CLI` | 15.9k | [github.com/megadose/holehe](https://github.com/megadose/holehe) |
 | **authentik** | Self-hosted open-source identity provider supporting SSO, OAuth2, SAML, and LDAP. | `App` | 26.6k | [github.com/goauthentik/authentik](https://github.com/goauthentik/authentik) |
-| **Heretic** | Research tool for adjusting refusal behavior and tone in open-weight models without retraining (use responsibly). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 45.8k | [github.com/p-e-w/heretic](https://github.com/p-e-w/heretic) |
+| **Heretic** | Research tool for adjusting refusal behavior and tone in open-weight models without retraining (use responsibly). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 46.2k | [github.com/p-e-w/heretic](https://github.com/p-e-w/heretic) |
 
 ---
 

@@ -17,8 +17,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   - First snapshot (2026-12-06): 196 repos updated, 6 repos not found (HTTP 404).
   - `scripts/build_docs.py` validates and carries the new fields, adds a **⭐ Stars** column to the category READMEs, and shows the star date in `README.md` / `README.ko.md`.
   - The search web app (`docs/index.html`) gains **Sort: Popular (stars)** and **Sort: Rising this week** (also via `?sort=popular|rising`), plus a star count and weekly gain on each card.
+- **8 more entries** (catalog: **227 → 235 tools**, 2026-12-07 update), each linked to its Korean deep-dive post:
+  - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +3):** `Orca` — open-source multi-agent IDE with worktree isolation and bots; `OpenCode` — vendor-neutral open-source coding agent (build/plan modes); `Vercel Skills CLI` — `npx skills` installer for agent skills.
+  - **⚡ Productivity, Collaboration & Business (`02-productivity-and-business`, +2):** `AI Job Search` — Claude Code + LaTeX local job-search framework; `Headroom` — local compression of tool outputs/logs/RAG chunks before they reach the LLM.
+  - **🎨 Media, Design & Creative (`03-media-and-creative`, +2):** `Forma` — pure-Rust headless 3D modeling engine, CLI and MCP server (also the `forma-3d` WASM npm package); `OpenDesign` — local-first open-source collaborative AI design workspace.
+  - **🎮 Game Dev & Assets (`04-game-dev`, +1):** `OpenGame` — open-source game studio connecting 22 coding agents to web-game templates, playtesting and trailer MCP tools.
+  - Skipped as already listed: Cloudflare Security Audit Skill, Ruflo, Graphify, Agency Agents, ComfyUI (same repo as `comfyanonymous/ComfyUI`, now `Comfy-Org/ComfyUI`), Three.js, and the `forma-3d` npm package (same repo as Forma). `Ponytail` and `HyperFrames` already exist under repo URLs that now return 404 (`alexphelps/ponytail` → likely `DietrichGebert/ponytail`; `heygen/hyperframes` → likely `heygen-com/hyperframes`); the URLs were left untouched pending owner review.
+- **Star refresh (2026-12-07):** 203 repos updated, 7 repos not found (HTTP 404). `stars_week_delta` stays empty until a snapshot at least 7 days old exists (the first one is 2026-12-06).
 
 ### Changed
+- **Latest AI Agent Trends** (EN/KO): added "Agent-Operated Domain Engines & Studios via CLI/MCP" (Forma, OpenGame) and dropped the stalest bullet ("Anti-Slop Design Systems & Code-Driven Motion Graphics").
+- `scripts/add_en_translations.py` no longer fails on entries that carry `description_en` inline in `data/tools.json` (those now take precedence over the built-in table), and its trend table matches the current trends.
 - Regenerated all bilingual READMEs and synced `docs/tools.json`.
 
 ---

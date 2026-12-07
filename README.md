@@ -7,9 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-227-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--06-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-235-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--07-orange?style=flat-square)
 
-> ⭐ GitHub star counts as of `2026-12-06` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
+> ⭐ GitHub star counts as of `2026-12-07` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -22,9 +22,9 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 ## 🔥 Latest AI Agent Trends
 
+- **Agent-Operated Domain Engines & Studios via CLI/MCP**: Forma, a pure-Rust headless 3D engine alternative to Blender that passed 10,000 stars within five days, and OpenGame, which turns 22 coding agents into a web game studio, show a fast-growing wave of dedicated engines that agents drive directly through CLI, MCP, and skills instead of heavy GUIs. — [Deep Dive (KR)](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)
 - **Big Tech Releasing Agent-Native Tools Directly**: Google Chrome (modern-web-guidance-src), OpenAI (codex-security), Meta (astryx), and NVIDIA (SkillEvaluator & Auto-Ontology) are increasingly releasing official open-source skills and CLIs built specifically for coding agents. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)
 - **Parallel Multi-Agent Execution & Worktree Orchestration**: Instead of running a single agent session, workspaces and CLIs like Paseo, Worktrunk, ECC, OpenRig, and Harness² isolate parallel Claude Code and Codex tasks in separate Git worktrees. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1163)
-- **Anti-Slop Design Systems & Code-Driven Motion Graphics**: Design skills like impeccable, taste-skill, ui-ux-pro-max, and hallmark raise frontend quality, while HyperFrames, Remotion, and REATIC Font power deterministic code-to-video workflows. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1167)
 - **Open-Source Game Dev & Sprite Asset Pipelines**: Tools like pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, and Pixelbolt form a fast-growing pipeline for generating and cleaning 2D game sprites and VFX with agents. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)
 
 ## 📖 Claude Code Usage Guides & Changelog Handbook
@@ -44,10 +44,10 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 72 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
-| ⚡ **Productivity, Collaboration & Business** | 36 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
-| 🎨 **Media, Design & Creative** | 54 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
-| 🎮 **Game Dev & Assets** | 13 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
+| 💻 **Coding & Dev Workflows** | 75 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| ⚡ **Productivity, Collaboration & Business** | 38 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
+| 🎨 **Media, Design & Creative** | 56 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
+| 🎮 **Game Dev & Assets** | 14 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
 | 📚 **Education, Learning & Research** | 13 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
 | 🖥️ **Local AI, Serving & Infrastructure** | 27 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 12 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
@@ -57,7 +57,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (72)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (75)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -135,11 +135,14 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **rust-anything** | CLI and agent skill for migrating apps to Rust piece by piece while automatically proving behavioral parity against the original code. | [Link](https://github.com/erkamyaman/rust-anything) |
 | **AppStoreCompliance** | Pre-submission checker and playbook detecting 120+ Apple App Store and Google Play rejection triggers, privacy manifests, and compliance gaps. | [Link](https://github.com/mjmirza/app-store-compliance) |
 | **MADR** | Markdown template standard for writing Architectural Decision Records (ADRs) and versioning them in Git, so agents and teammates share the context and trade-offs behind design decisions. | [Link](https://github.com/adr/madr) |
+| **Orca** | Open-source agent IDE that runs your own Claude Code, Codex, Grok and other subscribed agents in parallel on desktop, mobile, and remote runtimes with Git worktree isolation and bots (MIT). | [Link](https://github.com/stablyai/orca) |
+| **OpenCode** | Vendor-neutral MIT open-source AI coding agent for terminal and desktop that switches between build and read-only plan modes with the Tab key. | [Link](https://github.com/anomalyco/opencode) |
+| **Vercel Skills CLI** | Vercel Labs' open CLI (npx skills, MIT) for installing and managing agent skills across many AI coding agents; also used to install OpenGame's entry skill. | [Link](https://github.com/vercel-labs/skills) |
 
 </details>
 
 <details>
-<summary><strong>⚡ Productivity, Collaboration & Business (36)</strong> — click to expand</summary>
+<summary><strong>⚡ Productivity, Collaboration & Business (38)</strong> — click to expand</summary>
 
 👉 [Open full category page (`02-productivity-and-business/README.md`)](02-productivity-and-business/README.md)
 
@@ -181,11 +184,13 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **God's Eye View** | Browser-based 3D globe viewer displaying real-time aircraft, ship, satellite, and traffic data. | [Link](https://github.com/bilawalsidhu/gods-eye-view) |
 | **Univer** | Open-source full-stack library for embedding Excel-like spreadsheets, docs, and slide editors directly into web apps. | [Link](https://github.com/dream-num/univer) |
 | **Ghost Downloader 3** | Cross-platform open-source multi-threaded download manager handling HTTP files, BitTorrent/Magnet, and M3U8/DASH video streams in one app. | [Link](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
+| **AI Job Search** | Local job-search framework built on Claude Code and LaTeX that evaluates postings, tailors CVs and cover letters, and preps interviews (MIT). | [Link](https://github.com/ai-job-search-dev/ai-job-search) |
+| **Headroom** | Library, local proxy, and MCP server that compresses tool outputs, logs, JSON, and RAG chunks before they reach the LLM to cut input tokens (Apache-2.0; savings are the maintainers' own benchmarks). | [Link](https://github.com/headroomlabs-ai/headroom) |
 
 </details>
 
 <details>
-<summary><strong>🎨 Media, Design & Creative (54)</strong> — click to expand</summary>
+<summary><strong>🎨 Media, Design & Creative (56)</strong> — click to expand</summary>
 
 👉 [Open full category page (`03-media-and-creative/README.md`)](03-media-and-creative/README.md)
 
@@ -245,11 +250,13 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **ArtReveal** | 3D generation model creating articulated furniture assets with interactive doors and drawers that actually open and close. | [Link](https://learnsyslab.github.io/artreveal/) |
 | **SAFE-Hair** | Strand-level 3D hair reconstruction model generating detailed individual hair strands from portrait photographs. | [Link](https://safe-hair.github.io/) |
 | **GaussianDiT** | 3D scene generation model combining Gaussian Splatting and Diffusion Transformers to synthesize complete 3D rooms. | [Link](https://gaussiandit.github.io/) |
+| **Forma** | Ultra-light headless 3D modeling engine, CLI, and MCP server written in pure Rust for AI agents; also runnable as the forma-3d WebAssembly npm package (GPL-3.0). | [Link](https://github.com/wrong-nebula/forma) |
+| **OpenDesign** | Local-first open-source collaborative AI design workspace from nexu-io, the makers of OpenGame, for creating motion, prototypes, websites, and videos with agents (Apache-2.0). | [Link](https://github.com/nexu-io/open-design) |
 
 </details>
 
 <details>
-<summary><strong>🎮 Game Dev & Assets (13)</strong> — click to expand</summary>
+<summary><strong>🎮 Game Dev & Assets (14)</strong> — click to expand</summary>
 
 👉 [Open full category page (`04-game-dev/README.md`)](04-game-dev/README.md)
 
@@ -268,6 +275,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Higgsfield Playable** | Prototyping platform generating playable browser-game code and assets from text prompts or gameplay reference videos. | [Link](https://higgsfield.ai/playable) |
 | **AnyPS5** | Experimental open-source tool re-linking PS5 executables to run natively on Linux and Windows without an emulator. | [Link](https://github.com/boykopovar/AnyPS5) |
 | **Quixel Megascans (Fab)** | Complete library of ~23,000 photorealistic 3D scans, surfaces, decals, and foliage available free on Epic Games' Fab. | [Link](https://www.fab.com/sellers/Quixel) |
+| **OpenGame** | Open-source game studio that adds web-game templates, automated playtesting, and trailer-rendering MCP tools to 22 local coding agents such as Claude Code, Codex, and Cursor (Apache-2.0, early 0.0.1). | [Link](https://github.com/nexu-io/opengame) |
 
 </details>
 

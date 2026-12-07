@@ -7,9 +7,9 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-227-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--06-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-235-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--07-orange?style=flat-square)
 
-> ⭐ GitHub 스타 수 기준일: `2026-12-06` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
+> ⭐ GitHub 스타 수 기준일: `2026-12-07` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -22,9 +22,9 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 ## 🔥 최신 AI 에이전트 트렌드 요약
 
+- **CLI·MCP로 에이전트가 직접 쓰는 도메인 엔진·스튜디오**: 블렌더를 대체하는 순수 Rust 3D 엔진 Forma(공개 5일 만에 스타 1만 개 돌파), Claude Code 등 22종 에이전트를 웹 게임 스튜디오로 바꾸는 OpenGame처럼, 무거운 GUI 대신 CLI·MCP·스킬로 에이전트가 바로 다루는 전용 엔진이 빠르게 늘고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)
 - **빅테크의 에이전트 실무 도구 직접 공개**: 구글 크롬(modern-web-guidance-src), OpenAI(codex-security), 메타(astryx), NVIDIA(SkillEvaluator·Auto-Ontology) 등 빅테크가 코딩 에이전트 전용 스킬과 CLI를 오픈소스로 공개하는 흐름이 본격화되었습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1168)
 - **멀티 에이전트 병렬 실행과 워크트리 오케스트레이션**: 단일 세션 대신 Git Worktree로 작업 폴더를 분리해 Claude Code·Codex를 동시에 지휘하는 Paseo, Worktrunk, ECC, OpenRig, Harness² 같은 실행 환경이 주목받고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1163)
-- **AI 티를 없애는 디자인 시스템 & 코드형 모션그래픽**: impeccable, taste-skill, ui-ux-pro-max, hallmark처럼 디자인 품질을 높이는 스킬과 HyperFrames, Remotion, 리틱체 등 코드로 영상을 렌더링하는 워크플로우가 확산 중입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1167)
 - **게임 개발·스프라이트 제작 오픈소스 파이프라인**: pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt 등 2D 게임 리소스와 애니메이션을 에이전트로 자동 생성·정렬하는 도구 생태계가 빠르게 성장하고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1172)
 
 ## 📖 클로드 코드 최신 사용법 & 변경사항 가이드
@@ -44,10 +44,10 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
-| 💻 **IT · 코딩 & 개발 워크플로우** | 72개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
-| ⚡ **생산성 · 협업 & 비즈니스** | 36개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
-| 🎨 **미디어 · 디자인 & 크리에이티브** | 54개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
-| 🎮 **게임 개발 & 에셋 제작** | 13개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
+| 💻 **IT · 코딩 & 개발 워크플로우** | 75개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
+| ⚡ **생산성 · 협업 & 비즈니스** | 38개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
+| 🎨 **미디어 · 디자인 & 크리에이티브** | 56개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
+| 🎮 **게임 개발 & 에셋 제작** | 14개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
 | 📚 **교육 · 학습 & 연구** | 13개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
 | 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 27개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
 | 🛡️ **보안 · 역공학 & OSINT** | 12개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
@@ -57,7 +57,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 각 분야를 클릭해 펼쳐 보거나, 분야별 폴더의 `README.ko.md`에서 세부 분류별로 열람할 수 있습니다.
 
 <details>
-<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (72개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (75개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`01-coding-and-dev/README.ko.md`)](01-coding-and-dev/README.ko.md)
 
@@ -135,11 +135,14 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **rust-anything** | 기존 앱(TS·Python·Go 등)을 Rust로 단계적 마이그레이션하면서 입출력 동작 동등성까지 자동 검증해 주는 CLI·에이전트 스킬. | [링크](https://github.com/erkamyaman/rust-anything) |
 | **AppStoreCompliance** | 애플 App Store·구글 Play 제출 전 120여 종 심사 거절 원인과 개인정보·규제 준수 여부를 사전 점검해 주는 도구·플레이북. | [링크](https://github.com/mjmirza/app-store-compliance) |
 | **MADR** | 마크다운으로 아키텍처 결정 기록(ADR)을 작성하고 Git으로 관리하는 오픈소스 템플릿 표준. AI 에이전트에게 설계 결정의 배경과 트레이드오프를 전달하는 데 유용. | [링크](https://github.com/adr/madr) |
+| **Orca** | Claude Code, Codex, Grok 등 본인 구독 에이전트를 데스크톱·모바일·원격 런타임에서 병렬 실행하고 Git 워크트리 격리·봇으로 자동화하는 오픈소스 에이전트 IDE (MIT). | [링크](https://github.com/stablyai/orca) |
+| **OpenCode** | 특정 모델 벤더에 묶이지 않고 터미널·데스크톱 앱에서 build(개발)/plan(읽기 전용) 모드를 Tab 키로 전환하는 MIT 오픈소스 AI 코딩 에이전트. | [링크](https://github.com/anomalyco/opencode) |
+| **Vercel Skills CLI** | 여러 AI 코딩 에이전트에 Agent Skills를 설치·관리하는 Vercel Labs의 공개 CLI (npx skills, MIT). OpenGame 진입 스킬 설치에도 사용. | [링크](https://github.com/vercel-labs/skills) |
 
 </details>
 
 <details>
-<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (36개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (38개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`02-productivity-and-business/README.ko.md`)](02-productivity-and-business/README.ko.md)
 
@@ -181,11 +184,13 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **God's Eye View** | 실제 항공·선박·위성·교통 데이터를 3D 지구본에 올려 브라우저에서 관측하는 시각화 도구. | [링크](https://github.com/bilawalsidhu/gods-eye-view) |
 | **Univer** | 엑셀 스프레드시트, 워드 문서, 슬라이드 편집기를 웹 애플리케이션에 직접 내장할 수 있는 오픈소스 라이브러리. | [링크](https://github.com/dream-num/univer) |
 | **Ghost Downloader 3** | 일반 파일, 토렌트(Magnet/BT), 스트림 영상(M3U8/DASH)까지 앱 하나로 고속 멀티스레드 다운로드하는 크로스플랫폼 오픈소스 앱. | [링크](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
+| **AI Job Search** | Claude Code와 LaTeX 기반으로 채용 공고 평가, 맞춤형 이력서·커버레터 작성, 면접 준비를 자동화하는 로컬 구직 프레임워크 (MIT). | [링크](https://github.com/ai-job-search-dev/ai-job-search) |
+| **Headroom** | 도구 출력·로그·JSON·RAG 청크를 LLM에 보내기 전에 로컬에서 압축해 입력 토큰을 줄이는 라이브러리·프록시·MCP 서버 (Apache-2.0, 효과는 제작자 벤치마크 기준). | [링크](https://github.com/headroomlabs-ai/headroom) |
 
 </details>
 
 <details>
-<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (54개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (56개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`03-media-and-creative/README.ko.md`)](03-media-and-creative/README.ko.md)
 
@@ -245,11 +250,13 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **ArtReveal** | 문과 서랍을 실제로 여닫을 수 있는 관절형(Articulated) 가구 3D 모델을 생성하는 연구 모델. | [링크](https://learnsyslab.github.io/artreveal/) |
 | **SAFE-Hair** | 인물 사진에서 머리카락을 한 올 단위(Strand-level) 3D 구조로 정밀 복원하는 3D 헤어 생성 모델. | [링크](https://safe-hair.github.io/) |
 | **GaussianDiT** | 3D Gaussian Splatting과 Diffusion Transformer로 방 하나 전체를 통째로 3D 씬으로 생성하는 모델. | [링크](https://gaussiandit.github.io/) |
+| **Forma** | AI 에이전트를 위해 순수 Rust로 만든 초경량 헤드리스 3D 모델링 엔진·CLI·MCP 서버. npm 패키지 forma-3d(WASM)로도 실행 가능 (GPL-3.0). | [링크](https://github.com/wrong-nebula/forma) |
+| **OpenDesign** | OpenGame을 만든 nexu-io의 로컬 우선 오픈소스 협업 AI 디자인 워크스페이스. 모션·프로토타입·웹사이트·영상 등을 에이전트와 함께 제작 (Apache-2.0). | [링크](https://github.com/nexu-io/open-design) |
 
 </details>
 
 <details>
-<summary><strong>🎮 게임 개발 & 에셋 제작 (13개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎮 게임 개발 & 에셋 제작 (14개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`04-game-dev/README.ko.md`)](04-game-dev/README.ko.md)
 
@@ -268,6 +275,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Higgsfield Playable** | 텍스트나 참고 게임 플레이 영상을 바탕으로 실행 가능한 브라우저 게임 코드와 리소스를 함께 생성하는 프로토타이핑 서비스. | [링크](https://higgsfield.ai/playable) |
 | **AnyPS5** | PS5 실행 파일을 에뮬레이터 없이 Linux·Windows용으로 다시 링크하는 실험적 오픈소스 프로젝트. | [링크](https://github.com/boykopovar/AnyPS5) |
 | **Quixel Megascans (Fab)** | 언리얼·게임·3D 제작에 쓰이는 초고품질 포토스캔 3D 에셋·표면·식생 라이브러리 전체(약 23,000개)를 Fab에서 무료 제공. | [링크](https://www.fab.com/sellers/Quixel) |
+| **OpenGame** | Claude Code, Codex, Cursor 등 22종 로컬 AI 코딩 에이전트에 웹 게임 템플릿, 자동 플레이테스트, 예고편 렌더링 MCP 도구를 연결하는 오픈소스 게임 스튜디오 (Apache-2.0, 0.0.1 초기 단계). | [링크](https://github.com/nexu-io/opengame) |
 
 </details>
 
