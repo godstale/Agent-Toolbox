@@ -9,7 +9,9 @@ For each distinct repository this script:
      ``meta.stars_updated_at``.
 
 ``stars_week_delta`` compares against the newest snapshot that is at least 7 days old. Until such a
-snapshot exists it is ``null``. Renamed repos are followed by the GitHub API redirect; missing,
+snapshot exists it is ``null``. Renamed repos are followed by the GitHub API redirect; when the
+catalog URL was changed to the new name, add ``"renames": {"new/owner-repo": "old/owner-repo"}`` (lower-case)
+to ``data/stars_history.json`` so the week delta still finds the old key in older snapshots. Missing,
 private, or otherwise unreadable repos are reported and keep their previous values - they never
 make the script fail.
 
@@ -90,6 +92,21 @@ def baseline_snapshot(history: dict, today: date) -> dict | None:
     return max(older, key=lambda s: s["date"]) if older else None
 
 
+def baseline_count(history: dict, base_stars: dict, key: str) -> int | None:
+    """Star count of ``key`` in the baseline snapshot, following ``renames`` aliases (new -> old)."""
+    if key in base_stars:
+        return base_stars[key]
+    seen = {key}
+    while key in history.get("renames", {}):
+        key = history["renames"][key].lower()
+        if key in seen:
+            break
+        seen.add(key)
+        if key in base_stars:
+            return base_stars[key]
+    return None
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--date", default=date.today().isoformat(), help="snapshot date (default: today)")
@@ -141,7 +158,8 @@ def main() -> int:
         if not k or k not in stars:
             continue
         t["stars"] = stars[k]
-        t["stars_week_delta"] = stars[k] - base_stars[k] if k in base_stars else None
+        before = baseline_count(history, base_stars, k)
+        t["stars_week_delta"] = stars[k] - before if before is not None else None
         updated += 1
     data["meta"]["stars_updated_at"] = today.isoformat()
 

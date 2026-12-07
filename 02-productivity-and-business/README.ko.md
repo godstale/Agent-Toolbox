@@ -24,8 +24,8 @@
 | **OfficeCLI** | 마이크로소프트 오피스 설치 없이 단일 바이너리로 워드·엑셀·파워포인트 문서를 자동 수정하는 CLI 도구. ([심층 가이드](https://godstale.mycafe24.com/?p=867)) | `Tool/CLI` | 33.8k | [github.com/iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) |
 | **Taskwarrior** | 터미널에서 가볍고 빠르게 할 일과 이슈를 관리하는 오픈소스 커맨드라인 태스크 트래커. | `Tool/CLI` | 6.2k | [github.com/GothenburgBitFactory/taskwar...](https://github.com/GothenburgBitFactory/taskwarrior) |
 | **Obsidian** | 마크다운 파일 기반 개인 지식 관리 앱. Claude Code 등 로컬 에이전트와 결합해 개인 비서·위키로 활용. | `App` | - | [obsidian.md](https://obsidian.md/) |
-| **Meetily** | 클라우드 전송 없이 로컬에서 회의를 실시간 받아쓰고 화자 구분과 요약까지 처리하는 오픈소스 AI 회의 비서. | `App` | - | [github.com/meetily-ai/meetily](https://github.com/meetily-ai/meetily) |
-| **i-have-adhd** | AI 에이전트가 긴 서론에 핵심을 묻어버리지 않고 결론부터 명확하게 답하도록 유도하는 응답 스타일 스킬. | `Skill` | 65.1k | [github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
+| **Meetily** | 클라우드 전송 없이 로컬에서 회의를 실시간 받아쓰고 화자 구분과 요약까지 처리하는 오픈소스 AI 회의 비서. | `App` | 33.3k | [github.com/Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) |
+| **i-have-adhd** | AI 에이전트가 긴 서론에 핵심을 묻어버리지 않고 결론부터 명확하게 답하도록 유도하는 응답 스타일 스킬. | `Skill` | 65.2k | [github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
 | **Univer** | 엑셀 스프레드시트, 워드 문서, 슬라이드 편집기를 웹 애플리케이션에 직접 내장할 수 있는 오픈소스 라이브러리. | `Library` | 32.6k | [github.com/dream-num/univer](https://github.com/dream-num/univer) |
 | **Ghost Downloader 3** | 일반 파일, 토렌트(Magnet/BT), 스트림 영상(M3U8/DASH)까지 앱 하나로 고속 멀티스레드 다운로드하는 크로스플랫폼 오픈소스 앱. | `App` | 25.1k | [github.com/XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
 
@@ -49,7 +49,7 @@
 | **Agent-Reach** | 유료 공식 API 없이도 트위터(X), 레딧, 유튜브 등 주요 플랫폼의 웹 정보를 에이전트가 직접 수집·열람하게 돕는 도구. | `Tool/CLI` | 117.8k | [github.com/Panniantong/agent-reach](https://github.com/Panniantong/agent-reach) |
 | **Firecrawl** | 웹페이지를 LLM이 읽기 좋은 마크다운과 구조화 데이터로 변환하는 에이전트 특화 크롤링·검색 도구. | `Tool/CLI` | 217.8k | [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) |
 | **Scrapling** | 웹페이지 구조가 바뀌어도 원하는 요소를 스스로 다시 찾아내는 적응형 파이썬 크롤러 (MCP 연동 지원, 사용 시 사이트 약관 준수 필요). ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Library` | 108.4k | [github.com/D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) |
-| **last30days-skill** | 최근 30일간의 레딧·X·유튜브·해커뉴스 여론과 논의를 모아 한 장의 리포트로 요약해 주는 리서치 스킬. | `Skill` | 81.7k | [github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
+| **last30days-skill** | 최근 30일간의 레딧·X·유튜브·해커뉴스 여론과 논의를 모아 한 장의 리포트로 요약해 주는 리서치 스킬. | `Skill` | 81.8k | [github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
 | **NotebookLM Skill (NotebookLM-PI)** | Google NotebookLM 리서치 워크플로우를 Claude Code 터미널 환경에서 연동해 활용하는 스킬. | `Skill` | 7.8k | [github.com/PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) |
 
 ## 마케팅 · SEO · 직무별 비즈니스

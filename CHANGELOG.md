@@ -29,6 +29,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Star refresh (2026-12-07):** 203 repos updated, 7 repos not found (HTTP 404). `stars_week_delta` stays empty until a snapshot at least 7 days old exists (the first one is 2026-12-06).
 
 ### Changed
+- **News update 2026-12-07 (second pass: GitHub TOP 10 review, Sculta, OpenGame):** all 12 tools in the day's verified list were already in the catalog, so **no new entries** (still 235). Fixes instead of duplicates:
+  - `Forma` → **`Sculta (구 Forma)`** (`https://github.com/wrong-nebula/sculta`; the project, crate, CLI, npm package `sculta-3d` and MCP server were renamed); description and English name updated.
+  - `ComfyUI` URL moved to `https://github.com/Comfy-Org/ComfyUI` (was `comfyanonymous/ComfyUI`).
+  - Moved repos that returned 404 now point at their live repos: `Archify` → `tt-a1i/archify`, `Meetily` → `Zackriya-Solutions/meetily`, `OpenMAIC` → `THU-MAIC/OpenMAIC`. `VoiceStudio` (`debpalash/VoiceStudio`) and `LLM Agent Book` (`kyopark2014/llm-agent-book`) still return 404 and have no clear successor, so they are left unchanged.
+  - `Agency Agents`, `Ponytail` and `ruflo` now link the GitHub TOP 10 review deep dive.
+- **Trends:** "Parallel Multi-Agent Execution & Worktree Orchestration" replaced by **Token-Saving & Verification Layers Around Coding Agents** (Headroom, Ponytail, Cloudflare security-audit skill; links the TOP 10 review); the domain-engine bullet now says Sculta (formerly Forma).
+- **Star refresh (2026-12-07, second run):** 208 entries updated, 2 repos not found (HTTP 404). `stars_week_delta` is still empty (no snapshot 7+ days old yet).
+- `scripts/update_stars.py`: `data/stars_history.json` accepts an optional `renames` map (new `owner/repo` → old `owner/repo`) so the weekly delta of a repo whose catalog URL was changed to its new name is still computed against older snapshots; `scripts/add_en_translations.py` tables kept in sync with the new trend and name.
+
+### Changed
 - **Latest AI Agent Trends** (EN/KO): added "Agent-Operated Domain Engines & Studios via CLI/MCP" (Forma, OpenGame) and dropped the stalest bullet ("Anti-Slop Design Systems & Code-Driven Motion Graphics").
 - `scripts/add_en_translations.py` no longer fails on entries that carry `description_en` inline in `data/tools.json` (those now take precedence over the built-in table), and its trend table matches the current trends.
 - Regenerated all bilingual READMEs and synced `docs/tools.json`.

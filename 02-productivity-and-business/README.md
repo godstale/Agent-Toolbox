@@ -24,8 +24,8 @@
 | **OfficeCLI** | Single-binary CLI for automating Word, Excel, and PowerPoint edits without installing Microsoft Office. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=867)) | `Tool/CLI` | 33.8k | [github.com/iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) |
 | **Taskwarrior** | Lightweight, fast open-source command-line task and issue tracker. | `Tool/CLI` | 6.2k | [github.com/GothenburgBitFactory/taskwar...](https://github.com/GothenburgBitFactory/taskwarrior) |
 | **Obsidian** | Markdown-based personal knowledge app widely paired with Claude Code for local personal-assistant wikis. | `App` | - | [obsidian.md](https://obsidian.md/) |
-| **Meetily** | Local-first open-source AI meeting assistant providing real-time transcription, speaker diarization, and summaries without cloud upload. | `App` | - | [github.com/meetily-ai/meetily](https://github.com/meetily-ai/meetily) |
-| **i-have-adhd** | Response-style skill that forces AI agents to lead with the conclusion instead of burying answers under long preambles. | `Skill` | 65.1k | [github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
+| **Meetily** | Local-first open-source AI meeting assistant providing real-time transcription, speaker diarization, and summaries without cloud upload. | `App` | 33.3k | [github.com/Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) |
+| **i-have-adhd** | Response-style skill that forces AI agents to lead with the conclusion instead of burying answers under long preambles. | `Skill` | 65.2k | [github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
 | **Univer** | Open-source full-stack library for embedding Excel-like spreadsheets, docs, and slide editors directly into web apps. | `Library` | 32.6k | [github.com/dream-num/univer](https://github.com/dream-num/univer) |
 | **Ghost Downloader 3** | Cross-platform open-source multi-threaded download manager handling HTTP files, BitTorrent/Magnet, and M3U8/DASH video streams in one app. | `App` | 25.1k | [github.com/XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
 
@@ -49,7 +49,7 @@
 | **Agent-Reach** | Multi-platform web reader letting agents fetch content from X (Twitter), Reddit, YouTube, and web pages without paid APIs. | `Tool/CLI` | 117.8k | [github.com/Panniantong/agent-reach](https://github.com/Panniantong/agent-reach) |
 | **Firecrawl** | Agent-oriented web scraping and crawling tool converting websites into clean LLM-ready markdown and structured data. | `Tool/CLI` | 217.8k | [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) |
 | **Scrapling** | Adaptive Python web crawler that relocates target elements when page structures change (MCP supported; follow site terms). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Library` | 108.4k | [github.com/D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) |
-| **last30days-skill** | Research skill that gathers the past 30 days of discussions across Reddit, X, YouTube, and Hacker News into a single summary. | `Skill` | 81.7k | [github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
+| **last30days-skill** | Research skill that gathers the past 30 days of discussions across Reddit, X, YouTube, and Hacker News into a single summary. | `Skill` | 81.8k | [github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
 | **NotebookLM Skill (NotebookLM-PI)** | Skill integrating Google NotebookLM research workflows directly into the Claude Code terminal. | `Skill` | 7.8k | [github.com/PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) |
 
 ## Marketing, SEO & Business Workflows

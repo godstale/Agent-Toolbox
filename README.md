@@ -22,9 +22,9 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 ## 🔥 Latest AI Agent Trends
 
-- **Agent-Operated Domain Engines & Studios via CLI/MCP**: Forma, a pure-Rust headless 3D engine alternative to Blender that passed 10,000 stars within five days, and OpenGame, which turns 22 coding agents into a web game studio, show a fast-growing wave of dedicated engines that agents drive directly through CLI, MCP, and skills instead of heavy GUIs. — [Deep Dive (KR)](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)
+- **Agent-Operated Domain Engines & Studios via CLI/MCP**: Sculta (formerly Forma), a pure-Rust headless 3D engine alternative to Blender that passed 10,000 stars within five days, and OpenGame, which turns 22 coding agents into a web game studio, show a fast-growing wave of dedicated engines that agents drive directly through CLI, MCP, and skills instead of heavy GUIs. — [Deep Dive (KR)](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)
 - **Big Tech Releasing Agent-Native Tools Directly**: Google Chrome (modern-web-guidance-src), OpenAI (codex-security), Meta (astryx), and NVIDIA (SkillEvaluator & Auto-Ontology) are increasingly releasing official open-source skills and CLIs built specifically for coding agents. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)
-- **Parallel Multi-Agent Execution & Worktree Orchestration**: Instead of running a single agent session, workspaces and CLIs like Paseo, Worktrunk, ECC, OpenRig, and Harness² isolate parallel Claude Code and Codex tasks in separate Git worktrees. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1163)
+- **Token-Saving & Verification Layers Around Coding Agents**: Headroom compresses tool outputs, logs, and RAG chunks locally before they reach the LLM (21-57% fewer input tokens in its own benchmarks), Ponytail curbs verbose code, and Cloudflare's security-audit skill has a separate agent try to refute each finding so only confirmed vulnerabilities are reported. Helper layers that trim cost and raise quality, rather than the agent itself, are taking hold fast. — [Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)
 - **Open-Source Game Dev & Sprite Asset Pipelines**: Tools like pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, and Pixelbolt form a fast-growing pipeline for generating and cleaning 2D game sprites and VFX with agents. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)
 
 ## 📖 Claude Code Usage Guides & Changelog Handbook
@@ -97,7 +97,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **plannotator** | Browser UI for reviewing agent plans and diffs with inline comments in one pass, featuring a unified Inbox collecting questions and review requests from multiple agents. | [Link](https://github.com/backnotprop/plannotator) |
 | **Understand-Anything** | Multi-agent plugin combining Tree-sitter analysis and interactive web dashboards to map large codebases. | [Link](https://github.com/Egonex-AI/Understand-Anything) |
 | **Graphify** | Lightweight CLI and skill converting code, docs, and PDFs into a queryable local Tree-sitter knowledge graph. | [Link](https://github.com/Graphify-Labs/graphify) |
-| **Archify** | Converts codebases or system descriptions into clear architecture diagrams automatically. | [Link](https://github.com/archify-ai/archify) |
+| **Archify** | Converts codebases or system descriptions into clear architecture diagrams automatically. | [Link](https://github.com/tt-a1i/archify) |
 | **NVIDIA SkillEvaluator** | Multi-tier open-source framework from NVIDIA to validate agent skills (SKILL.md) for schema, security, and behavioral lift. | [Link](https://github.com/NVIDIA/SkillEvaluator) |
 | **chrome-devtools-mcp** | Official Google MCP server letting agents open real Chrome DevTools to inspect network, console, and performance. | [Link](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | **vercel-labs/agent-desktop** | Open-source Rust CLI and skill letting agents operate macOS, Windows, and Linux desktop apps via OS accessibility trees. | [Link](https://github.com/vercel-labs/agent-desktop) |
@@ -151,7 +151,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **OfficeCLI** | Single-binary CLI for automating Word, Excel, and PowerPoint edits without installing Microsoft Office. | [Link](https://github.com/iOfficeAI/OfficeCLI) |
 | **Taskwarrior** | Lightweight, fast open-source command-line task and issue tracker. | [Link](https://github.com/GothenburgBitFactory/taskwarrior) |
 | **Obsidian** | Markdown-based personal knowledge app widely paired with Claude Code for local personal-assistant wikis. | [Link](https://obsidian.md/) |
-| **Meetily** | Local-first open-source AI meeting assistant providing real-time transcription, speaker diarization, and summaries without cloud upload. | [Link](https://github.com/meetily-ai/meetily) |
+| **Meetily** | Local-first open-source AI meeting assistant providing real-time transcription, speaker diarization, and summaries without cloud upload. | [Link](https://github.com/Zackriya-Solutions/meetily) |
 | **i-have-adhd** | Response-style skill that forces AI agents to lead with the conclusion instead of burying answers under long preambles. | [Link](https://github.com/ayghri/i-have-adhd) |
 | **claude-mem** | Summarizes session work and restores only relevant context in future sessions to mitigate context loss. | [Link](https://github.com/thedotmack/claude-mem) |
 | **OpenViking** | Dedicated context database designed for AI agents to store and retrieve long-term memory systematically. | [Link](https://github.com/volcengine/OpenViking) |
@@ -217,7 +217,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **ACE-Step** | Open-source AI music composition model available on GitHub and Hugging Face. | [Link](https://github.com/ace-step/ACE-Step) |
 | **Suno** | Popular AI music generation service producing full songs with vocals from lyrics and style prompts. | [Link](https://suno.com/) |
 | **Deepgram Nova-3 / ElevenLabs / Cartesia Sonic** | Commercial voice APIs for ultra-fast STT (Deepgram Nova-3), expressive TTS (ElevenLabs v3), and real-time voice (Cartesia Sonic). | [Link](https://deepgram.com/) |
-| **ComfyUI** | Leading open-source node-graph GUI and inference engine for building custom image, video, 3D, and audio AI workflows. | [Link](https://github.com/comfyanonymous/ComfyUI) |
+| **ComfyUI** | Leading open-source node-graph GUI and inference engine for building custom image, video, 3D, and audio AI workflows. | [Link](https://github.com/Comfy-Org/ComfyUI) |
 | **Meta Segment Anything (SAM)** | Meta's segmentation model for isolating objects and removing backgrounds from images or video via text or clicks. | [Link](https://github.com/facebookresearch/segment-anything) |
 | **HiDream** | Open-source high-quality image generation model designed to run on local GPUs. | [Link](https://github.com/HiDream-ai/HiDream-I1) |
 | **Compositor** | Ultra-lightweight (~8-10MB) open-source Photoshop alternative for macOS. | [Link](https://github.com/robbietilton/Compositor) |
@@ -250,7 +250,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **ArtReveal** | 3D generation model creating articulated furniture assets with interactive doors and drawers that actually open and close. | [Link](https://learnsyslab.github.io/artreveal/) |
 | **SAFE-Hair** | Strand-level 3D hair reconstruction model generating detailed individual hair strands from portrait photographs. | [Link](https://safe-hair.github.io/) |
 | **GaussianDiT** | 3D scene generation model combining Gaussian Splatting and Diffusion Transformers to synthesize complete 3D rooms. | [Link](https://gaussiandit.github.io/) |
-| **Forma** | Ultra-light headless 3D modeling engine, CLI, and MCP server written in pure Rust for AI agents; also runnable as the forma-3d WebAssembly npm package (GPL-3.0). | [Link](https://github.com/wrong-nebula/forma) |
+| **Sculta (formerly Forma)** | Ultra-light headless 3D modeling engine, CLI, and MCP server written in pure Rust for AI agents, with a declarative pipe language and semantic selectors; also runnable as the sculta-3d WebAssembly npm package (GPL-3.0). | [Link](https://github.com/wrong-nebula/sculta) |
 | **OpenDesign** | Local-first open-source collaborative AI design workspace from nexu-io, the makers of OpenGame, for creating motion, prototypes, websites, and videos with agents (Apache-2.0). | [Link](https://github.com/nexu-io/open-design) |
 
 </details>
@@ -292,7 +292,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **awesome-llm-apps** | Practical showcase repository with 100+ clone-and-run AI agent and RAG application examples. | [Link](https://github.com/Shubhamsaboo/awesome-llm-apps) |
 | **nanochat (Andrej Karpathy)** | Educational open-source project by Andrej Karpathy for training and running a minimal ChatGPT from scratch via a single script. | [Link](https://github.com/karpathy/nanochat) |
 | **DeepTutor** | Open-source personal AI tutor that tracks long-term learning history and generates tailored curricula. | [Link](https://github.com/HKUDS/DeepTutor) |
-| **OpenMAIC** | Multi-agent AI classroom generating slides, quizzes, simulations, and peer discussions from any topic. | [Link](https://github.com/OpenMAIC/OpenMAIC) |
+| **OpenMAIC** | Multi-agent AI classroom generating slides, quizzes, simulations, and peer discussions from any topic. | [Link](https://github.com/THU-MAIC/OpenMAIC) |
 | **book-to-skill** | Splits technical PDF books into chapter-level agent skills loaded on demand to save tokens (do not redistribute copyrighted books). | [Link](https://github.com/virgiliojr94/book-to-skill) |
 | **academic-research-skills** | End-to-end academic research skill pipeline covering literature review, structuring, drafting, and final checks. | [Link](https://github.com/Imbad0202/academic-research-skills) |
 | **PaperOrchestra** | Multi-agent pipeline coordinating literature review, plotting, outlining, and drafting for academic papers. | [Link](https://github.com/Ar9av/PaperOrchestra) |

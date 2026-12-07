@@ -22,7 +22,7 @@
 | **sprite-gen** | 그림 한 장에서 배경이 투명한 2D 게임 스프라이트 시트와 반복 동작 아틀라스를 생성·정렬하는 Python CLI 및 에이전트 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 4.5k | [github.com/aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) |
 | **PerfectPixel Studio** | AI 생성 스프라이트의 배경 번짐과 프레임 떨림을 크로마키 매팅·무게중심 정렬·자동 검증 루프로 보정하는 스튜디오 앱. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `App` | 656 | [github.com/gykim80/perfectpixel-studio](https://github.com/gykim80/perfectpixel-studio) |
 | **Agent Sprite Forge** | 마스터 캐릭터 이미지 한 장으로 대기·걷기·달리기·공격 동작 시트와 맵·타일 리소스를 투명 PNG·GIF로 제작하는 에이전트 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 6.6k | [github.com/0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) |
-| **Codixel** | 참고 이미지를 도트 캐릭터로 변환하고 배경 제거·색상 양자화·코드 기반 애니메이션을 붙이는 Claude Code 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 408 | [github.com/mankidev/codixel](https://github.com/mankidev/codixel) |
+| **Codixel** | 참고 이미지를 도트 캐릭터로 변환하고 배경 제거·색상 양자화·코드 기반 애니메이션을 붙이는 Claude Code 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 409 | [github.com/mankidev/codixel](https://github.com/mankidev/codixel) |
 | **Pixelbolt** | 색·모양·움직임이 담긴 JSON 설계도로 결정론적 도트 스프라이트·타일·이펙트를 렌더링하는 CLI·웹 스튜디오·MCP 서버. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `MCP` | 165 | [github.com/skulitom/Pixelbolt](https://github.com/skulitom/Pixelbolt) |
 | **Sprite Sheet Diffusion** | 로컬 GPU에서 캐릭터 참고 이미지와 자세 순서를 입력해 일관된 2D 동작 프레임을 생성하는 확산 모델. ([심층 가이드](https://godstale.mycafe24.com/?p=1172)) | `Model` | 52 | [github.com/chenganhsieh/Sprite-Sheet-Di...](https://github.com/chenganhsieh/Sprite-Sheet-Diffusion) |
 

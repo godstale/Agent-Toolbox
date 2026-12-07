@@ -12,15 +12,15 @@ DATA_FILE = ROOT / "data" / "tools.json"
 TRENDS_EN = [
     (
         "Agent-Operated Domain Engines & Studios via CLI/MCP",
-        "Forma, a pure-Rust headless 3D engine alternative to Blender that passed 10,000 stars within five days, and OpenGame, which turns 22 coding agents into a web game studio, show a fast-growing wave of dedicated engines that agents drive directly through CLI, MCP, and skills instead of heavy GUIs.",
+        "Sculta (formerly Forma), a pure-Rust headless 3D engine alternative to Blender that passed 10,000 stars within five days, and OpenGame, which turns 22 coding agents into a web game studio, show a fast-growing wave of dedicated engines that agents drive directly through CLI, MCP, and skills instead of heavy GUIs.",
     ),
     (
         "Big Tech Releasing Agent-Native Tools Directly",
         "Google Chrome (modern-web-guidance-src), OpenAI (codex-security), Meta (astryx), and NVIDIA (SkillEvaluator & Auto-Ontology) are increasingly releasing official open-source skills and CLIs built specifically for coding agents.",
     ),
     (
-        "Parallel Multi-Agent Execution & Worktree Orchestration",
-        "Instead of running a single agent session, workspaces and CLIs like Paseo, Worktrunk, ECC, OpenRig, and Harness² isolate parallel Claude Code and Codex tasks in separate Git worktrees.",
+        "Token-Saving & Verification Layers Around Coding Agents",
+        "Headroom compresses tool outputs, logs, and RAG chunks locally before they reach the LLM (21-57% fewer input tokens in its own benchmarks), Ponytail curbs verbose code, and Cloudflare's security-audit skill has a separate agent try to refute each finding so only confirmed vulnerabilities are reported. Helper layers that trim cost and raise quality, rather than the agent itself, are taking hold fast.",
     ),
     (
         "Open-Source Game Dev & Sprite Asset Pipelines",
@@ -78,6 +78,7 @@ NAME_EN = {
     "Matt Pocock Skills (Grill-me 포함)": "Matt Pocock Skills (incl. Grill-me)",
     "anthropics/skills (Skill Creator 포함)": "anthropics/skills (incl. Skill Creator)",
     "Trail-code (구 Graft)": "Trail-code (formerly Graft)",
+    "Sculta (구 Forma)": "Sculta (formerly Forma)",
     "리틱체 (REATIC Font)": "REATIC Font",
 }
 

@@ -35,14 +35,14 @@
 | **Prompt Motion** | Collection of prompt patterns and visual references for code-driven AI motion graphics. | `Resource/Guide` | - | [prompt-motion.com](https://prompt-motion.com/) |
 | **REATIC Font** | Free commercial Korean display font family (9 styles) built specifically for bold titles and motion-graphic stretch effects. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1167)) | `Resource/Guide` | - | [noonnu.cc](https://noonnu.cc/) |
 | **ffmpeg-skill** | Local FFmpeg agent skill and MCP server exposing 42 video-editing tools (cutting, subtitles, reframing, loudness) with zero cloud or API keys. | `Skill` | 14.9k | [github.com/kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
-| **video-shotcraft** | Agent skill for Claude Code and Codex packing 150+ promo-video recipes to capture product sites and render beat-synced Remotion promo videos. | `Skill` | 25.5k | [github.com/vincentwei1021/video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) |
+| **video-shotcraft** | Agent skill for Claude Code and Codex packing 150+ promo-video recipes to capture product sites and render beat-synced Remotion promo videos. | `Skill` | 25.6k | [github.com/vincentwei1021/video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) |
 | **DriveBlox** | Driving video diffusion model that converts driving scenes into code-defined blocks worlds with instance-level memory for consistent rollouts. | `Model` | - | [minseop-kwak.github.io/DriveBlox](https://minseop-kwak.github.io/DriveBlox/) |
 
 ## Voice (TTS/STT), Audio & Music
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **Voicebox** | Open-source AI voice studio supporting voice cloning and transcription. | `App` | 61.9k | [github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox) |
+| **Voicebox** | Open-source AI voice studio supporting voice cloning and transcription. | `App` | 62k | [github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox) |
 | **VoiceStudio** | Local-first open-source voice generator with built-in audio recording, trimming, and editing. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1106)) | `App` | 123.8k | [github.com/debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) |
 | **Chatterbox (Chatterbox-nano)** | Lightweight open-source text-to-speech (TTS) model by Resemble AI that runs smoothly on laptops. | `Model` | 28.5k | [github.com/resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) |
 | **ACE-Step** | Open-source AI music composition model available on GitHub and Hugging Face. | `Model` | 5.2k | [github.com/ace-step/ACE-Step](https://github.com/ace-step/ACE-Step) |
@@ -55,7 +55,7 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **ComfyUI** | Leading open-source node-graph GUI and inference engine for building custom image, video, 3D, and audio AI workflows. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=855)) | `App` | 150.3k | [github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) |
+| **ComfyUI** | Leading open-source node-graph GUI and inference engine for building custom image, video, 3D, and audio AI workflows. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=855)) | `App` | 150.3k | [github.com/Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) |
 | **Meta Segment Anything (SAM)** | Meta's segmentation model for isolating objects and removing backgrounds from images or video via text or clicks. | `Model` | 55.2k | [github.com/facebookresearch/segment-any...](https://github.com/facebookresearch/segment-anything) |
 | **HiDream** | Open-source high-quality image generation model designed to run on local GPUs. | `Model` | 2.5k | [github.com/HiDream-ai/HiDream-I1](https://github.com/HiDream-ai/HiDream-I1) |
 | **Compositor** | Ultra-lightweight (~8-10MB) open-source Photoshop alternative for macOS. | `App` | 19.1k | [github.com/robbietilton/Compositor](https://github.com/robbietilton/Compositor) |
@@ -72,7 +72,7 @@
 | **ArtReveal** | 3D generation model creating articulated furniture assets with interactive doors and drawers that actually open and close. | `Model` | - | [learnsyslab.github.io/artreveal](https://learnsyslab.github.io/artreveal/) |
 | **SAFE-Hair** | Strand-level 3D hair reconstruction model generating detailed individual hair strands from portrait photographs. | `Model` | - | [safe-hair.github.io](https://safe-hair.github.io/) |
 | **GaussianDiT** | 3D scene generation model combining Gaussian Splatting and Diffusion Transformers to synthesize complete 3D rooms. | `Model` | - | [gaussiandit.github.io](https://gaussiandit.github.io/) |
-| **Forma** | Ultra-light headless 3D modeling engine, CLI, and MCP server written in pure Rust for AI agents; also runnable as the forma-3d WebAssembly npm package (GPL-3.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)) | `Tool/CLI` | 12.2k | [github.com/wrong-nebula/forma](https://github.com/wrong-nebula/forma) |
+| **Sculta (formerly Forma)** | Ultra-light headless 3D modeling engine, CLI, and MCP server written in pure Rust for AI agents, with a declarative pipe language and semantic selectors; also runnable as the sculta-3d WebAssembly npm package (GPL-3.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)) | `Tool/CLI` | 12.3k | [github.com/wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |
 
 ## UI/UX Design Skills & Anti-Slop
 
@@ -80,8 +80,8 @@
 |---|---|---|---:|---|
 | **Meta Astryx** | Meta's internal React 19 + StyleX design system featuring a CLI and MCP server so agents query real components without hallucinating. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Library` | 35.3k | [github.com/meta/astryx](https://github.com/meta/astryx) |
 | **impeccable** | Design language skill offering polish, bolder, critique, and audit commands to elevate agent-generated UIs. | `Skill` | 123.3k | [github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
-| **taste-skill** | Anti-slop frontend design skill instilling clear visual taste and layout discipline into coding agents. | `Skill` | 126.6k | [github.com/Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
-| **ui-ux-pro-max-skill** | Comprehensive UI/UX design intelligence skill packing 50+ styles, palettes, typography pairings, and framework guidelines. | `Skill` | 160.2k | [github.com/nextlevelbuilder/ui-ux-pro-m...](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| **taste-skill** | Anti-slop frontend design skill instilling clear visual taste and layout discipline into coding agents. | `Skill` | 126.7k | [github.com/Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
+| **ui-ux-pro-max-skill** | Comprehensive UI/UX design intelligence skill packing 50+ styles, palettes, typography pairings, and framework guidelines. | `Skill` | 160.3k | [github.com/nextlevelbuilder/ui-ux-pro-m...](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | **Nutlope/hallmark** | Design review skill from Together AI that checks fonts, colors, 50 theme candidates, and 8 browser viewports to eliminate AI slop. | `Skill` | 68.1k | [github.com/Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
 | **jakubkrehel/skills** | 14 UI craftsmanship skills by design engineer Jakub Krehel covering spacing, typography, color, accessibility, and copy. | `Skill` | 13.7k | [github.com/jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
 | **google-labs-code/stitch-skills** | Official Google Labs skills integrating Stitch MCP for cohesive multi-page UI generation. | `Skill` | 17.1k | [github.com/google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) |

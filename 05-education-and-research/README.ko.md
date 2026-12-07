@@ -31,7 +31,7 @@
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
 | **DeepTutor** | 학습자의 이력을 누적 기억해 개인 맞춤형 커리큘럼을 생성해 주는 오픈소스 개인 과외 AI. ([심층 가이드](https://godstale.mycafe24.com/?p=853)) | `App` | 66.1k | [github.com/HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
-| **OpenMAIC** | 주제를 입력하면 슬라이드·퀴즈·시뮬레이션을 만들고 AI 선생님과 반 친구들이 토론 수업을 진행하는 AI 교실 플랫폼. ([심층 가이드](https://godstale.mycafe24.com/?p=853)) | `App` | - | [github.com/OpenMAIC/OpenMAIC](https://github.com/OpenMAIC/OpenMAIC) |
+| **OpenMAIC** | 주제를 입력하면 슬라이드·퀴즈·시뮬레이션을 만들고 AI 선생님과 반 친구들이 토론 수업을 진행하는 AI 교실 플랫폼. ([심층 가이드](https://godstale.mycafe24.com/?p=853)) | `App` | 46k | [github.com/THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) |
 | **book-to-skill** | 기술서 PDF를 챕터별로 분할해 필요할 때만 적은 토큰으로 호출하는 에이전트 스킬로 변환 (저작권상 무단 배포 금지). | `Tool/CLI` | 39.9k | [github.com/virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
 
 ## 학술 논문 & 과학 연구 파이프라인

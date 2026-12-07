@@ -25,7 +25,7 @@
 | **Colibri** | 수천억 파라미터급 초대형 모델을 RAM에 다 올리지 않고 필요한 부분만 SSD 디스크에서 꺼내 구동하는 로컬 LLM 엔진. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 55.2k | [github.com/JustVugg/colibri](https://github.com/JustVugg/colibri) |
 | **AirLLM** | 모델 레이어를 한 장씩만 GPU 메모리에 올려 적은 VRAM에서도 대형 LLM을 추론할 수 있게 해주는 도구. | `Library` | 44k | [github.com/lyogavin/airllm](https://github.com/lyogavin/airllm) |
 | **FreeToken** | 자주 쓰는 모델 가중치만 GPU에 올려 8GB 노트북에서도 로컬 대형 코딩 모델을 빠르게 실행하는 추론 도구 (Linux+NVIDIA). ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 17.9k | [github.com/FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) |
-| **Unsloth** | 로컬 GPU 환경에서 LLM 파인튜닝 속도를 높이고 메모리 사용량을 크게 줄여주는 오픈소스 학습 라이브러리. ([심층 가이드](https://godstale.mycafe24.com/?p=848)) | `Library` | 81.9k | [github.com/unslothai/unsloth](https://github.com/unslothai/unsloth) |
+| **Unsloth** | 로컬 GPU 환경에서 LLM 파인튜닝 속도를 높이고 메모리 사용량을 크게 줄여주는 오픈소스 학습 라이브러리. ([심층 가이드](https://godstale.mycafe24.com/?p=848)) | `Library` | 82k | [github.com/unslothai/unsloth](https://github.com/unslothai/unsloth) |
 | **Open WebUI** | 내 PC에 설치해 ChatGPT처럼 로컬·API 모델을 사용하고 실시간 음성 대화까지 지원하는 오픈소스 웹 인터페이스. | `App` | 160.4k | [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) |
 | **ggml** | llama.cpp 등의 기반이 되는 C/C++ 텐서 연산·양자화 핵심 라이브러리. | `Library` | 16.4k | [github.com/ggml-org/ggml](https://github.com/ggml-org/ggml) |
 | **FlashAttention** | GPU 온칩 메모리(SRAM) 타일링으로 정확한 어텐션 연산의 메모리 I/O 병목을 줄이는 오픈소스 커널 라이브러리. ([심층 가이드](https://godstale.mycafe24.com/llm-attention-mechanisms-evolution/)) | `Library` | 25.4k | [github.com/Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) |

@@ -22,9 +22,9 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 ## 🔥 최신 AI 에이전트 트렌드 요약
 
-- **CLI·MCP로 에이전트가 직접 쓰는 도메인 엔진·스튜디오**: 블렌더를 대체하는 순수 Rust 3D 엔진 Forma(공개 5일 만에 스타 1만 개 돌파), Claude Code 등 22종 에이전트를 웹 게임 스튜디오로 바꾸는 OpenGame처럼, 무거운 GUI 대신 CLI·MCP·스킬로 에이전트가 바로 다루는 전용 엔진이 빠르게 늘고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)
+- **CLI·MCP로 에이전트가 직접 쓰는 도메인 엔진·스튜디오**: 블렌더를 대체하는 순수 Rust 3D 엔진 Sculta(구 Forma, 공개 5일 만에 스타 1만 개 돌파), Claude Code 등 22종 에이전트를 웹 게임 스튜디오로 바꾸는 OpenGame처럼, 무거운 GUI 대신 CLI·MCP·스킬로 에이전트가 바로 다루는 전용 엔진이 빠르게 늘고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)
 - **빅테크의 에이전트 실무 도구 직접 공개**: 구글 크롬(modern-web-guidance-src), OpenAI(codex-security), 메타(astryx), NVIDIA(SkillEvaluator·Auto-Ontology) 등 빅테크가 코딩 에이전트 전용 스킬과 CLI를 오픈소스로 공개하는 흐름이 본격화되었습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1168)
-- **멀티 에이전트 병렬 실행과 워크트리 오케스트레이션**: 단일 세션 대신 Git Worktree로 작업 폴더를 분리해 Claude Code·Codex를 동시에 지휘하는 Paseo, Worktrunk, ECC, OpenRig, Harness² 같은 실행 환경이 주목받고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1163)
+- **토큰 절감·검증 레이어로 보강되는 코딩 에이전트**: Headroom은 도구 출력·로그·RAG 청크를 LLM에 보내기 전에 로컬에서 압축해 입력 토큰을 줄이고(자체 벤치마크 21~57%), Ponytail은 장황한 코드 작성을 억제하며, Cloudflare 보안 감사 스킬은 발견 에이전트와 다른 에이전트가 반박을 시도해 확인된 취약점만 보고합니다. 에이전트 본체보다 비용·품질을 다듬는 보조 레이어가 빠르게 자리 잡고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)
 - **게임 개발·스프라이트 제작 오픈소스 파이프라인**: pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt 등 2D 게임 리소스와 애니메이션을 에이전트로 자동 생성·정렬하는 도구 생태계가 빠르게 성장하고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1172)
 
 ## 📖 클로드 코드 최신 사용법 & 변경사항 가이드
@@ -97,7 +97,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **plannotator** | 에이전트가 세운 작업 계획과 코드 변경 사항을 브라우저에서 댓글로 검토해 한 번에 피드백을 돌려보내고, 받은편지함(Inbox)으로 여러 에이전트의 질문·검토 요청을 모아 처리하는 도구. | [링크](https://github.com/backnotprop/plannotator) |
 | **Understand-Anything** | 대규모 코드베이스를 멀티 에이전트와 Tree-sitter로 탐색해 지식 그래프와 웹 대시보드로 시각화하는 플러그인. | [링크](https://github.com/Egonex-AI/Understand-Anything) |
 | **Graphify** | 코드·문서·PDF를 로컬 Tree-sitter 기반 지식 그래프로 매핑해 에이전트 탐색 비용을 줄여주는 CLI 및 스킬. | [링크](https://github.com/Graphify-Labs/graphify) |
-| **Archify** | 코드베이스나 시스템 설명을 분석해 아키텍처 다이어그램으로 자동 변환하는 도구. | [링크](https://github.com/archify-ai/archify) |
+| **Archify** | 코드베이스나 시스템 설명을 분석해 아키텍처 다이어그램으로 자동 변환하는 도구. | [링크](https://github.com/tt-a1i/archify) |
 | **NVIDIA SkillEvaluator** | AI 에이전트 스킬(SKILL.md)의 스키마·보안·실제 성능 향상 효과를 다단계로 검증하는 NVIDIA 오픈소스 평가 프레임워크. | [링크](https://github.com/NVIDIA/SkillEvaluator) |
 | **chrome-devtools-mcp** | 에이전트가 실제 Chrome 브라우저를 열어 네트워크, 콘솔, 성능 프로파일까지 직접 점검하는 구글 공식 MCP 서버. | [링크](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | **vercel-labs/agent-desktop** | OS 접근성 트리를 읽어 AI 에이전트가 Mac·Windows·Linux 데스크톱 앱을 직접 조작하도록 돕는 오픈소스 CLI·스킬. | [링크](https://github.com/vercel-labs/agent-desktop) |
@@ -151,7 +151,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **OfficeCLI** | 마이크로소프트 오피스 설치 없이 단일 바이너리로 워드·엑셀·파워포인트 문서를 자동 수정하는 CLI 도구. | [링크](https://github.com/iOfficeAI/OfficeCLI) |
 | **Taskwarrior** | 터미널에서 가볍고 빠르게 할 일과 이슈를 관리하는 오픈소스 커맨드라인 태스크 트래커. | [링크](https://github.com/GothenburgBitFactory/taskwarrior) |
 | **Obsidian** | 마크다운 파일 기반 개인 지식 관리 앱. Claude Code 등 로컬 에이전트와 결합해 개인 비서·위키로 활용. | [링크](https://obsidian.md/) |
-| **Meetily** | 클라우드 전송 없이 로컬에서 회의를 실시간 받아쓰고 화자 구분과 요약까지 처리하는 오픈소스 AI 회의 비서. | [링크](https://github.com/meetily-ai/meetily) |
+| **Meetily** | 클라우드 전송 없이 로컬에서 회의를 실시간 받아쓰고 화자 구분과 요약까지 처리하는 오픈소스 AI 회의 비서. | [링크](https://github.com/Zackriya-Solutions/meetily) |
 | **i-have-adhd** | AI 에이전트가 긴 서론에 핵심을 묻어버리지 않고 결론부터 명확하게 답하도록 유도하는 응답 스타일 스킬. | [링크](https://github.com/ayghri/i-have-adhd) |
 | **claude-mem** | 세션이 종료되면 맥락이 사라지는 문제를 보완해 작업 내용을 요약 저장하고 다음 세션에 필요한 만큼 복원하는 도구. | [링크](https://github.com/thedotmack/claude-mem) |
 | **OpenViking** | AI 에이전트가 장기 맥락과 지식을 체계적으로 저장·조회할 수 있도록 설계된 컨텍스트 데이터베이스. | [링크](https://github.com/volcengine/OpenViking) |
@@ -217,7 +217,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **ACE-Step** | 허깅페이스와 깃허브에 공개된 오픈소스 AI 음악·작곡 생성 모델. | [링크](https://github.com/ace-step/ACE-Step) |
 | **Suno** | 가사와 스타일 프롬프트만으로 보컬 포함 완성곡을 생성하는 대표 AI 작곡 서비스. | [링크](https://suno.com/) |
 | **Deepgram Nova-3 / ElevenLabs / Cartesia Sonic** | 초저지연 받아쓰기(Deepgram Nova-3), 한국어 자연어 합성(ElevenLabs v3), 실시간 음성(Cartesia Sonic) 등 상용 음성 API. | [링크](https://deepgram.com/) |
-| **ComfyUI** | 생성형 AI 모델과 연산을 노드(Node) 그래프로 연결해 이미지·비디오·3D·오디오 워크플로를 구축하는 대표 오픈소스 GUI 엔진. | [링크](https://github.com/comfyanonymous/ComfyUI) |
+| **ComfyUI** | 생성형 AI 모델과 연산을 노드(Node) 그래프로 연결해 이미지·비디오·3D·오디오 워크플로를 구축하는 대표 오픈소스 GUI 엔진. | [링크](https://github.com/Comfy-Org/ComfyUI) |
 | **Meta Segment Anything (SAM)** | 텍스트나 클릭만으로 이미지·영상 속 특정 물체를 분리하고 배경을 제거하는 메타의 세그멘테이션 모델. | [링크](https://github.com/facebookresearch/segment-anything) |
 | **HiDream** | 로컬 GPU 환경에서 고품질 이미지를 직접 생성할 수 있는 오픈소스 이미지 생성 모델. | [링크](https://github.com/HiDream-ai/HiDream-I1) |
 | **Compositor** | 약 8~10MB의 초경량 용량으로 동작하는 macOS용 오픈소스 포토샵 대안 이미지 편집기. | [링크](https://github.com/robbietilton/Compositor) |
@@ -250,7 +250,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **ArtReveal** | 문과 서랍을 실제로 여닫을 수 있는 관절형(Articulated) 가구 3D 모델을 생성하는 연구 모델. | [링크](https://learnsyslab.github.io/artreveal/) |
 | **SAFE-Hair** | 인물 사진에서 머리카락을 한 올 단위(Strand-level) 3D 구조로 정밀 복원하는 3D 헤어 생성 모델. | [링크](https://safe-hair.github.io/) |
 | **GaussianDiT** | 3D Gaussian Splatting과 Diffusion Transformer로 방 하나 전체를 통째로 3D 씬으로 생성하는 모델. | [링크](https://gaussiandit.github.io/) |
-| **Forma** | AI 에이전트를 위해 순수 Rust로 만든 초경량 헤드리스 3D 모델링 엔진·CLI·MCP 서버. npm 패키지 forma-3d(WASM)로도 실행 가능 (GPL-3.0). | [링크](https://github.com/wrong-nebula/forma) |
+| **Sculta (구 Forma)** | AI 에이전트를 위해 순수 Rust로 만든 초경량 헤드리스 3D 모델링 엔진·CLI·MCP 서버. 선언적 파이프 언어와 의미 기반 선택자를 쓰며, npm 패키지 sculta-3d(WASM)로도 실행 가능 (GPL-3.0). | [링크](https://github.com/wrong-nebula/sculta) |
 | **OpenDesign** | OpenGame을 만든 nexu-io의 로컬 우선 오픈소스 협업 AI 디자인 워크스페이스. 모션·프로토타입·웹사이트·영상 등을 에이전트와 함께 제작 (Apache-2.0). | [링크](https://github.com/nexu-io/open-design) |
 
 </details>
@@ -292,7 +292,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **awesome-llm-apps** | 100개 이상의 AI 에이전트와 RAG 앱 예제를 복제해 바로 실행해 볼 수 있는 실전 레퍼런스 저장소. | [링크](https://github.com/Shubhamsaboo/awesome-llm-apps) |
 | **nanochat (Andrej Karpathy)** | 단일 스크립트로 데이터 준비부터 학습·대화까지 미니 ChatGPT를 직접 만들어 보는 카파시의 교육용 오픈소스. | [링크](https://github.com/karpathy/nanochat) |
 | **DeepTutor** | 학습자의 이력을 누적 기억해 개인 맞춤형 커리큘럼을 생성해 주는 오픈소스 개인 과외 AI. | [링크](https://github.com/HKUDS/DeepTutor) |
-| **OpenMAIC** | 주제를 입력하면 슬라이드·퀴즈·시뮬레이션을 만들고 AI 선생님과 반 친구들이 토론 수업을 진행하는 AI 교실 플랫폼. | [링크](https://github.com/OpenMAIC/OpenMAIC) |
+| **OpenMAIC** | 주제를 입력하면 슬라이드·퀴즈·시뮬레이션을 만들고 AI 선생님과 반 친구들이 토론 수업을 진행하는 AI 교실 플랫폼. | [링크](https://github.com/THU-MAIC/OpenMAIC) |
 | **book-to-skill** | 기술서 PDF를 챕터별로 분할해 필요할 때만 적은 토큰으로 호출하는 에이전트 스킬로 변환 (저작권상 무단 배포 금지). | [링크](https://github.com/virgiliojr94/book-to-skill) |
 | **academic-research-skills** | 문헌 조사부터 구조화, 초안 작성, 마무리 검증까지 이어지는 학술 논문 연구 파이프라인 스킬. | [링크](https://github.com/Imbad0202/academic-research-skills) |
 | **PaperOrchestra** | 문헌 조사·도표 생성·개요·집필 역할을 여러 에이전트로 분담해 학술 논문 작성을 보조하는 멀티 에이전트 파이프라인. | [링크](https://github.com/Ar9av/PaperOrchestra) |

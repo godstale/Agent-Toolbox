@@ -35,14 +35,14 @@
 | **Prompt Motion** | 코드 기반 AI 모션그래픽 제작을 위한 프롬프트 패턴과 레퍼런스 모음. | `Resource/Guide` | - | [prompt-motion.com](https://prompt-motion.com/) |
 | **리틱체 (REATIC Font)** | 타이틀 디자인과 모션그래픽 스트레치 효과에 특화된 상업적 무료 한글 폰트 패밀리 (9종). ([심층 가이드](https://godstale.mycafe24.com/?p=1167)) | `Resource/Guide` | - | [noonnu.cc](https://noonnu.cc/) |
 | **ffmpeg-skill** | 영상 자르기, 자막 삽입, 리프레이밍 등 42개 FFmpeg 도구를 클라우드·API 키 없이 로컬에서 AI 에이전트가 직접 실행하게 해주는 스킬·MCP. | `Skill` | 14.9k | [github.com/kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
-| **video-shotcraft** | 제품 사이트 화면을 캡처해 150여 종 홍보 영상 스킬과 음악·효과음으로 Remotion 기반 프로모션 영상을 제작하는 에이전트 스킬. | `Skill` | 25.5k | [github.com/vincentwei1021/video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) |
+| **video-shotcraft** | 제품 사이트 화면을 캡처해 150여 종 홍보 영상 스킬과 음악·효과음으로 Remotion 기반 프로모션 영상을 제작하는 에이전트 스킬. | `Skill` | 25.6k | [github.com/vincentwei1021/video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) |
 | **DriveBlox** | 주행 영상을 코드 정의 블록 월드(Blocks World)와 인스턴스 메모리로 변환해 일관되게 재생성하는 주행 영상 생성 모델. | `Model` | - | [minseop-kwak.github.io/DriveBlox](https://minseop-kwak.github.io/DriveBlox/) |
 
 ## 음성(TTS/STT) · 오디오 & 음악
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **Voicebox** | 목소리 클로닝부터 음성 받아쓰기까지 지원하는 오픈소스 AI 보이스 스튜디오. | `App` | 61.9k | [github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox) |
+| **Voicebox** | 목소리 클로닝부터 음성 받아쓰기까지 지원하는 오픈소스 AI 보이스 스튜디오. | `App` | 62k | [github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox) |
 | **VoiceStudio** | 외부 서버 없이 로컬에서 음성을 생성하고 녹음·잘라내기·편집까지 지원하는 오픈소스 보이스 도구. ([심층 가이드](https://godstale.mycafe24.com/?p=1106)) | `App` | 123.8k | [github.com/debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) |
 | **Chatterbox (Chatterbox-nano)** | 일반 노트북에서도 가볍게 구동할 수 있는 Resemble AI의 오픈소스 음성합성(TTS) 모델. | `Model` | 28.5k | [github.com/resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) |
 | **ACE-Step** | 허깅페이스와 깃허브에 공개된 오픈소스 AI 음악·작곡 생성 모델. | `Model` | 5.2k | [github.com/ace-step/ACE-Step](https://github.com/ace-step/ACE-Step) |
@@ -55,7 +55,7 @@
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **ComfyUI** | 생성형 AI 모델과 연산을 노드(Node) 그래프로 연결해 이미지·비디오·3D·오디오 워크플로를 구축하는 대표 오픈소스 GUI 엔진. ([심층 가이드](https://godstale.mycafe24.com/?p=855)) | `App` | 150.3k | [github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) |
+| **ComfyUI** | 생성형 AI 모델과 연산을 노드(Node) 그래프로 연결해 이미지·비디오·3D·오디오 워크플로를 구축하는 대표 오픈소스 GUI 엔진. ([심층 가이드](https://godstale.mycafe24.com/?p=855)) | `App` | 150.3k | [github.com/Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) |
 | **Meta Segment Anything (SAM)** | 텍스트나 클릭만으로 이미지·영상 속 특정 물체를 분리하고 배경을 제거하는 메타의 세그멘테이션 모델. | `Model` | 55.2k | [github.com/facebookresearch/segment-any...](https://github.com/facebookresearch/segment-anything) |
 | **HiDream** | 로컬 GPU 환경에서 고품질 이미지를 직접 생성할 수 있는 오픈소스 이미지 생성 모델. | `Model` | 2.5k | [github.com/HiDream-ai/HiDream-I1](https://github.com/HiDream-ai/HiDream-I1) |
 | **Compositor** | 약 8~10MB의 초경량 용량으로 동작하는 macOS용 오픈소스 포토샵 대안 이미지 편집기. | `App` | 19.1k | [github.com/robbietilton/Compositor](https://github.com/robbietilton/Compositor) |
@@ -72,7 +72,7 @@
 | **ArtReveal** | 문과 서랍을 실제로 여닫을 수 있는 관절형(Articulated) 가구 3D 모델을 생성하는 연구 모델. | `Model` | - | [learnsyslab.github.io/artreveal](https://learnsyslab.github.io/artreveal/) |
 | **SAFE-Hair** | 인물 사진에서 머리카락을 한 올 단위(Strand-level) 3D 구조로 정밀 복원하는 3D 헤어 생성 모델. | `Model` | - | [safe-hair.github.io](https://safe-hair.github.io/) |
 | **GaussianDiT** | 3D Gaussian Splatting과 Diffusion Transformer로 방 하나 전체를 통째로 3D 씬으로 생성하는 모델. | `Model` | - | [gaussiandit.github.io](https://gaussiandit.github.io/) |
-| **Forma** | AI 에이전트를 위해 순수 Rust로 만든 초경량 헤드리스 3D 모델링 엔진·CLI·MCP 서버. npm 패키지 forma-3d(WASM)로도 실행 가능 (GPL-3.0). ([심층 가이드](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)) | `Tool/CLI` | 12.2k | [github.com/wrong-nebula/forma](https://github.com/wrong-nebula/forma) |
+| **Sculta (구 Forma)** | AI 에이전트를 위해 순수 Rust로 만든 초경량 헤드리스 3D 모델링 엔진·CLI·MCP 서버. 선언적 파이프 언어와 의미 기반 선택자를 쓰며, npm 패키지 sculta-3d(WASM)로도 실행 가능 (GPL-3.0). ([심층 가이드](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)) | `Tool/CLI` | 12.3k | [github.com/wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |
 
 ## UI/UX 디자인 스킬 & Anti-Slop
 
@@ -80,8 +80,8 @@
 |---|---|---|---:|---|
 | **Meta Astryx** | 메타가 사내에서 8년간 사용해 온 React 19 + StyleX 기반 디자인 시스템. 에이전트가 CLI·MCP로 공식 부품을 조회해 환각을 방지. ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `Library` | 35.3k | [github.com/meta/astryx](https://github.com/meta/astryx) |
 | **impeccable** | 코딩 에이전트가 뽑아내는 평범한 UI를 polish·bolder·critique·audit 명령으로 세련되게 다듬는 디자인 언어 스킬. | `Skill` | 123.3k | [github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
-| **taste-skill** | AI 코딩 에이전트에게 구체적인 시각적 취향과 Anti-Slop 프론트엔드 기준을 심어주는 디자인 스킬. | `Skill` | 126.6k | [github.com/Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
-| **ui-ux-pro-max-skill** | 50여 종 UI 스타일, 색상 팔레트, 타이포그래피, UX 가이드라인을 에이전트에 제공하는 종합 디자인 스킬. | `Skill` | 160.2k | [github.com/nextlevelbuilder/ui-ux-pro-m...](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| **taste-skill** | AI 코딩 에이전트에게 구체적인 시각적 취향과 Anti-Slop 프론트엔드 기준을 심어주는 디자인 스킬. | `Skill` | 126.7k | [github.com/Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
+| **ui-ux-pro-max-skill** | 50여 종 UI 스타일, 색상 팔레트, 타이포그래피, UX 가이드라인을 에이전트에 제공하는 종합 디자인 스킬. | `Skill` | 160.3k | [github.com/nextlevelbuilder/ui-ux-pro-m...](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | **Nutlope/hallmark** | 기존 글꼴·색을 읽고 50개 테마 후보와 8개 브라우저 폭 검사를 거쳐 AI 티 나는 디자인을 개선하는 스킬. | `Skill` | 68.1k | [github.com/Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
 | **jakubkrehel/skills** | 디자인 엔지니어 Jakub Krehel의 여백·글꼴·색·접근성·문구 점검 UI 스킬 14종 모음. | `Skill` | 13.7k | [github.com/jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
 | **google-labs-code/stitch-skills** | 구글 Stitch 디자인 시스템과 MCP를 연동해 일관된 멀티페이지 UI를 생성하는 공식 스킬 모음. | `Skill` | 17.1k | [github.com/google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) |

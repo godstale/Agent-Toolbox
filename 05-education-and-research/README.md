@@ -31,7 +31,7 @@
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
 | **DeepTutor** | Open-source personal AI tutor that tracks long-term learning history and generates tailored curricula. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=853)) | `App` | 66.1k | [github.com/HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
-| **OpenMAIC** | Multi-agent AI classroom generating slides, quizzes, simulations, and peer discussions from any topic. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=853)) | `App` | - | [github.com/OpenMAIC/OpenMAIC](https://github.com/OpenMAIC/OpenMAIC) |
+| **OpenMAIC** | Multi-agent AI classroom generating slides, quizzes, simulations, and peer discussions from any topic. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=853)) | `App` | 46k | [github.com/THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) |
 | **book-to-skill** | Splits technical PDF books into chapter-level agent skills loaded on demand to save tokens (do not redistribute copyrighted books). | `Tool/CLI` | 39.9k | [github.com/virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
 
 ## Academic Paper & Scientific Research Pipelines
