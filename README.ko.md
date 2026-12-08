@@ -7,9 +7,9 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-235-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--07-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-248-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--08-orange?style=flat-square)
 
-> ⭐ GitHub 스타 수 기준일: `2026-12-07` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
+> ⭐ GitHub 스타 수 기준일: `2026-12-08` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -22,8 +22,8 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 ## 🔥 최신 AI 에이전트 트렌드 요약
 
+- **AI 답변을 차트·폼·카드로 바로 그려 주는 생성형 UI**: Thesys의 OpenUI(MIT, GitHub 스타 2만 개 이상)는 LLM이 긴 마크다운 대신 토큰을 줄인 스트리밍 전용 언어 OpenUI Lang을 내보내면 클라이언트가 등록된 컴포넌트만 골라 차트·폼·카드로 즉시 렌더링하며(제작사 기준 JSON 대비 토큰 최대 67% 절감), React·모바일·Slack·Discord 카드까지 지원합니다. 디자인 특화 모델 Juice-1이 MCP로 코딩 에이전트의 프런트엔드 디자인 레이어에 붙는 것처럼, 에이전트의 출력이 텍스트에서 인터랙티브 UI로 옮겨 가고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/openui-thesysdev-generative-ui-openui-lang-guide/)
 - **CLI·MCP로 에이전트가 직접 쓰는 도메인 엔진·스튜디오**: 블렌더를 대체하는 순수 Rust 3D 엔진 Sculta(구 Forma, 공개 5일 만에 스타 1만 개 돌파), Claude Code 등 22종 에이전트를 웹 게임 스튜디오로 바꾸는 OpenGame처럼, 무거운 GUI 대신 CLI·MCP·스킬로 에이전트가 바로 다루는 전용 엔진이 빠르게 늘고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)
-- **빅테크의 에이전트 실무 도구 직접 공개**: 구글 크롬(modern-web-guidance-src), OpenAI(codex-security), 메타(astryx), NVIDIA(SkillEvaluator·Auto-Ontology) 등 빅테크가 코딩 에이전트 전용 스킬과 CLI를 오픈소스로 공개하는 흐름이 본격화되었습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1168)
 - **토큰 절감·검증 레이어로 보강되는 코딩 에이전트**: Headroom은 도구 출력·로그·RAG 청크를 LLM에 보내기 전에 로컬에서 압축해 입력 토큰을 줄이고(자체 벤치마크 21~57%), Ponytail은 장황한 코드 작성을 억제하며, Cloudflare 보안 감사 스킬은 발견 에이전트와 다른 에이전트가 반박을 시도해 확인된 취약점만 보고합니다. 에이전트 본체보다 비용·품질을 다듬는 보조 레이어가 빠르게 자리 잡고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)
 - **게임 개발·스프라이트 제작 오픈소스 파이프라인**: pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt 등 2D 게임 리소스와 애니메이션을 에이전트로 자동 생성·정렬하는 도구 생태계가 빠르게 성장하고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1172)
 
@@ -44,12 +44,12 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
-| 💻 **IT · 코딩 & 개발 워크플로우** | 75개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
+| 💻 **IT · 코딩 & 개발 워크플로우** | 77개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
 | ⚡ **생산성 · 협업 & 비즈니스** | 38개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
-| 🎨 **미디어 · 디자인 & 크리에이티브** | 56개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
+| 🎨 **미디어 · 디자인 & 크리에이티브** | 61개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
 | 🎮 **게임 개발 & 에셋 제작** | 14개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
-| 📚 **교육 · 학습 & 연구** | 13개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
-| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 27개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
+| 📚 **교육 · 학습 & 연구** | 16개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
+| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 30개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
 | 🛡️ **보안 · 역공학 & OSINT** | 12개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
 
 ## 📋 전체 목록 한눈에 보기 (Quick Browse)
@@ -57,7 +57,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 각 분야를 클릭해 펼쳐 보거나, 분야별 폴더의 `README.ko.md`에서 세부 분류별로 열람할 수 있습니다.
 
 <details>
-<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (75개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (77개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`01-coding-and-dev/README.ko.md`)](01-coding-and-dev/README.ko.md)
 
@@ -138,6 +138,8 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Orca** | Claude Code, Codex, Grok 등 본인 구독 에이전트를 데스크톱·모바일·원격 런타임에서 병렬 실행하고 Git 워크트리 격리·봇으로 자동화하는 오픈소스 에이전트 IDE (MIT). | [링크](https://github.com/stablyai/orca) |
 | **OpenCode** | 특정 모델 벤더에 묶이지 않고 터미널·데스크톱 앱에서 build(개발)/plan(읽기 전용) 모드를 Tab 키로 전환하는 MIT 오픈소스 AI 코딩 에이전트. | [링크](https://github.com/anomalyco/opencode) |
 | **Vercel Skills CLI** | 여러 AI 코딩 에이전트에 Agent Skills를 설치·관리하는 Vercel Labs의 공개 CLI (npx skills, MIT). OpenGame 진입 스킬 설치에도 사용. | [링크](https://github.com/vercel-labs/skills) |
+| **OpenUI** | JSON 대비 토큰을 줄인 스트리밍 전용 언어 OpenUI Lang으로 LLM 응답을 React·Vue·Svelte·모바일·메신저(Slack·Discord 등) 네이티브 UI로 렌더링하는 MIT 오픈소스 생성형 UI 프레임워크. | [링크](https://github.com/thesysdev/openui) |
+| **OpenUI Agent Skill** | Claude Code·Codex·Cursor 등 AI 코딩 에이전트가 OpenUI 컴포넌트 라이브러리와 OpenUI Lang 기반 생성형 UI 앱을 설계·디버깅하도록 돕는 공식 Agent Skill. | [링크](https://github.com/thesysdev/skills/tree/main/skills/openui) |
 
 </details>
 
@@ -190,7 +192,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (56개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (61개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`03-media-and-creative/README.ko.md`)](03-media-and-creative/README.ko.md)
 
@@ -252,6 +254,11 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **GaussianDiT** | 3D Gaussian Splatting과 Diffusion Transformer로 방 하나 전체를 통째로 3D 씬으로 생성하는 모델. | [링크](https://gaussiandit.github.io/) |
 | **Sculta (구 Forma)** | AI 에이전트를 위해 순수 Rust로 만든 초경량 헤드리스 3D 모델링 엔진·CLI·MCP 서버. 선언적 파이프 언어와 의미 기반 선택자를 쓰며, npm 패키지 sculta-3d(WASM)로도 실행 가능 (GPL-3.0). | [링크](https://github.com/wrong-nebula/sculta) |
 | **OpenDesign** | OpenGame을 만든 nexu-io의 로컬 우선 오픈소스 협업 AI 디자인 워크스페이스. 모션·프로토타입·웹사이트·영상 등을 에이전트와 함께 제작 (Apache-2.0). | [링크](https://github.com/nexu-io/open-design) |
+| **Cohere Transcribe 2** | 한국어 포함 14개 언어, 10ms 단어 타임스탬프, 강제 정렬, Verbatim/Clean 모드를 지원하는 Apache 2.0 2B 오픈웨이트 음성인식(ASR) 모델. | [링크](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
+| **Cohere Transcribe 2 Nano** | 450M 파라미터 크기로 원본 대비 1/4 용량에서 14개 언어 인식과 타임스탬프·vLLM 8,120 RTFx 고속 처리를 지원하는 경량 Apache 2.0 ASR 모델. | [링크](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) |
+| **Juice-1** | 단일 파일 웹·모바일 UI의 시각적 레이아웃과 타이포그래피에 특화되어 스튜디오·API·MCP로 코딩 에이전트와 연동되는 MagicPath의 27B 디자인 모델. | [링크](https://juice-1.com/juice-1-model) |
+| **FLUX 3.1 Image** | 텍스트→이미지 생성과 마스크·바운딩박스·최대 10장 참조 이미지 편집을 단일 모델로 통합하고 최대 4K 해상도를 지원하는 Black Forest Labs의 이미지 모델. | [링크](https://bfl.ai/blog/flux-3-1) |
+| **Fish Audio S3 Pro** | 첫 오디오 지연 40~80ms, 68개 언어, 숫자·이메일·주소 문맥 정규화를 지원하는 실시간 음성 에이전트용 저지연 TTS 모델(Transcribe Stream 2 동시 공개). | [링크](https://fish.audio/blog/fish-audio-s3-pro/) |
 
 </details>
 
@@ -280,7 +287,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>📚 교육 · 학습 & 연구 (13개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>📚 교육 · 학습 & 연구 (16개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`05-education-and-research/README.ko.md`)](05-education-and-research/README.ko.md)
 
@@ -299,11 +306,14 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Scientific Agent Skills** | 생물·화학·의학·물리·데이터 분석 도구 사용법과 검증 절차를 160여 종의 스킬로 정리한 과학 연구 저장소. | [링크](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | **System Prompts Leaks Archive** | Claude, GPT, Gemini 등 주요 AI 서비스의 공개된 시스템 프롬프트 설계 패턴을 학습용으로 모아둔 저장소. | [링크](https://github.com/LouisShark/chatgpt_system_prompt) |
 | **MiniMind** | 순수 PyTorch로 토크나이저부터 사전학습·SFT·DPO·RL까지 초경량 LLM을 처음부터 직접 학습하며 원리를 배우는 오픈소스 저장소. | [링크](https://github.com/jingyaogong/minimind) |
+| **Google DeepMind Formal Papers** | 약 27,940편의 수학·컴퓨터과학 논문을 Lean 4로 자동 형식화하고 공유 라이브러리 PaperLib을 Apache 2.0으로 공개한 연구 저장소. | [링크](https://github.com/google-deepmind/formal-papers) |
+| **MedGemma 2** | Gemma 4 기반으로 EHR 도구 호출(SQL/FHIR)과 근거 인용을 지원하는 구글의 오픈웨이트 의료 AI 모델(26B MoE 및 엣지용 E4B). | [링크](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) |
+| **CellGemma** | 5억 6,400만 개 이상 세포 상태를 학습해 약물·유전자 편집에 대한 세포 반응을 예측하는 Google DeepMind의 오픈 생물학 파운데이션 모델. | [링크](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) |
 
 </details>
 
 <details>
-<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (27개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (30개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`06-local-ai-and-infra/README.ko.md`)](06-local-ai-and-infra/README.ko.md)
 
@@ -336,6 +346,9 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **SubQ Savant** | 최대 400만 토큰의 초장문 컨텍스트를 한 번에 읽고 처리하는 장문 특화 AI 모델. | [링크](https://subq.ai/introducing-subq-savant) |
 | **FlashAttention** | GPU 온칩 메모리(SRAM) 타일링으로 정확한 어텐션 연산의 메모리 I/O 병목을 줄이는 오픈소스 커널 라이브러리. | [링크](https://github.com/Dao-AILab/flash-attention) |
 | **DeepSeek-V3** | Multi-Head Latent Attention(MLA)으로 KV 캐시 메모리를 크게 줄인 오픈 웨이트 MoE 언어 모델. | [링크](https://github.com/deepseek-ai/DeepSeek-V3) |
+| **Qwen4-35B-A3B** | 알리바바 Qwen 팀이 Apache 2.0 라이선스로 공개한 네이티브 멀티모달·100만 토큰 컨텍스트 희소 MoE 모델(본체 35B·활성 3B, 20B n-gram 임베딩, 2B MTP). | [링크](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **Qwen4-35B-A3B-EXL3-16GB** | 16GB VRAM GPU에서 KV 캐시 여유를 두고 실행할 수 있도록 2.67bpw(12.99GiB)로 압축한 Qwen4-35B-A3B ExLlamaV3 양자화 모델. | [링크](https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB) |
+| **Looped-Qwen4-35B-A3B (v2.2)** | Qwen4-35B-A3B 베이스 가중치를 동결한 채 L12~L27 레이어를 반복 통과시켜 구조화 계획·코드 수정의 사고 토큰을 줄이는 24.4MB Zero-LoRA 순환 깊이 어댑터(MIT). | [링크](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) |
 
 </details>
 

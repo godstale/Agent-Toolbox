@@ -7,9 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-235-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--07-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-248-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--08-orange?style=flat-square)
 
-> ⭐ GitHub star counts as of `2026-12-07` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
+> ⭐ GitHub star counts as of `2026-12-08` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -22,8 +22,8 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 ## 🔥 Latest AI Agent Trends
 
+- **Generative UI: Agent Answers Rendered as Charts, Forms & Cards**: Thesys's OpenUI (MIT, 20,000+ GitHub stars) has the LLM stream OpenUI Lang, a token-saving language, instead of long markdown, so the client renders charts, forms, and cards from registered components only (up to 67% fewer tokens than JSON, by the vendor's own figures), including React, mobile, Slack, and Discord cards. As Juice-1, a design-specialized model, plugs into coding agents as a frontend design layer through MCP, agent output is shifting from text to interactive UI. — [Deep Dive (KR)](https://godstale.mycafe24.com/openui-thesysdev-generative-ui-openui-lang-guide/)
 - **Agent-Operated Domain Engines & Studios via CLI/MCP**: Sculta (formerly Forma), a pure-Rust headless 3D engine alternative to Blender that passed 10,000 stars within five days, and OpenGame, which turns 22 coding agents into a web game studio, show a fast-growing wave of dedicated engines that agents drive directly through CLI, MCP, and skills instead of heavy GUIs. — [Deep Dive (KR)](https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/)
-- **Big Tech Releasing Agent-Native Tools Directly**: Google Chrome (modern-web-guidance-src), OpenAI (codex-security), Meta (astryx), and NVIDIA (SkillEvaluator & Auto-Ontology) are increasingly releasing official open-source skills and CLIs built specifically for coding agents. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)
 - **Token-Saving & Verification Layers Around Coding Agents**: Headroom compresses tool outputs, logs, and RAG chunks locally before they reach the LLM (21-57% fewer input tokens in its own benchmarks), Ponytail curbs verbose code, and Cloudflare's security-audit skill has a separate agent try to refute each finding so only confirmed vulnerabilities are reported. Helper layers that trim cost and raise quality, rather than the agent itself, are taking hold fast. — [Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)
 - **Open-Source Game Dev & Sprite Asset Pipelines**: Tools like pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, and Pixelbolt form a fast-growing pipeline for generating and cleaning 2D game sprites and VFX with agents. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)
 
@@ -44,12 +44,12 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 75 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| 💻 **Coding & Dev Workflows** | 77 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
 | ⚡ **Productivity, Collaboration & Business** | 38 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
-| 🎨 **Media, Design & Creative** | 56 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
+| 🎨 **Media, Design & Creative** | 61 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
 | 🎮 **Game Dev & Assets** | 14 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
-| 📚 **Education, Learning & Research** | 13 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
-| 🖥️ **Local AI, Serving & Infrastructure** | 27 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
+| 📚 **Education, Learning & Research** | 16 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
+| 🖥️ **Local AI, Serving & Infrastructure** | 30 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 12 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
 ## 📋 Quick Browse
@@ -57,7 +57,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (75)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (77)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -138,6 +138,8 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Orca** | Open-source agent IDE that runs your own Claude Code, Codex, Grok and other subscribed agents in parallel on desktop, mobile, and remote runtimes with Git worktree isolation and bots (MIT). | [Link](https://github.com/stablyai/orca) |
 | **OpenCode** | Vendor-neutral MIT open-source AI coding agent for terminal and desktop that switches between build and read-only plan modes with the Tab key. | [Link](https://github.com/anomalyco/opencode) |
 | **Vercel Skills CLI** | Vercel Labs' open CLI (npx skills, MIT) for installing and managing agent skills across many AI coding agents; also used to install OpenGame's entry skill. | [Link](https://github.com/vercel-labs/skills) |
+| **OpenUI** | MIT open-source generative UI framework (site: openui.com) that renders LLM responses as native UI in React, Vue, Svelte, mobile, and messengers (Slack, Discord, etc.) via OpenUI Lang, a token-saving streaming language. | [Link](https://github.com/thesysdev/openui) |
+| **OpenUI Agent Skill** | Official Agent Skill that helps AI coding agents such as Claude Code, Codex, and Cursor design and debug generative UI apps built on the OpenUI component library and OpenUI Lang. | [Link](https://github.com/thesysdev/skills/tree/main/skills/openui) |
 
 </details>
 
@@ -190,7 +192,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>🎨 Media, Design & Creative (56)</strong> — click to expand</summary>
+<summary><strong>🎨 Media, Design & Creative (61)</strong> — click to expand</summary>
 
 👉 [Open full category page (`03-media-and-creative/README.md`)](03-media-and-creative/README.md)
 
@@ -252,6 +254,11 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **GaussianDiT** | 3D scene generation model combining Gaussian Splatting and Diffusion Transformers to synthesize complete 3D rooms. | [Link](https://gaussiandit.github.io/) |
 | **Sculta (formerly Forma)** | Ultra-light headless 3D modeling engine, CLI, and MCP server written in pure Rust for AI agents, with a declarative pipe language and semantic selectors; also runnable as the sculta-3d WebAssembly npm package (GPL-3.0). | [Link](https://github.com/wrong-nebula/sculta) |
 | **OpenDesign** | Local-first open-source collaborative AI design workspace from nexu-io, the makers of OpenGame, for creating motion, prototypes, websites, and videos with agents (Apache-2.0). | [Link](https://github.com/nexu-io/open-design) |
+| **Cohere Transcribe 2** | Apache 2.0 2B open-weight speech recognition (ASR) model covering 14 languages including Korean, with 10ms word timestamps, forced alignment, and Verbatim/Clean modes. | [Link](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
+| **Cohere Transcribe 2 Nano** | Lightweight Apache 2.0 ASR model at 450M parameters (one quarter the size of the original) with 14 languages, timestamps, and fast vLLM throughput of 8,120 RTFx. | [Link](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) |
+| **Juice-1** | MagicPath's 27B design model specialized in layout and typography for single-file web and mobile UIs, connecting to coding agents through studio, API, and MCP. | [Link](https://juice-1.com/juice-1-model) |
+| **FLUX 3.1 Image** | Black Forest Labs' image model unifying text-to-image with mask, bounding-box, and up-to-10-reference-image editing in one model, up to 4K resolution. | [Link](https://bfl.ai/blog/flux-3-1) |
+| **Fish Audio S3 Pro** | Low-latency TTS model for real-time voice agents with 40-80ms time to first audio, 68 languages, and context-aware reading of numbers, emails, and addresses (released with Transcribe Stream 2). | [Link](https://fish.audio/blog/fish-audio-s3-pro/) |
 
 </details>
 
@@ -280,7 +287,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>📚 Education, Learning & Research (13)</strong> — click to expand</summary>
+<summary><strong>📚 Education, Learning & Research (16)</strong> — click to expand</summary>
 
 👉 [Open full category page (`05-education-and-research/README.md`)](05-education-and-research/README.md)
 
@@ -299,11 +306,14 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Scientific Agent Skills** | 160+ scientific research skills covering biology, chemistry, medicine, physics, and data-analysis tool verification. | [Link](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | **System Prompts Leaks Archive** | Educational archive of publicly documented system prompt patterns from major AI assistants. | [Link](https://github.com/LouisShark/chatgpt_system_prompt) |
 | **MiniMind** | Educational pure-PyTorch repository for training tiny LLMs from scratch—covering tokenizers, pretraining, SFT, DPO, and RL on consumer GPUs. | [Link](https://github.com/jingyaogong/minimind) |
+| **Google DeepMind Formal Papers** | Research repository (Apache 2.0) that auto-formalizes about 27,940 math and computer-science papers in Lean 4, released with the shared PaperLib library. | [Link](https://github.com/google-deepmind/formal-papers) |
+| **MedGemma 2** | Google's open-weight healthcare AI model built on Gemma 4 (26B MoE and edge E4B) with EHR tool calling (SQL/FHIR) and evidence citations. | [Link](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) |
+| **CellGemma** | Google DeepMind's open biology foundation model trained on 564M+ cell states to predict cell responses to drugs and gene edits. | [Link](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) |
 
 </details>
 
 <details>
-<summary><strong>🖥️ Local AI, Serving & Infrastructure (27)</strong> — click to expand</summary>
+<summary><strong>🖥️ Local AI, Serving & Infrastructure (30)</strong> — click to expand</summary>
 
 👉 [Open full category page (`06-local-ai-and-infra/README.md`)](06-local-ai-and-infra/README.md)
 
@@ -336,6 +346,9 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **SubQ Savant** | Ultra-long-context AI model capable of reading and reasoning over up to 4 million tokens in a single pass. | [Link](https://subq.ai/introducing-subq-savant) |
 | **FlashAttention** | Open-source kernel library that tiles attention in on-chip GPU memory (SRAM) to cut the memory I/O bottleneck of exact attention. | [Link](https://github.com/Dao-AILab/flash-attention) |
 | **DeepSeek-V3** | Open-weight Mixture-of-Experts language model that uses Multi-Head Latent Attention (MLA) to sharply reduce KV cache memory. | [Link](https://github.com/deepseek-ai/DeepSeek-V3) |
+| **Qwen4-35B-A3B** | Alibaba Qwen team's Apache 2.0 open-weight, natively multimodal sparse MoE model with a 1M-token context (35B body, 3B active, 20B n-gram embeddings, 2B MTP). | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **Qwen4-35B-A3B-EXL3-16GB** | ExLlamaV3 quantization of Qwen4-35B-A3B at 2.67bpw (12.99GiB) that leaves KV-cache headroom to run on a 16GB VRAM GPU. | [Link](https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB) |
+| **Looped-Qwen4-35B-A3B (v2.2)** | 24.4MB Zero-LoRA recurrent-depth adapter (MIT) that freezes the Qwen4-35B-A3B base and loops layers L12-L27 to cut thinking tokens in structured planning and code-fix tasks. | [Link](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) |
 
 </details>
 

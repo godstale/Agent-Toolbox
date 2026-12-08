@@ -6,7 +6,7 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=04-game-dev) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A04-game-dev)
 
-**14 tools** listed · Last updated: `2026-12-07` · ⭐ GitHub stars as of `2026-12-07`
+**14 tools** listed · Last updated: `2026-12-08` · ⭐ GitHub stars as of `2026-12-08`
 
 ## Subcategories
 
@@ -18,12 +18,12 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **pixelfx** | MIT-licensed library rendering 244 procedural pixel-art VFX (fire, explosions, ice, lightning) via code into transparent sprite sheets. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Library` | 11.7k | [github.com/patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) |
-| **sprite-gen** | Python CLI and agent skill generating cleanly aligned transparent 2D game sprite sheets and looping animation atlases. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 4.5k | [github.com/aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) |
-| **PerfectPixel Studio** | Desktop studio app fixing AI sprite artifacts (halo bleed, frame jitter) via chroma-key matting, centroid alignment, and QA loops. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `App` | 656 | [github.com/gykim80/perfectpixel-studio](https://github.com/gykim80/perfectpixel-studio) |
+| **pixelfx** | MIT-licensed library rendering 244 procedural pixel-art VFX (fire, explosions, ice, lightning) via code into transparent sprite sheets. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Library` | 11.9k | [github.com/patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) |
+| **sprite-gen** | Python CLI and agent skill generating cleanly aligned transparent 2D game sprite sheets and looping animation atlases. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 4.6k | [github.com/aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) |
+| **PerfectPixel Studio** | Desktop studio app fixing AI sprite artifacts (halo bleed, frame jitter) via chroma-key matting, centroid alignment, and QA loops. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `App` | 659 | [github.com/gykim80/perfectpixel-studio](https://github.com/gykim80/perfectpixel-studio) |
 | **Agent Sprite Forge** | Agent skill turning a single master character image into idle, walk, run, and attack sprite sheets plus map tiles. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 6.6k | [github.com/0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) |
-| **Codixel** | Claude Code skill converting reference images into pixel-art characters with background removal, quantization, and code-driven animation. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 409 | [github.com/mankidev/codixel](https://github.com/mankidev/codixel) |
-| **Pixelbolt** | Deterministic pixel-art renderer (CLI, web studio, and MCP server) turning JSON recipes into sprites, tiles, and fluid VFX. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `MCP` | 165 | [github.com/skulitom/Pixelbolt](https://github.com/skulitom/Pixelbolt) |
+| **Codixel** | Claude Code skill converting reference images into pixel-art characters with background removal, quantization, and code-driven animation. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `Skill` | 424 | [github.com/mankidev/codixel](https://github.com/mankidev/codixel) |
+| **Pixelbolt** | Deterministic pixel-art renderer (CLI, web studio, and MCP server) turning JSON recipes into sprites, tiles, and fluid VFX. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `MCP` | 167 | [github.com/skulitom/Pixelbolt](https://github.com/skulitom/Pixelbolt) |
 | **Sprite Sheet Diffusion** | Local diffusion model generating consistent 2D character animation frames from a reference image and pose sequence. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1172)) | `Model` | 52 | [github.com/chenganhsieh/Sprite-Sheet-Di...](https://github.com/chenganhsieh/Sprite-Sheet-Diffusion) |
 
 ## Game Engine Skills & Studio Orchestration
@@ -31,8 +31,8 @@
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
 | **Game-Dev Agentic Skills** | Structured agent skills and genre blueprints for Godot 4.7+ and Bevy (recommended to install selectively). | `Skill` | 1k | [github.com/thedivergentai/Game-Dev-Agen...](https://github.com/thedivergentai/Game-Dev-Agentic-Skills) |
-| **Claude Code Game Studios** | Multi-agent studio framework organizing Claude Code into specialized game-dev roles (design, engineering, QA, production). | `Framework/Harness` | 42.4k | [github.com/Donchitos/Claude-Code-Game-S...](https://github.com/Donchitos/Claude-Code-Game-Studios) |
-| **OpenGame** | Open-source game studio that adds web-game templates, automated playtesting, and trailer-rendering MCP tools to 22 local coding agents such as Claude Code, Codex, and Cursor (Apache-2.0, early 0.0.1). ([Deep Dive (KR)](https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/)) | `Tool/CLI` | 6k | [github.com/nexu-io/opengame](https://github.com/nexu-io/opengame) |
+| **Claude Code Game Studios** | Multi-agent studio framework organizing Claude Code into specialized game-dev roles (design, engineering, QA, production). | `Framework/Harness` | 42.6k | [github.com/Donchitos/Claude-Code-Game-S...](https://github.com/Donchitos/Claude-Code-Game-Studios) |
+| **OpenGame** | Open-source game studio that adds web-game templates, automated playtesting, and trailer-rendering MCP tools to 22 local coding agents such as Claude Code, Codex, and Cursor (Apache-2.0, early 0.0.1). ([Deep Dive (KR)](https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/)) | `Tool/CLI` | 6.2k | [github.com/nexu-io/opengame](https://github.com/nexu-io/opengame) |
 
 ## Free Assets & Playable Prototyping
 
