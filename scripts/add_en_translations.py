@@ -11,12 +11,12 @@ DATA_FILE = ROOT / "data" / "tools.json"
 
 TRENDS_EN = [
     (
-        "Generative UI: Agent Answers Rendered as Charts, Forms & Cards",
-        "Thesys's OpenUI (MIT, 20,000+ GitHub stars) has the LLM stream OpenUI Lang, a token-saving language, instead of long markdown, so the client renders charts, forms, and cards from registered components only (up to 67% fewer tokens than JSON, by the vendor's own figures), including React, mobile, Slack, and Discord cards. As Juice-1, a design-specialized model, plugs into coding agents as a frontend design layer through MCP, agent output is shifting from text to interactive UI.",
+        "Hardware-Tuned Local Inference Engines: Blackwell-Only, SSD-Tiered, Apple Silicon",
+        "Local LLM inference engines swept this week's GitHub trending. Basalt targets NVIDIA Blackwell (RTX 50, DGX Spark), Magnitude spreads large MoE weights across GPU, RAM, and NVMe SSD to run models bigger than memory, and oMLX adds RAM-plus-SSD tiered caching and menu-bar management on Apple Silicon. Optimizing for specific hardware and memory layouts instead of one generic engine is clearly catching on, though all speed figures are the authors' own measurements.",
     ),
     (
-        "Agent-Operated Domain Engines & Studios via CLI/MCP",
-        "Sculta (formerly Forma), a pure-Rust headless 3D engine alternative to Blender that passed 10,000 stars within five days, and OpenGame, which turns 22 coding agents into a web game studio, show a fast-growing wave of dedicated engines that agents drive directly through CLI, MCP, and skills instead of heavy GUIs.",
+        "Generative UI: Agent Answers Rendered as Charts, Forms & Cards",
+        "Thesys's OpenUI (MIT, 20,000+ GitHub stars) has the LLM stream OpenUI Lang, a token-saving language, instead of long markdown, so the client renders charts, forms, and cards from registered components only (up to 67% fewer tokens than JSON, by the vendor's own figures), including React, mobile, Slack, and Discord cards. As Juice-1, a design-specialized model, plugs into coding agents as a frontend design layer through MCP, agent output is shifting from text to interactive UI.",
     ),
     (
         "Token-Saving & Verification Layers Around Coding Agents",
@@ -24,7 +24,7 @@ TRENDS_EN = [
     ),
     (
         "Open-Source Game Dev & Sprite Asset Pipelines",
-        "Tools like pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, and Pixelbolt form a fast-growing pipeline for generating and cleaning 2D game sprites and VFX with agents.",
+        "Beyond pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, and Pixelbolt, plinkfx now generates 274 code-parametrized sound effects (sounds CC0, code MIT), so open-source pipelines for generating and cleaning 2D game sprites, VFX, and SFX with agents keep growing fast.",
     ),
 ]
 
