@@ -10,8 +10,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Fixed
 - **Moved GitHub repos (2026-12-07):** `Ponytail` → `https://github.com/DietrichGebert/ponytail` and `HyperFrames` → `https://github.com/heygen-com/hyperframes` (old URLs returned 404); star counts refreshed (5 other 404 entries left unchanged).
+- **Juice-1 link (2026-12-10):** `juice-1.com` no longer resolves; the entry now points to the official `https://tryjuice.ai/` and links the new Korean deep dive.
 
 ### Added
+- **1 new entry** (catalog: **263 → 264 tools**, 2026-12-10 update), linked to its Korean deep-dive post and checked against the OpenAI Help Center:
+  - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +1):** `OpenAI Codex Capture Plugin` — screenshots, before-and-after pairs and short demo videos attached to GitHub PRs or GitLab MRs.
+- **Star refresh (2026-12-10):** 226 repos updated, 1 repo not found (`kyopark2014/llm-agent-book`, HTTP 404). `stars_week_delta` stays empty until a snapshot at least 7 days old exists (the first one is 2026-12-06).
 - **3 new entries** (catalog: **224 → 227 tools**), each linked to its Korean deep-dive post:
   - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +1):** `MADR` — Markdown template standard for Architectural Decision Records (ADRs).
   - **🖥️ Local AI, Serving & Infrastructure (`06-local-ai-and-infra`, +2):** `FlashAttention` — IO-aware exact-attention GPU kernels; `DeepSeek-V3` — open-weight MoE model using Multi-Head Latent Attention (MLA).

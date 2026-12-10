@@ -7,9 +7,9 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-263-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--09-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-264-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--10-orange?style=flat-square)
 
-> ⭐ GitHub 스타 수 기준일: `2026-12-09` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
+> ⭐ GitHub 스타 수 기준일: `2026-12-10` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -44,7 +44,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
-| 💻 **IT · 코딩 & 개발 워크플로우** | 81개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
+| 💻 **IT · 코딩 & 개발 워크플로우** | 82개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
 | ⚡ **생산성 · 협업 & 비즈니스** | 39개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
 | 🎨 **미디어 · 디자인 & 크리에이티브** | 64개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
 | 🎮 **게임 개발 & 에셋 제작** | 15개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
@@ -57,7 +57,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 각 분야를 클릭해 펼쳐 보거나, 분야별 폴더의 `README.ko.md`에서 세부 분류별로 열람할 수 있습니다.
 
 <details>
-<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (81개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (82개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`01-coding-and-dev/README.ko.md`)](01-coding-and-dev/README.ko.md)
 
@@ -144,6 +144,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **QM (Quartermaster)** | Y Combinator 내부용으로 개발해 MIT로 공개한 팀 단위 멀티플레이어 AI 에이전트 하네스(Slack·웹 연동, 격리 워크스페이스·권한 관리). | [링크](https://github.com/yc-software/qm) |
 | **Claude Code** | Anthropic의 터미널·IDE·SDK용 AI 코딩 에이전트. v2.1.334부터 1M 컨텍스트 모델의 기본 자동 압축(autocompact) 임계치를 400K 토큰 근처로 조정하고 /autocompact·/config·환경변수로 제어 지원. | [링크](https://github.com/anthropics/claude-code) |
 | **Google Anneal** | Cargo에서 Rust MIR을 추출해 Lean 4로 unsafe 코드 안전성과 개발자 명세를 형식 검증하는 구글의 알파 단계 오픈소스 프레임워크(Apache-2.0). | [링크](https://github.com/google/anneal) |
+| **OpenAI Codex Capture Plugin** | 실행 중인 앱을 Codex가 직접 조작해 스크린샷·전후 비교·짧은 시연 영상을 만들고 GitHub PR이나 GitLab MR에 첨부하는 OpenAI 공식 선택형 플러그인(공유 전 민감 정보 확인 필요). | [링크](https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex) |
 
 </details>
 
@@ -261,7 +262,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **OpenDesign** | OpenGame을 만든 nexu-io의 로컬 우선 오픈소스 협업 AI 디자인 워크스페이스. 모션·프로토타입·웹사이트·영상 등을 에이전트와 함께 제작 (Apache-2.0). | [링크](https://github.com/nexu-io/open-design) |
 | **Cohere Transcribe 2** | 한국어 포함 14개 언어, 10ms 단어 타임스탬프, 강제 정렬, Verbatim/Clean 모드를 지원하는 Apache 2.0 2B 오픈웨이트 음성인식(ASR) 모델. | [링크](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
 | **Cohere Transcribe 2 Nano** | 450M 파라미터 크기로 원본 대비 1/4 용량에서 14개 언어 인식과 타임스탬프·vLLM 8,120 RTFx 고속 처리를 지원하는 경량 Apache 2.0 ASR 모델. | [링크](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) |
-| **Juice-1** | 단일 파일 웹·모바일 UI의 시각적 레이아웃과 타이포그래피에 특화되어 스튜디오·API·MCP로 코딩 에이전트와 연동되는 MagicPath의 27B 디자인 모델. | [링크](https://juice-1.com/juice-1-model) |
+| **Juice-1** | 단일 파일 웹·모바일 UI의 시각적 레이아웃과 타이포그래피에 특화되어 스튜디오·API·MCP로 코딩 에이전트와 연동되는 MagicPath의 27B 디자인 모델. | [링크](https://tryjuice.ai/) |
 | **FLUX 3.1 Image** | 텍스트→이미지 생성과 마스크·바운딩박스·최대 10장 참조 이미지 편집을 단일 모델로 통합하고 최대 4K 해상도를 지원하는 Black Forest Labs의 이미지 모델. | [링크](https://bfl.ai/blog/flux-3-1) |
 | **Fish Audio S3 Pro** | 첫 오디오 지연 40~80ms, 68개 언어, 숫자·이메일·주소 문맥 정규화를 지원하는 실시간 음성 에이전트용 저지연 TTS 모델(Transcribe Stream 2 동시 공개). | [링크](https://fish.audio/blog/fish-audio-s3-pro/) |
 | **AutoClip** | 긴 영상이나 유튜브 링크를 로컬에서 하이라이트 쇼츠로 분할하고 자막·썸네일·게시 문구까지 생성하는 오픈소스 영상 클리핑·MCP 도구(MIT). | [링크](https://github.com/zhouxiaoka/autoclip) |

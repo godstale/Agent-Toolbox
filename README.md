@@ -7,9 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-263-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--09-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-264-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--10-orange?style=flat-square)
 
-> ⭐ GitHub star counts as of `2026-12-09` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
+> ⭐ GitHub star counts as of `2026-12-10` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -44,7 +44,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 81 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| 💻 **Coding & Dev Workflows** | 82 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
 | ⚡ **Productivity, Collaboration & Business** | 39 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
 | 🎨 **Media, Design & Creative** | 64 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
 | 🎮 **Game Dev & Assets** | 15 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
@@ -57,7 +57,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (81)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (82)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -144,6 +144,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **QM (Quartermaster)** | Multiplayer team AI agent harness that Y Combinator built for internal use and open-sourced under MIT, with Slack and web integration, isolated workspaces, and permission controls (needs team self-hosting). | [Link](https://github.com/yc-software/qm) |
 | **Claude Code** | Anthropic's AI coding agent for terminal, IDE, and SDK; since v2.1.334 the default auto-compact threshold on 1M-context models sits near 400K tokens, adjustable via /autocompact, /config, or an environment variable. | [Link](https://github.com/anthropics/claude-code) |
 | **Google Anneal** | Alpha-stage Google open-source framework (Apache-2.0) that extracts Rust MIR through Cargo and verifies unsafe-code specifications and proofs in Lean 4, reporting proven, assumed, and failing claims. | [Link](https://github.com/google/anneal) |
+| **OpenAI Codex Capture Plugin** | Official optional OpenAI plugin where Codex drives your running app to produce screenshots, before-and-after pairs, or short demo videos and attach them to a GitHub PR or GitLab MR; review for sensitive data before sharing. | [Link](https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex) |
 
 </details>
 
@@ -261,7 +262,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **OpenDesign** | Local-first open-source collaborative AI design workspace from nexu-io, the makers of OpenGame, for creating motion, prototypes, websites, and videos with agents (Apache-2.0). | [Link](https://github.com/nexu-io/open-design) |
 | **Cohere Transcribe 2** | Apache 2.0 2B open-weight speech recognition (ASR) model covering 14 languages including Korean, with 10ms word timestamps, forced alignment, and Verbatim/Clean modes. | [Link](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
 | **Cohere Transcribe 2 Nano** | Lightweight Apache 2.0 ASR model at 450M parameters (one quarter the size of the original) with 14 languages, timestamps, and fast vLLM throughput of 8,120 RTFx. | [Link](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) |
-| **Juice-1** | MagicPath's 27B design model specialized in layout and typography for single-file web and mobile UIs, connecting to coding agents through studio, API, and MCP. | [Link](https://juice-1.com/juice-1-model) |
+| **Juice-1** | MagicPath's 27B design model specialized in layout and typography for single-file web and mobile UIs, connecting to coding agents through studio, API, and MCP. | [Link](https://tryjuice.ai/) |
 | **FLUX 3.1 Image** | Black Forest Labs' image model unifying text-to-image with mask, bounding-box, and up-to-10-reference-image editing in one model, up to 4K resolution. | [Link](https://bfl.ai/blog/flux-3-1) |
 | **Fish Audio S3 Pro** | Low-latency TTS model for real-time voice agents with 40-80ms time to first audio, 68 languages, and context-aware reading of numbers, emails, and addresses (released with Transcribe Stream 2). | [Link](https://fish.audio/blog/fish-audio-s3-pro/) |
 | **AutoClip** | Open-source tool (MIT) that splits long videos or YouTube links into highlight shorts locally and generates subtitles, thumbnails, and posting copy, with MCP support. | [Link](https://github.com/zhouxiaoka/autoclip) |
