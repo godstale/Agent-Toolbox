@@ -7,9 +7,9 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-264-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--10-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-272-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--11-orange?style=flat-square)
 
-> ⭐ GitHub 스타 수 기준일: `2026-12-10` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
+> ⭐ GitHub 스타 수 기준일: `2026-12-11` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -22,7 +22,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 ## 🔥 최신 AI 에이전트 트렌드 요약
 
-- **내 하드웨어에 맞춘 로컬 추론 엔진: Blackwell 전용·SSD 분산·애플 실리콘**: 이번 주 GitHub 트렌딩에는 로컬 LLM 추론 엔진이 한꺼번에 올라왔습니다. Basalt는 NVIDIA Blackwell(RTX 50·DGX Spark)에 특화하고, Magnitude는 대형 MoE 가중치를 GPU·RAM·NVMe SSD에 나눠 메모리보다 큰 모델을 돌리며, oMLX는 애플 실리콘에서 RAM·SSD 2단계 캐시와 메뉴 막대 관리를 제공합니다. 범용 엔진 대신 특정 하드웨어·메모리 구조에 맞춰 최적화하는 흐름이 뚜렷하지만, 속도 수치는 모두 제작자 자체 측정입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)
+- **Qwen4 출시와 함께 몰린 로컬 추론 엔진: 장비·메모리 구조별 전문화**: Qwen4-35B-A3B 공개 직후 Magnitude·Basalt·Strata·oMLX 네 엔진이 GitHub 주간 트렌딩 Top 10에 함께 올랐습니다. Basalt는 NVIDIA Blackwell 전용, oMLX는 애플 실리콘 전용이고 Strata·Magnitude는 GPU·RAM·SSD 계층 오프로딩을 내세워, 범용 엔진 하나보다 내 장비에 맞는 엔진을 고르는 흐름이 뚜렷합니다. 속도 수치는 모두 제작자 자체 측정입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/local-ai-inference-engines-comparison-2026-guide/)
 - **AI 답변을 차트·폼·카드로 바로 그려 주는 생성형 UI**: Thesys의 OpenUI(MIT, GitHub 스타 2만 개 이상)는 LLM이 긴 마크다운 대신 토큰을 줄인 스트리밍 전용 언어 OpenUI Lang을 내보내면 클라이언트가 등록된 컴포넌트만 골라 차트·폼·카드로 즉시 렌더링하며(제작사 기준 JSON 대비 토큰 최대 67% 절감), React·모바일·Slack·Discord 카드까지 지원합니다. 디자인 특화 모델 Juice-1이 MCP로 코딩 에이전트의 프런트엔드 디자인 레이어에 붙는 것처럼, 에이전트의 출력이 텍스트에서 인터랙티브 UI로 옮겨 가고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/openui-thesysdev-generative-ui-openui-lang-guide/)
 - **토큰 절감·검증 레이어로 보강되는 코딩 에이전트**: Headroom은 도구 출력·로그·RAG 청크를 LLM에 보내기 전에 로컬에서 압축해 입력 토큰을 줄이고(자체 벤치마크 21~57%), Ponytail은 장황한 코드 작성을 억제하며, Cloudflare 보안 감사 스킬은 발견 에이전트와 다른 에이전트가 반박을 시도해 확인된 취약점만 보고합니다. 에이전트 본체보다 비용·품질을 다듬는 보조 레이어가 빠르게 자리 잡고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)
 - **게임 개발·스프라이트 제작 오픈소스 파이프라인**: pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt에 더해 코드 파라미터로 274종 효과음을 만드는 plinkfx(소리 CC0, 코드 MIT)까지, 2D 게임용 스프라이트·VFX·효과음을 에이전트로 생성하고 정리하는 오픈소스 파이프라인이 빠르게 늘고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/solo-game-dev-free-open-source-tools-plinkfx-pixelfx-realesrgan-guide/)
@@ -44,20 +44,20 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
-| 💻 **IT · 코딩 & 개발 워크플로우** | 82개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
+| 💻 **IT · 코딩 & 개발 워크플로우** | 85개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
 | ⚡ **생산성 · 협업 & 비즈니스** | 39개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
-| 🎨 **미디어 · 디자인 & 크리에이티브** | 64개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
+| 🎨 **미디어 · 디자인 & 크리에이티브** | 65개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
 | 🎮 **게임 개발 & 에셋 제작** | 15개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
 | 📚 **교육 · 학습 & 연구** | 17개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
-| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 34개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
-| 🛡️ **보안 · 역공학 & OSINT** | 13개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
+| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 37개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
+| 🛡️ **보안 · 역공학 & OSINT** | 14개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
 
 ## 📋 전체 목록 한눈에 보기 (Quick Browse)
 
 각 분야를 클릭해 펼쳐 보거나, 분야별 폴더의 `README.ko.md`에서 세부 분류별로 열람할 수 있습니다.
 
 <details>
-<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (82개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (85개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`01-coding-and-dev/README.ko.md`)](01-coding-and-dev/README.ko.md)
 
@@ -145,6 +145,9 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Claude Code** | Anthropic의 터미널·IDE·SDK용 AI 코딩 에이전트. v2.1.334부터 1M 컨텍스트 모델의 기본 자동 압축(autocompact) 임계치를 400K 토큰 근처로 조정하고 /autocompact·/config·환경변수로 제어 지원. | [링크](https://github.com/anthropics/claude-code) |
 | **Google Anneal** | Cargo에서 Rust MIR을 추출해 Lean 4로 unsafe 코드 안전성과 개발자 명세를 형식 검증하는 구글의 알파 단계 오픈소스 프레임워크(Apache-2.0). | [링크](https://github.com/google/anneal) |
 | **OpenAI Codex Capture Plugin** | 실행 중인 앱을 Codex가 직접 조작해 스크린샷·전후 비교·짧은 시연 영상을 만들고 GitHub PR이나 GitLab MR에 첨부하는 OpenAI 공식 선택형 플러그인(공유 전 민감 정보 확인 필요). | [링크](https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex) |
+| **ICM Architect** | 번호를 붙인 폴더와 마크다운 파일로 AI 에이전트 작업 흐름을 새로 설계하거나 기존 폴더를 재구성하는 에이전트 스킬(MIT). | [링크](https://github.com/RinDig/icm-architect) |
+| **OpenCLI** | 로그인된 Chrome 세션을 확장 프로그램과 로컬 데몬으로 연결해 170개 이상 웹사이트를 CLI 명령과 JSON으로 다루는 도구(Apache-2.0, 사이트 이용약관 확인 필요). | [링크](https://github.com/jackwener/OpenCLI) |
+| **Laravel for Rust** | 라라벨 팀이 Tokio·Axum 기반으로 만든 Rust 풀스택 웹 프레임워크(MIT, 0.x 초기 버전). | [링크](https://github.com/laravel/rust) |
 
 </details>
 
@@ -198,7 +201,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (64개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (65개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`03-media-and-creative/README.ko.md`)](03-media-and-creative/README.ko.md)
 
@@ -268,6 +271,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **AutoClip** | 긴 영상이나 유튜브 링크를 로컬에서 하이라이트 쇼츠로 분할하고 자막·썸네일·게시 문구까지 생성하는 오픈소스 영상 클리핑·MCP 도구(MIT). | [링크](https://github.com/zhouxiaoka/autoclip) |
 | **Gemini Nano Banana 3** | 객체 개별 분리 편집, 3~6개 RGBA 레이어 분해, 라이브 텍스트 편집 가능 SVG 출력, HEX 색상·지정 폰트 제어, 최대 8K 업스케일을 지원하는 구글의 이미지 생성·편집 모델. | [링크](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) |
 | **Real-ESRGAN** | 저해상도 일러스트·배경 이미지를 로컬에서 4배 이상 고해상도로 복원·확대하는 BSD-3-Clause 오픈소스 AI 업스케일러(2024년 8월 이후 업데이트 중단). | [링크](https://github.com/xinntao/Real-ESRGAN) |
+| **UI Pattern Atlas** | 604개 UI·UX 패턴과 65쌍 비교를 한글·생김새·서비스명으로 찾고 React/Tailwind 코드 복사와 무료 MCP 서버를 쓰는 오픈소스 UI 사전(MIT, 사이트: ui-pattern-atlas.pages.dev). | [링크](https://github.com/ydj515/ui-pattern-atlas) |
 
 </details>
 
@@ -324,7 +328,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (34개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (37개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`06-local-ai-and-infra/README.ko.md`)](06-local-ai-and-infra/README.ko.md)
 
@@ -364,11 +368,14 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Magnitude** | 대형 MoE 모델 가중치를 GPU·시스템 RAM·NVMe SSD에 분산 배치해 메모리보다 큰 오픈 모델을 일반 PC·맥에서 실행하는 Rust 기반 로컬 추론 엔진(Apache-2.0). | [링크](https://github.com/magnitudedev/magnitude) |
 | **Basalt** | NVIDIA Blackwell 세대(RTX 50 시리즈·DGX Spark)에 특화해 최적화한 로컬 LLM 추론 엔진(MIT). | [링크](https://github.com/jesdga95/basalt) |
 | **CrossDesk** | WebRTC 기반 직접 스트리밍과 웹 브라우저 클라이언트를 지원하는 경량 크로스플랫폼 오픈소스 원격 데스크톱(GPL-3.0). | [링크](https://github.com/kunkundi/crossdesk) |
+| **Project Maya** | 8GB VRAM 단일 GPU부터 16 GPU까지 초거대 MoE 모델을 전용 양자화 티어와 웹 대시보드로 구동하는 로컬 추론 패키지(MIT). | [링크](https://github.com/mw00/project-maya) |
+| **DwarfStar (ds4)** | Redis 창시자 antirez가 C로 만든 DeepSeek V4·GLM-5 특화 로컬 추론 엔진(Metal·CUDA·ROCm, 맥 2대 RDMA 지원, MIT). | [링크](https://github.com/antirez/ds4) |
+| **TensorFold** | Python·MLX 없이 Zig 단일 바이너리로 Metal·CUDA·ROCm 커널을 실행하며 무손실(exact) 스페큘레이티브 디코딩을 지원하는 로컬 추론 엔진(Apache-2.0). | [링크](https://github.com/ashhart/TensorFold) |
 
 </details>
 
 <details>
-<summary><strong>🛡️ 보안 · 역공학 & OSINT (13개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🛡️ 보안 · 역공학 & OSINT (14개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`07-security-and-osint/README.ko.md`)](07-security-and-osint/README.ko.md)
 
@@ -387,6 +394,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **authentik** | SSO, OAuth2, SAML, LDAP를 지원하는 셀프호스팅 오픈소스 통합 인증(IdP) 서버. | [링크](https://github.com/goauthentik/authentik) |
 | **Heretic** | 재학습 없이 오픈 웨이트 모델의 과도한 거절 성향이나 상투적 말투를 조정하는 연구용 도구 (윤리·안전 범위 내 사용). | [링크](https://github.com/p-e-w/heretic) |
 | **Infisical** | API 키·비밀번호·인증서 관리와 AI 에이전트용 중간 비밀 금고(토큰·비용 추적)를 제공하는 오픈소스 시크릿 관리 플랫폼(코어 MIT Expat, ee/ 별도). | [링크](https://github.com/Infisical/infisical) |
+| **Decepticon** | 모의 침투(레드팀) 훈련용 자율 보안 에이전트 프레임워크(Apache-2.0). 소유자의 서면 허가를 받은 시스템의 점검에만 사용해야 합니다. | [링크](https://github.com/BitterSecurity/Decepticon) |
 
 </details>
 

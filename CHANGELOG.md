@@ -13,6 +13,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Juice-1 link (2026-12-10):** `juice-1.com` no longer resolves; the entry now points to the official `https://tryjuice.ai/` and links the new Korean deep dive.
 
 ### Added
+- **8 new entries** (catalog: **264 → 272 tools**, 2026-12-11 update), each linked to its Korean deep-dive post and checked against its GitHub repo:
+  - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +3):** `ICM Architect` — folder-and-Markdown agent workflow skill; `OpenCLI` — turns websites into CLI commands through your logged-in Chrome; `Laravel for Rust` — early 0.x full-stack Rust web framework.
+  - **🎨 Media, Design & Creative (`03-media-and-creative`, +1):** `UI Pattern Atlas` — searchable UI/UX pattern dictionary with React/Tailwind code and an MCP server (listed by its GitHub repo; site ui-pattern-atlas.pages.dev).
+  - **🖥️ Local AI, Serving & Infrastructure (`06-local-ai-and-infra`, +3):** `Project Maya`, `DwarfStar (ds4)`, and `TensorFold` local inference engines.
+  - **🛡️ Security, Reverse Engineering & OSINT (`07-security-and-osint`, +1):** `Decepticon` — autonomous red-team agent framework, for authorized testing only.
+  - Skipped as already listed: Unsloth, Strata, Colibri, oMLX, Magnitude, Basalt.
+- **Star refresh (2026-12-11):** 234 repos updated, 1 repo not found (`kyopark2014/llm-agent-book`, HTTP 404). `stars_week_delta` stays empty until a snapshot at least 7 days old exists (earliest: 2026-12-06).
+- **Trends (2026-12-11):** refreshed the local inference engine bullet for the Qwen4-week wave and linked the new engine comparison guide (EN and KO).
 - **1 new entry** (catalog: **263 → 264 tools**, 2026-12-10 update), linked to its Korean deep-dive post and checked against the OpenAI Help Center:
   - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +1):** `OpenAI Codex Capture Plugin` — screenshots, before-and-after pairs and short demo videos attached to GitHub PRs or GitLab MRs.
 - **Star refresh (2026-12-10):** 226 repos updated, 1 repo not found (`kyopark2014/llm-agent-book`, HTTP 404). `stars_week_delta` stays empty until a snapshot at least 7 days old exists (the first one is 2026-12-06).
