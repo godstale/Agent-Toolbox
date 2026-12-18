@@ -6,14 +6,14 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=03-media-and-creative) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A03-media-and-creative)
 
-**65 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
+**67 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
 
 ## Subcategories
 
 - [Video Production, Editing & Motion Graphics](#video-production-editing-motion-graphics) (19)
-- [Voice (TTS/STT), Audio & Music](#voice-ttsstt-audio-music) (11)
+- [Voice (TTS/STT), Audio & Music](#voice-ttsstt-audio-music) (12)
 - [Image, 3D, CAD & Web Graphics](#image-3d-cad-web-graphics) (21)
-- [UI/UX Design Skills & Anti-Slop](#uiux-design-skills-anti-slop) (14)
+- [UI/UX Design Skills & Anti-Slop](#uiux-design-skills-anti-slop) (15)
 
 ## Video Production, Editing & Motion Graphics
 
@@ -27,7 +27,7 @@
 | **claude-video** | Extracts video frames and subtitles so Claude can inspect and analyze video content visually. | `Tool/CLI` | 23.9k | [github.com/bradautomates/claude-video](https://github.com/bradautomates/claude-video) |
 | **OpenCut** | Lightweight open-source video editor running directly in the web browser. | `App` | 100.7k | [github.com/opencut-app/opencut](https://github.com/opencut-app/opencut) |
 | **ArtCraft** | Open-source desktop IDE for 2D compositing and 3D pose/camera staging that renders video across 60+ AI models. | `App` | 43.9k | [github.com/storytold/artcraft](https://github.com/storytold/artcraft) |
-| **Lemo-Opuscar** | Film-style creative direction toolkit designed for Claude Code. | `Skill` | 30.7k | [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) |
+| **Lemo-Opuscar** | Film-style creative direction toolkit designed for Claude Code. | `Skill` | 30.8k | [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) |
 | **Manim (Community)** | Open-source Python animation engine for math, algorithm, and technical explainers (pairs well with Claude Code). | `Library` | 44.4k | [github.com/ManimCommunity/manim](https://github.com/ManimCommunity/manim) |
 | **Opus 5.5 Motion Graphic Collection (claudevideo.org)** | Community index showcasing code-rendered motion graphics and prompts created with Claude Opus 5.5. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1111)) | `Resource/Guide` | - | [claudevideo.org](https://claudevideo.org/) |
 | **awesome-opus5-5-videos** | Curated GitHub collection of notable motion graphic videos and prompts built with Claude Opus 5.5. | `Resource/Guide` | 18k | [github.com/yihui-dev/awesome-opus5-5-vi...](https://github.com/yihui-dev/awesome-opus5-5-videos) |
@@ -54,6 +54,7 @@
 | **Cohere Transcribe 2** | Apache 2.0 2B open-weight speech recognition (ASR) model covering 14 languages including Korean, with 10ms word timestamps, forced alignment, and Verbatim/Clean modes. ([Deep Dive (KR)](https://godstale.mycafe24.com/cohere-transcribe-2-nano-open-weight-asr-korean/)) | `Model` | - | [huggingface.co/CohereLabs/cohere-transc...](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
 | **Cohere Transcribe 2 Nano** | Lightweight Apache 2.0 ASR model at 450M parameters (one quarter the size of the original) with 14 languages, timestamps, and fast vLLM throughput of 8,120 RTFx. ([Deep Dive (KR)](https://godstale.mycafe24.com/cohere-transcribe-2-nano-open-weight-asr-korean/)) | `Model` | - | [huggingface.co/CohereLabs/cohere-transc...](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) |
 | **Fish Audio S3 Pro** | Low-latency TTS model for real-time voice agents with 40-80ms time to first audio, 68 languages, and context-aware reading of numbers, emails, and addresses (released with Transcribe Stream 2). ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-news-dec-2nd-pqc-cryptography-formal-papers-medgemma2-flux31-juice1/)) | `Model` | - | [fish.audio/blog/fish-audio-s3-pro](https://fish.audio/blog/fish-audio-s3-pro/) |
+| **Handy** | Free open-source desktop dictation app (macOS, Windows, Linux; MIT) that records speech with a hotkey and types the text completely offline (site: handy.computer). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1199)) | `App` | 43.1k | [github.com/cjpais/Handy](https://github.com/cjpais/Handy) |
 
 ## Image, 3D, CAD & Web Graphics
 
@@ -99,6 +100,7 @@
 | **OpenDesign** | Local-first open-source collaborative AI design workspace from nexu-io, the makers of OpenGame, for creating motion, prototypes, websites, and videos with agents (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/)) | `App` | 112.7k | [github.com/nexu-io/open-design](https://github.com/nexu-io/open-design) |
 | **Juice-1** | MagicPath's 27B design model specialized in layout and typography for single-file web and mobile UIs, connecting to coding agents through studio, API, and MCP. ([Deep Dive (KR)](https://godstale.mycafe24.com/juice-1-ai-design-model-slop-off-mcp-guide/)) | `Model` | - | [tryjuice.ai](https://tryjuice.ai/) |
 | **UI Pattern Atlas** | MIT Korean-first UI/UX dictionary: search 604 patterns and 65 comparisons by name, look, or service, copy React/Tailwind code, and connect its free MCP server (site: ui-pattern-atlas.pages.dev). ([Deep Dive (KR)](https://godstale.mycafe24.com/ui-pattern-atlas-korean-ui-dictionary-ai-prompting-mcp-guide/)) | `Resource/Guide` | 338 | [github.com/ydj515/ui-pattern-atlas](https://github.com/ydj515/ui-pattern-atlas) |
+| **Gestalt** | Design orchestration service that acts as creative director and directs coding and asset models to implement web UIs instead of writing code itself (sign up and use via API key; benchmark ranking is the developer's own claim). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1198)) | `Model` | - | [gestalt.stream](https://gestalt.stream) |
 
 ---
 

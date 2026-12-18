@@ -6,11 +6,11 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=06-local-ai-and-infra) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A06-local-ai-and-infra)
 
-**40 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
+**43 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
 
 ## Subcategories
 
-- [Local LLM Inference & Fine-Tuning Engines](#local-llm-inference-fine-tuning-engines) (23)
+- [Local LLM Inference & Fine-Tuning Engines](#local-llm-inference-fine-tuning-engines) (26)
 - [LLM Gateways & Ultra-Light Edge Models](#llm-gateways-ultra-light-edge-models) (5)
 - [Document Parsing & OCR](#document-parsing-ocr) (4)
 - [Agent Sandboxes & OS Utilities](#agent-sandboxes-os-utilities) (8)
@@ -42,6 +42,9 @@
 | **Qwen4-35B-A3B GSQ-RCO GGUF** | Apache-2.0 model repo where ISTA-DASLab compresses Qwen4-35B-A3B to 2.75-4.50-bit GGUF with non-uniform GSQ and RCO quantization, plus BF16 n-gram SSD offloading. ([Deep Dive (KR)](https://godstale.mycafe24.com/qwen4-35b-a3b-gsq-rco-3-25bit-16gb-vram-local-guide/)) | `Model` | - | [huggingface.co/ISTA-DASLab/Qwen4-35B-A3...](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 | **GSQ (Gumbel-Softmax Quantization)** | Apache-2.0 post-training quantization toolkit that jointly learns per-coordinate grid assignments and group scales to cut accuracy loss at 1-3 bits, compatible with INT kernels and GGUF K-Quants. ([Deep Dive (KR)](https://godstale.mycafe24.com/qwen4-35b-a3b-gsq-rco-3-25bit-16gb-vram-local-guide/)) | `Tool/CLI` | 187 | [github.com/IST-DASLab/GSQ](https://github.com/IST-DASLab/GSQ) |
 | **RCO (Riemannian Constrained Optimization)** | Apache-2.0 optimization tool that allocates quantization bits and pruning per tensor by sensitivity while meeting an exact target file-size budget. ([Deep Dive (KR)](https://godstale.mycafe24.com/qwen4-35b-a3b-gsq-rco-3-25bit-16gb-vram-local-guide/)) | `Tool/CLI` | 106 | [github.com/IST-DASLab/RCO](https://github.com/IST-DASLab/RCO) |
+| **Unsloth Qwen4-35B-A3B GGUF** | Unsloth's GGUF quantizations of Qwen4-35B-A3B for local inference (Apache-2.0, 36M+ Hugging Face downloads). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1201)) | `Model` | - | [huggingface.co/unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
+| **loopedqwen** | Repo with the code, benchmark evidence, and reproduction steps for the Looped Qwen4 experiment that re-runs middle layers of Qwen4-35B-A3B (MIT; the repo description still carries the earlier Qwen3.8 MLX experiment name). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1201)) | `Tool/CLI` | 575 | [github.com/jasontitus/loopedqwen](https://github.com/jasontitus/loopedqwen) |
+| **Amazon Ergo** | Amazon FMR's open-weight MoE model for software engineering and agentic work (1.1T parameters, 55B active, 1M-token context; MXFP4 is about 626GB under a custom license, so personal local use is impractical). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1198)) | `Model` | - | [huggingface.co/Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) |
 
 ## LLM Gateways & Ultra-Light Edge Models
 

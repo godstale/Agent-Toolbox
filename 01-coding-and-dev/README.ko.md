@@ -24,7 +24,7 @@
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **Superpowers** | 기획 확인, 구현 계획, TDD 작성, 2단계 코드 리뷰로 이어지는 개발 워크플로우 스킬 모음 (필요한 하위 스킬만 선택 사용 권장). ([심층 가이드](https://godstale.mycafe24.com/?p=801)) | `Skill` | 340.1k | [github.com/obra/superpowers](https://github.com/obra/superpowers) |
+| **Superpowers** | 기획 확인, 구현 계획, TDD 작성, 2단계 코드 리뷰로 이어지는 개발 워크플로우 스킬 모음 (필요한 하위 스킬만 선택 사용 권장). ([심층 가이드](https://godstale.mycafe24.com/?p=801)) | `Skill` | 340.2k | [github.com/obra/superpowers](https://github.com/obra/superpowers) |
 | **Matt Pocock Skills (Grill-me 포함)** | 현업 엔지니어 맷 포콕의 AI 코딩 스킬 모음. 인터뷰 방식으로 기획을 검증하는 Grill-me와 세션 회고(/retro) 등을 제공. ([심층 가이드](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 351.5k | [github.com/mattpocock/skills](https://github.com/mattpocock/skills) |
 | **addyosmani/agent-skills** | 애디 오스마니가 정리한 프로덕트 수준 에이전트 스킬 모음 (spec, plan, build, test, review, simplify, ship 단계 지원). ([심층 가이드](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 125.6k | [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) |
 | **pstack (Lauren Tan)** | 로렌 탄이 공개한 실전 코딩 에이전트 플러그인·스킬 묶음. 단계별 구현과 검증 루프를 구조화. ([심층 가이드](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 26.1k | [github.com/cursor/plugins/tree/main/pstack](https://github.com/cursor/plugins/tree/main/pstack) |
@@ -50,12 +50,12 @@
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **affaan-m/ECC (Everything Claude Code)** | 계획·리뷰·보안 역할의 서브에이전트와 수백 개의 스킬·훅을 통합한 대규모 에이전트 하네스. | `Framework/Harness` | 324.5k | [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC) |
+| **affaan-m/ECC (Everything Claude Code)** | 계획·리뷰·보안 역할의 서브에이전트와 수백 개의 스킬·훅을 통합한 대규모 에이전트 하네스. | `Framework/Harness` | 324.6k | [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC) |
 | **Paseo** | Claude Code, Codex 등 여러 코딩 에이전트를 격리된 Git Worktree에서 동시에 돌리고 웹·모바일에서 제어·병합하는 워크스페이스. ([심층 가이드](https://godstale.mycafe24.com/?p=1163)) | `App` | 28.4k | [github.com/getpaseo/paseo](https://github.com/getpaseo/paseo) |
 | **Worktrunk** | Git Worktree를 활용해 여러 코딩 AI에 각자 독립된 작업 폴더를 배정하고 완료 후 병합하는 CLI 도구. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 13.1k | [github.com/max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) |
 | **OpenRig** | 리드 에이전트와 워커 에이전트로 역할을 분담해 작업을 지휘하는 에이전트 오케스트레이션 도구. | `Framework/Harness` | 9.1k | [github.com/mvschwarz/openrig](https://github.com/mvschwarz/openrig) |
 | **ruflo** | Claude Code와 Codex 위에 올려 다중 에이전트 흐름을 조율하는 오케스트레이션 도구. ([심층 가이드](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Framework/Harness` | 84.7k | [github.com/ruvnet/ruflo](https://github.com/ruvnet/ruflo) |
-| **DeepSeek Harness / DSH Desktop** | 모델·도구·스킬·작업 기록을 하나로 묶어 AI 에이전트를 실행하는 플러그인형 하네스 환경. | `Framework/Harness` | 297k | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
+| **DeepSeek Harness / DSH Desktop** | 모델·도구·스킬·작업 기록을 하나로 묶어 AI 에이전트를 실행하는 플러그인형 하네스 환경. | `Framework/Harness` | 297.1k | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 | **Google Research Harness²** | 에이전트 실행 환경을 스스로 실험하고 개선하는 자가 개선 하네스 연구 저장소. ([심층 가이드](https://godstale.mycafe24.com/?p=1170)) | `Framework/Harness` | 29.5k | [github.com/google-research/harness2](https://github.com/google-research/harness2) |
 | **GSD (Get Sh*t Done)** | 스펙 기반 개발과 컨텍스트 윈도우 관리에 초점을 맞춘 AI 코딩 워크플로우 프레임워크. | `Framework/Harness` | 64k | [github.com/gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) |
 | **Agency Agents** | 개발·기획·아키텍처 등 분야별 전문 에이전트 페르소나를 명령어나 데스크톱 앱으로 손쉽게 설치·관리하는 도구. ([심층 가이드](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `App` | 176.8k | [github.com/msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) |
@@ -65,7 +65,7 @@
 | **Nodeterm** | 여러 AI 에이전트 터미널을 무한 캔버스 위에 노드 형태로 띄워두고 상태를 한눈에 모니터링하는 앱. ([심층 가이드](https://godstale.mycafe24.com/?p=848)) | `App` | 2.6k | [github.com/eneskirca/nodeterm](https://github.com/eneskirca/nodeterm) |
 | **Hermes Agent** | Nous Research의 오픈소스 로컬 AI 에이전트 및 봇 모드 실행 프레임워크. ([심층 가이드](https://godstale.mycafe24.com/?p=804)) | `Framework/Harness` | 274.1k | [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) |
 | **LoopForge** | 텐센트가 공개한 AI 에이전트 팀 협업·위임 워크스페이스. 여러 에이전트에게 팀 단위 작업을 체계적으로 맡기고 관리. | `Framework/Harness` | 6.9k | [github.com/Tencent/LoopForge](https://github.com/Tencent/LoopForge) |
-| **Orca** | Claude Code, Codex, Grok 등 본인 구독 에이전트를 데스크톱·모바일·원격 런타임에서 병렬 실행하고 Git 워크트리 격리·봇으로 자동화하는 오픈소스 에이전트 IDE (MIT). ([심층 가이드](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `App` | 193.6k | [github.com/stablyai/orca](https://github.com/stablyai/orca) |
+| **Orca** | Claude Code, Codex, Grok 등 본인 구독 에이전트를 데스크톱·모바일·원격 런타임에서 병렬 실행하고 Git 워크트리 격리·봇으로 자동화하는 오픈소스 에이전트 IDE (MIT). ([심층 가이드](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `App` | 193.7k | [github.com/stablyai/orca](https://github.com/stablyai/orca) |
 | **OpenWorker** | 앤드류 응이 공개한 로컬 우선 데스크톱 AI 비서 앱과 에이전트용 Harness SDK(승인 게이트·Ollama 로컬 모델·25개 이상 외부 도구 연동, MIT). ([심층 가이드](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `App` | 23.9k | [github.com/andrewyng/openworker](https://github.com/andrewyng/openworker) |
 | **QM (Quartermaster)** | Y Combinator 내부용으로 개발해 MIT로 공개한 팀 단위 멀티플레이어 AI 에이전트 하네스(Slack·웹 연동, 격리 워크스페이스·권한 관리). ([심층 가이드](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `Framework/Harness` | 16.7k | [github.com/yc-software/qm](https://github.com/yc-software/qm) |
 | **Paseo Hub** | GitHub·Linear·Slack·Discord 이벤트와 스케줄을 로컬 Paseo 데몬의 에이전트 세션으로 자동 연결하는 셀프호스팅 자동화 컨트롤 플레인 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)) | `Tool/CLI` | 104 | [github.com/getpaseo/hub](https://github.com/getpaseo/hub) |
@@ -89,7 +89,7 @@
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **chrome-devtools-mcp** | 에이전트가 실제 Chrome 브라우저를 열어 네트워크, 콘솔, 성능 프로파일까지 직접 점검하는 구글 공식 MCP 서버. | `MCP` | 63.9k | [github.com/ChromeDevTools/chrome-devtoo...](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| **chrome-devtools-mcp** | 에이전트가 실제 Chrome 브라우저를 열어 네트워크, 콘솔, 성능 프로파일까지 직접 점검하는 구글 공식 MCP 서버 (BSD-3-Clause). | `MCP` | 63.9k | [github.com/ChromeDevTools/chrome-devtoo...](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | **vercel-labs/agent-desktop** | OS 접근성 트리를 읽어 AI 에이전트가 Mac·Windows·Linux 데스크톱 앱을 직접 조작하도록 돕는 오픈소스 CLI·스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 29.2k | [github.com/vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) |
 | **vercel-labs/agent-browser** | 에이전트가 셸 명령으로 웹 브라우저를 간결하게 탐색·조작할 수 있도록 만든 CLI 도구. | `Tool/CLI` | 56.5k | [github.com/vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) |
 | **browser-use** | LLM 에이전트가 웹 브라우저의 클릭·입력·스크롤 작업을 자율적으로 수행하도록 연결하는 오픈소스 프레임워크. | `Framework/Harness` | 123.8k | [github.com/browser-use/browser-use](https://github.com/browser-use/browser-use) |

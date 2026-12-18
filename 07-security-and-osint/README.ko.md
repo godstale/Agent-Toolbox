@@ -29,7 +29,7 @@
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
 | **Craft Anything** | 외부 동작과 화면을 관찰해 클린룸(Study→Build→Check) 방식으로 분석·재구현하는 Rust 기반 MCP·CLI 엔진 (저작권·약관 준수 필수). ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `MCP` | 53.8k | [github.com/storytold/craft-anything](https://github.com/storytold/craft-anything) |
-| **REA (Reverse Engineer Anything)** | 실행 파일·앱·웹사이트의 구조와 동작 원리를 로컬에서 분석하는 역공학 MCP 도구 겸 스킬 (법·라이선스 확인 필수). ([심층 가이드](https://godstale.mycafe24.com/?p=1113)) | `MCP` | 503.5k | [github.com/morluto/rea](https://github.com/morluto/rea) |
+| **REA (Reverse Engineer Anything)** | 실행 파일·앱·웹사이트의 구조와 동작 원리를 로컬에서 분석하는 역공학 MCP 도구 겸 스킬 (법·라이선스 확인 필수). ([심층 가이드](https://godstale.mycafe24.com/?p=1113)) | `MCP` | 503.6k | [github.com/morluto/rea](https://github.com/morluto/rea) |
 | **reverse-skill** | IDA, Ghidra 같은 역공학·모의침투 워크플로우 스킬 20여 개를 단일 라우터로 연결한 스킬 모음. | `Skill` | 46.6k | [github.com/zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) |
 | **Ghidra** | 미국 국가안보국(NSA)이 오픈소스로 공개한 대표 소프트웨어 리버스 엔지니어링 분석 프레임워크. | `App` | 103.4k | [github.com/NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) |
 

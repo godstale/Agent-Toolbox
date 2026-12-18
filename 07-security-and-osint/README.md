@@ -29,7 +29,7 @@
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
 | **Craft Anything** | Rust-based MCP and CLI engine performing clean-room (Study→Build→Check) software analysis and reconstruction (respect copyright/ToS). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `MCP` | 53.8k | [github.com/storytold/craft-anything](https://github.com/storytold/craft-anything) |
-| **REA (Reverse Engineer Anything)** | Local-first MCP tool and skill for analyzing binaries, apps, and websites (verify legal and license scope). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1113)) | `MCP` | 503.5k | [github.com/morluto/rea](https://github.com/morluto/rea) |
+| **REA (Reverse Engineer Anything)** | Local-first MCP tool and skill for analyzing binaries, apps, and websites (verify legal and license scope). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1113)) | `MCP` | 503.6k | [github.com/morluto/rea](https://github.com/morluto/rea) |
 | **reverse-skill** | Single-router skill collection unifying 20+ reverse-engineering and pentesting workflows for IDA and Ghidra. | `Skill` | 46.6k | [github.com/zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) |
 | **Ghidra** | Open-source software reverse-engineering framework developed by the NSA. | `App` | 103.4k | [github.com/NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) |
 

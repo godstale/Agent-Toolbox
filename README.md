@@ -7,7 +7,7 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-280-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-286-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
 
 > ⭐ GitHub star counts as of `2026-12-18` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
@@ -45,11 +45,11 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
 | 💻 **Coding & Dev Workflows** | 86 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
-| ⚡ **Productivity, Collaboration & Business** | 41 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
-| 🎨 **Media, Design & Creative** | 65 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
+| ⚡ **Productivity, Collaboration & Business** | 42 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
+| 🎨 **Media, Design & Creative** | 67 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
 | 🎮 **Game Dev & Assets** | 16 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
 | 📚 **Education, Learning & Research** | 18 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
-| 🖥️ **Local AI, Serving & Infrastructure** | 40 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
+| 🖥️ **Local AI, Serving & Infrastructure** | 43 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 14 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
 ## 📋 Quick Browse
@@ -99,7 +99,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Graphify** | Lightweight CLI and skill converting code, docs, and PDFs into a queryable local Tree-sitter knowledge graph. | [Link](https://github.com/Graphify-Labs/graphify) |
 | **Archify** | Converts codebases or system descriptions into clear architecture diagrams automatically. | [Link](https://github.com/tt-a1i/archify) |
 | **NVIDIA SkillEvaluator** | Multi-tier open-source framework from NVIDIA to validate agent skills (SKILL.md) for schema, security, and behavioral lift. | [Link](https://github.com/NVIDIA/SkillEvaluator) |
-| **chrome-devtools-mcp** | Official Google MCP server letting agents open real Chrome DevTools to inspect network, console, and performance. | [Link](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| **chrome-devtools-mcp** | Official Google MCP server letting agents open real Chrome DevTools to inspect network, console, and performance (BSD-3-Clause). | [Link](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | **vercel-labs/agent-desktop** | Open-source Rust CLI and skill letting agents operate macOS, Windows, and Linux desktop apps via OS accessibility trees. | [Link](https://github.com/vercel-labs/agent-desktop) |
 | **vercel-labs/agent-browser** | Minimal CLI enabling AI agents to navigate and interact with web browsers through shell commands. | [Link](https://github.com/vercel-labs/agent-browser) |
 | **browser-use** | Open-source Python framework enabling LLM agents to autonomously click, type, and navigate web pages. | [Link](https://github.com/browser-use/browser-use) |
@@ -153,7 +153,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>⚡ Productivity, Collaboration & Business (41)</strong> — click to expand</summary>
+<summary><strong>⚡ Productivity, Collaboration & Business (42)</strong> — click to expand</summary>
 
 👉 [Open full category page (`02-productivity-and-business/README.md`)](02-productivity-and-business/README.md)
 
@@ -200,11 +200,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **AFFiNE** | Open-source knowledge management app combining docs and whiteboards with local-first storage and MCP document access (core MIT, parts of the server under a separate license). | [Link](https://github.com/toeverything/AFFiNE) |
 | **LangBot** | Open-source bot platform that connects AI agents, workflows, knowledge bases, and plugins to Discord, Slack, LINE, Telegram, WeChat, and other messengers (Apache-2.0). | [Link](https://github.com/langbot-app/LangBot) |
 | **Claude Explore** | Claude web and desktop beta feature for browsing curated public and org-shared artifacts, then cloning one with "Make your own" and editing it by chat. | [Link](https://claude.ai/explore) |
+| **Knowledge Wiki (Anthropic Quickstart)** | Anthropic's Managed Agents reference notebook (MIT) that reads a document set once into a markdown knowledge wiki keeping sources and conflicts, then lets a small model answer read-only (cost savings are Anthropic's own benchmark figures). | [Link](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) |
 
 </details>
 
 <details>
-<summary><strong>🎨 Media, Design & Creative (65)</strong> — click to expand</summary>
+<summary><strong>🎨 Media, Design & Creative (67)</strong> — click to expand</summary>
 
 👉 [Open full category page (`03-media-and-creative/README.md`)](03-media-and-creative/README.md)
 
@@ -275,6 +276,8 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Gemini Nano Banana 3** | Google's image model that edits individual objects, splits images into 3-6 RGBA layers, outputs layered SVG with live text, applies exact HEX colors and fonts, and upscales up to 8K. | [Link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) |
 | **Real-ESRGAN** | BSD-3-Clause AI upscaler that enlarges low-resolution illustrations and photos 4x or more locally, with portable executables (maintenance paused since August 2024). | [Link](https://github.com/xinntao/Real-ESRGAN) |
 | **UI Pattern Atlas** | MIT Korean-first UI/UX dictionary: search 604 patterns and 65 comparisons by name, look, or service, copy React/Tailwind code, and connect its free MCP server (site: ui-pattern-atlas.pages.dev). | [Link](https://github.com/ydj515/ui-pattern-atlas) |
+| **Gestalt** | Design orchestration service that acts as creative director and directs coding and asset models to implement web UIs instead of writing code itself (sign up and use via API key; benchmark ranking is the developer's own claim). | [Link](https://gestalt.stream) |
+| **Handy** | Free open-source desktop dictation app (macOS, Windows, Linux; MIT) that records speech with a hotkey and types the text completely offline (site: handy.computer). | [Link](https://github.com/cjpais/Handy) |
 
 </details>
 
@@ -333,7 +336,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>🖥️ Local AI, Serving & Infrastructure (40)</strong> — click to expand</summary>
+<summary><strong>🖥️ Local AI, Serving & Infrastructure (43)</strong> — click to expand</summary>
 
 👉 [Open full category page (`06-local-ai-and-infra/README.md`)](06-local-ai-and-infra/README.md)
 
@@ -379,6 +382,9 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Qwen4-35B-A3B GSQ-RCO GGUF** | Apache-2.0 model repo where ISTA-DASLab compresses Qwen4-35B-A3B to 2.75-4.50-bit GGUF with non-uniform GSQ and RCO quantization, plus BF16 n-gram SSD offloading. | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 | **GSQ (Gumbel-Softmax Quantization)** | Apache-2.0 post-training quantization toolkit that jointly learns per-coordinate grid assignments and group scales to cut accuracy loss at 1-3 bits, compatible with INT kernels and GGUF K-Quants. | [Link](https://github.com/IST-DASLab/GSQ) |
 | **RCO (Riemannian Constrained Optimization)** | Apache-2.0 optimization tool that allocates quantization bits and pruning per tensor by sensitivity while meeting an exact target file-size budget. | [Link](https://github.com/IST-DASLab/RCO) |
+| **Unsloth Qwen4-35B-A3B GGUF** | Unsloth's GGUF quantizations of Qwen4-35B-A3B for local inference (Apache-2.0, 36M+ Hugging Face downloads). | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
+| **loopedqwen** | Repo with the code, benchmark evidence, and reproduction steps for the Looped Qwen4 experiment that re-runs middle layers of Qwen4-35B-A3B (MIT; the repo description still carries the earlier Qwen3.8 MLX experiment name). | [Link](https://github.com/jasontitus/loopedqwen) |
+| **Amazon Ergo** | Amazon FMR's open-weight MoE model for software engineering and agentic work (1.1T parameters, 55B active, 1M-token context; MXFP4 is about 626GB under a custom license, so personal local use is impractical). | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
 
 </details>
 
