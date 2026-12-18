@@ -7,9 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-272-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--11-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-280-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
 
-> ⭐ GitHub star counts as of `2026-12-11` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
+> ⭐ GitHub star counts as of `2026-12-18` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -22,10 +22,10 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 ## 🔥 Latest AI Agent Trends
 
+- **Agent Workspace Apps: Orca, Paseo & T3 Code Run Many Coding Agents in One Place**: Workspace apps that run several coding agents such as Claude Code and Codex in one place, rather than being agents themselves, are drawing attention together. Orca reuses your existing subscriptions and adds role-based bot teams and a built-in browser, Paseo keeps a local daemon you direct remotely from mobile or web and uses Paseo Hub to route GitHub and Slack events, and T3 Code layers inline charts and guest-link collaboration on a chat UI. Competition is moving from the agent itself to the workspace that ties many agents together. — [Deep Dive (KR)](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)
 - **Local Inference Engines Surge with Qwen4: Tuned per Hardware and Memory Layout**: Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading, so the choice is shifting from one generic engine to the engine that fits your machine. All speed figures are the authors' own measurements. — [Deep Dive (KR)](https://godstale.mycafe24.com/local-ai-inference-engines-comparison-2026-guide/)
 - **Generative UI: Agent Answers Rendered as Charts, Forms & Cards**: Thesys's OpenUI (MIT, 20,000+ GitHub stars) has the LLM stream OpenUI Lang, a token-saving language, instead of long markdown, so the client renders charts, forms, and cards from registered components only (up to 67% fewer tokens than JSON, by the vendor's own figures), including React, mobile, Slack, and Discord cards. As Juice-1, a design-specialized model, plugs into coding agents as a frontend design layer through MCP, agent output is shifting from text to interactive UI. — [Deep Dive (KR)](https://godstale.mycafe24.com/openui-thesysdev-generative-ui-openui-lang-guide/)
-- **Token-Saving & Verification Layers Around Coding Agents**: Headroom compresses tool outputs, logs, and RAG chunks locally before they reach the LLM (21-57% fewer input tokens in its own benchmarks), Ponytail curbs verbose code, and Cloudflare's security-audit skill has a separate agent try to refute each finding so only confirmed vulnerabilities are reported. Helper layers that trim cost and raise quality, rather than the agent itself, are taking hold fast. — [Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)
-- **Open-Source Game Dev & Sprite Asset Pipelines**: Beyond pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, and Pixelbolt, plinkfx now generates 274 code-parametrized sound effects (sounds CC0, code MIT), so open-source pipelines for generating and cleaning 2D game sprites, VFX, and SFX with agents keep growing fast. — [Deep Dive (KR)](https://godstale.mycafe24.com/solo-game-dev-free-open-source-tools-plinkfx-pixelfx-realesrgan-guide/)
+- **Open-Source Game Dev & Sprite Asset Pipelines**: Beyond pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt, and plinkfx, pixelcore now builds pixel art and HTML games from WebGL2 code with no image-generation AI, so open-source pipelines for generating and cleaning 2D game sprites, VFX, and SFX with agents keep growing fast. — [Deep Dive (KR)](https://godstale.mycafe24.com/ai-game-asset-skills-pixelcore-agent-sprite-forge-guide/)
 
 ## 📖 Claude Code Usage Guides & Changelog Handbook
 
@@ -44,12 +44,12 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 85 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
-| ⚡ **Productivity, Collaboration & Business** | 39 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
+| 💻 **Coding & Dev Workflows** | 86 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| ⚡ **Productivity, Collaboration & Business** | 41 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
 | 🎨 **Media, Design & Creative** | 65 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
-| 🎮 **Game Dev & Assets** | 15 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
-| 📚 **Education, Learning & Research** | 17 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
-| 🖥️ **Local AI, Serving & Infrastructure** | 37 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
+| 🎮 **Game Dev & Assets** | 16 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
+| 📚 **Education, Learning & Research** | 18 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
+| 🖥️ **Local AI, Serving & Infrastructure** | 40 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 14 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
 ## 📋 Quick Browse
@@ -57,7 +57,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (85)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (86)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -148,11 +148,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **ICM Architect** | MIT agent skill that designs agent workflows as numbered folders and Markdown files, or restructures an existing folder that way. | [Link](https://github.com/RinDig/icm-architect) |
 | **OpenCLI** | Apache-2.0 tool that drives your logged-in Chrome session through an extension and local daemon, turning 170+ websites into CLI commands with JSON output (check each site's terms). | [Link](https://github.com/jackwener/OpenCLI) |
 | **Laravel for Rust** | Full-stack Rust web framework on Tokio and Axum from the Laravel team (MIT, early 0.x release). | [Link](https://github.com/laravel/rust) |
+| **Paseo Hub** | Self-hosted automation control plane that routes GitHub, Linear, Slack, and Discord events and schedules into agent sessions on local Paseo daemons (Apache-2.0). | [Link](https://github.com/getpaseo/hub) |
 
 </details>
 
 <details>
-<summary><strong>⚡ Productivity, Collaboration & Business (39)</strong> — click to expand</summary>
+<summary><strong>⚡ Productivity, Collaboration & Business (41)</strong> — click to expand</summary>
 
 👉 [Open full category page (`02-productivity-and-business/README.md`)](02-productivity-and-business/README.md)
 
@@ -197,6 +198,8 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **AI Job Search** | Local job-search framework built on Claude Code and LaTeX that evaluates postings, tailors CVs and cover letters, and preps interviews (MIT). | [Link](https://github.com/ai-job-search-dev/ai-job-search) |
 | **Headroom** | Library, local proxy, and MCP server that compresses tool outputs, logs, JSON, and RAG chunks before they reach the LLM to cut input tokens (Apache-2.0; savings are the maintainers' own benchmarks). | [Link](https://github.com/headroomlabs-ai/headroom) |
 | **AFFiNE** | Open-source knowledge management app combining docs and whiteboards with local-first storage and MCP document access (core MIT, parts of the server under a separate license). | [Link](https://github.com/toeverything/AFFiNE) |
+| **LangBot** | Open-source bot platform that connects AI agents, workflows, knowledge bases, and plugins to Discord, Slack, LINE, Telegram, WeChat, and other messengers (Apache-2.0). | [Link](https://github.com/langbot-app/LangBot) |
+| **Claude Explore** | Claude web and desktop beta feature for browsing curated public and org-shared artifacts, then cloning one with "Make your own" and editing it by chat. | [Link](https://claude.ai/explore) |
 
 </details>
 
@@ -276,7 +279,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>🎮 Game Dev & Assets (15)</strong> — click to expand</summary>
+<summary><strong>🎮 Game Dev & Assets (16)</strong> — click to expand</summary>
 
 👉 [Open full category page (`04-game-dev/README.md`)](04-game-dev/README.md)
 
@@ -297,11 +300,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Quixel Megascans (Fab)** | Complete library of ~23,000 photorealistic 3D scans, surfaces, decals, and foliage available free on Epic Games' Fab. | [Link](https://www.fab.com/sellers/Quixel) |
 | **OpenGame** | Open-source game studio that adds web-game templates, automated playtesting, and trailer-rendering MCP tools to 22 local coding agents such as Claude Code, Codex, and Cursor (Apache-2.0, early 0.0.1). | [Link](https://github.com/nexu-io/opengame) |
 | **plinkfx** | Open-source library of 274 code-parametrized sound effects (4 takes each) with a 3.1 kB web player, WAV/OGG CLI, and 30 ms duplicate suppression (sounds CC0 1.0, code MIT). | [Link](https://github.com/maximilianfeix/plinkfx) |
+| **pixelcore** | MIT agent skill that makes lit, shadowed pixel art, looping animations, and playable HTML games from code and a WebGL2 engine alone, with no image or video generation AI. | [Link](https://github.com/xikhar/pixelcore) |
 
 </details>
 
 <details>
-<summary><strong>📚 Education, Learning & Research (17)</strong> — click to expand</summary>
+<summary><strong>📚 Education, Learning & Research (18)</strong> — click to expand</summary>
 
 👉 [Open full category page (`05-education-and-research/README.md`)](05-education-and-research/README.md)
 
@@ -324,11 +328,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **MedGemma 2** | Google's open-weight healthcare AI model built on Gemma 4 (26B MoE and edge E4B) with EHR tool calling (SQL/FHIR) and evidence citations. | [Link](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) |
 | **CellGemma** | Google DeepMind's open biology foundation model trained on 564M+ cell states to predict cell responses to drugs and gene edits. | [Link](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) |
 | **Anthropic Formal Math** | Anthropic research repository (Apache-2.0) publishing preliminary Claude-written math and theory papers with Lean 4 proofs; machine checking confirms proof consistency with the formal statement, not peer review. | [Link](https://github.com/anthropics/formal-math) |
+| **asd-ste100-skill** | MIT Claude Code skill that applies the ASD-STE100 Simplified Technical English rules to rewrite ambiguous, wordy English docs and agent instructions without losing information. | [Link](https://github.com/danyuchn/asd-ste100-skill) |
 
 </details>
 
 <details>
-<summary><strong>🖥️ Local AI, Serving & Infrastructure (37)</strong> — click to expand</summary>
+<summary><strong>🖥️ Local AI, Serving & Infrastructure (40)</strong> — click to expand</summary>
 
 👉 [Open full category page (`06-local-ai-and-infra/README.md`)](06-local-ai-and-infra/README.md)
 
@@ -371,6 +376,9 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Project Maya** | MIT local inference package running very large MoE models on anything from one 8GB GPU up to 16 GPUs, with its own quantization tiers and a web dashboard. | [Link](https://github.com/mw00/project-maya) |
 | **DwarfStar (ds4)** | Local inference engine written in C by Redis creator antirez, focused on DeepSeek V4 and GLM-5 (Metal, CUDA, ROCm, and two-Mac RDMA; MIT). | [Link](https://github.com/antirez/ds4) |
 | **TensorFold** | Apache-2.0 inference engine shipped as a single Zig binary (no Python or MLX) with Metal, CUDA, and ROCm kernels and exact speculative decoding. | [Link](https://github.com/ashhart/TensorFold) |
+| **Qwen4-35B-A3B GSQ-RCO GGUF** | Apache-2.0 model repo where ISTA-DASLab compresses Qwen4-35B-A3B to 2.75-4.50-bit GGUF with non-uniform GSQ and RCO quantization, plus BF16 n-gram SSD offloading. | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
+| **GSQ (Gumbel-Softmax Quantization)** | Apache-2.0 post-training quantization toolkit that jointly learns per-coordinate grid assignments and group scales to cut accuracy loss at 1-3 bits, compatible with INT kernels and GGUF K-Quants. | [Link](https://github.com/IST-DASLab/GSQ) |
+| **RCO (Riemannian Constrained Optimization)** | Apache-2.0 optimization tool that allocates quantization bits and pruning per tensor by sensitivity while meeting an exact target file-size budget. | [Link](https://github.com/IST-DASLab/RCO) |
 
 </details>
 

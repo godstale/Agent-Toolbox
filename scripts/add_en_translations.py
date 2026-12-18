@@ -11,6 +11,10 @@ DATA_FILE = ROOT / "data" / "tools.json"
 
 TRENDS_EN = [
     (
+        "Agent Workspace Apps: Orca, Paseo & T3 Code Run Many Coding Agents in One Place",
+        "Workspace apps that run several coding agents such as Claude Code and Codex in one place, rather than being agents themselves, are drawing attention together. Orca reuses your existing subscriptions and adds role-based bot teams and a built-in browser, Paseo keeps a local daemon you direct remotely from mobile or web and uses Paseo Hub to route GitHub and Slack events, and T3 Code layers inline charts and guest-link collaboration on a chat UI. Competition is moving from the agent itself to the workspace that ties many agents together.",
+    ),
+    (
         "Local Inference Engines Surge with Qwen4: Tuned per Hardware and Memory Layout",
         "Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading, so the choice is shifting from one generic engine to the engine that fits your machine. All speed figures are the authors' own measurements.",
     ),
@@ -19,12 +23,8 @@ TRENDS_EN = [
         "Thesys's OpenUI (MIT, 20,000+ GitHub stars) has the LLM stream OpenUI Lang, a token-saving language, instead of long markdown, so the client renders charts, forms, and cards from registered components only (up to 67% fewer tokens than JSON, by the vendor's own figures), including React, mobile, Slack, and Discord cards. As Juice-1, a design-specialized model, plugs into coding agents as a frontend design layer through MCP, agent output is shifting from text to interactive UI.",
     ),
     (
-        "Token-Saving & Verification Layers Around Coding Agents",
-        "Headroom compresses tool outputs, logs, and RAG chunks locally before they reach the LLM (21-57% fewer input tokens in its own benchmarks), Ponytail curbs verbose code, and Cloudflare's security-audit skill has a separate agent try to refute each finding so only confirmed vulnerabilities are reported. Helper layers that trim cost and raise quality, rather than the agent itself, are taking hold fast.",
-    ),
-    (
         "Open-Source Game Dev & Sprite Asset Pipelines",
-        "Beyond pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, and Pixelbolt, plinkfx now generates 274 code-parametrized sound effects (sounds CC0, code MIT), so open-source pipelines for generating and cleaning 2D game sprites, VFX, and SFX with agents keep growing fast.",
+        "Beyond pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt, and plinkfx, pixelcore now builds pixel art and HTML games from WebGL2 code with no image-generation AI, so open-source pipelines for generating and cleaning 2D game sprites, VFX, and SFX with agents keep growing fast.",
     ),
 ]
 

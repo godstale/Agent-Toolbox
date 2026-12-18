@@ -13,6 +13,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Juice-1 link (2026-12-10):** `juice-1.com` no longer resolves; the entry now points to the official `https://tryjuice.ai/` and links the new Korean deep dive.
 
 ### Added
+- **8 new entries** (catalog: **272 → 280 tools**, 2026-12-18 update), each linked to its Korean deep-dive post and checked against its GitHub repo or Hugging Face page:
+  - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +1):** `Paseo Hub` — self-hosted automation control plane for Paseo daemons.
+  - **⚡ Productivity, Collaboration & Business (`02-productivity-and-business`, +2):** `LangBot` — messenger bot platform for AI agents (Discord, Slack, LINE, Telegram, WeChat); `Claude Explore` — Claude beta page for cloning and remixing public or org artifacts.
+  - **🎮 Game Dev & Assets (`04-game-dev`, +1):** `pixelcore` — WebGL2 code-only pixel art and HTML game skill.
+  - **📚 Education, Research & Learning (`05-education-and-research`, +1):** `asd-ste100-skill` — Simplified Technical English rewriting skill for agent-facing English.
+  - **🖥️ Local AI, Serving & Infrastructure (`06-local-ai-and-infra`, +3):** `Qwen4-35B-A3B GSQ-RCO GGUF` model repo, plus the `GSQ` and `RCO` quantization tools (both ship runnable code).
+  - Skipped as already listed: Decepticon, Context Mode, Agent Sprite Forge, PixelFX, Orca, Paseo, T3 Code.
+- **Star refresh (2026-12-18):** 240 entries (240 of 241 repos) updated, 1 repo not found (`kyopark2014/llm-agent-book`, HTTP 404). `stars_week_delta` is now filled for 234 entries against the 2026-12-11 snapshot.
+- **Trends (2026-12-18):** added a coding-agent workspace apps bullet (Orca, Paseo, T3 Code; EN and KO) linking the comparison guide, refreshed the game dev bullet with pixelcore, and dropped the stalest bullet (token-saving layers).
 - **8 new entries** (catalog: **264 → 272 tools**, 2026-12-11 update), each linked to its Korean deep-dive post and checked against its GitHub repo:
   - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +3):** `ICM Architect` — folder-and-Markdown agent workflow skill; `OpenCLI` — turns websites into CLI commands through your logged-in Chrome; `Laravel for Rust` — early 0.x full-stack Rust web framework.
   - **🎨 Media, Design & Creative (`03-media-and-creative`, +1):** `UI Pattern Atlas` — searchable UI/UX pattern dictionary with React/Tailwind code and an MCP server (listed by its GitHub repo; site ui-pattern-atlas.pages.dev).
