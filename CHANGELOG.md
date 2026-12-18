@@ -11,16 +11,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Fixed
 - **Moved GitHub repos (2026-12-07):** `Ponytail` → `https://github.com/DietrichGebert/ponytail` and `HyperFrames` → `https://github.com/heygen-com/hyperframes` (old URLs returned 404); star counts refreshed (5 other 404 entries left unchanged).
 - **Juice-1 link (2026-12-10):** `juice-1.com` no longer resolves; the entry now points to the official `https://tryjuice.ai/` and links the new Korean deep dive.
+- **chrome-devtools-mcp license (2026-12-18):** description now states the BSD-3-Clause license (an earlier deep dive listed Apache-2.0). AFFiNE (mixed license) and AutoClip (`zhouxiaoka/autoclip`) were already correct.
 
 ### Added
-- **9 new entries** (catalog: **280 → 289 tools**, 2026-12-18 second update), each linked to its Korean deep-dive post and checked against its GitHub repo, Hugging Face page, or project page:
+- **6 new entries** (catalog: **280 → 286 tools**, 2026-12-18 second pass), each linked to its Korean deep-dive post and checked against its GitHub repo, Hugging Face page or site:
+  - **⚡ Productivity, Collaboration & Business (`02-productivity-and-business`, +1):** `Knowledge Wiki (Anthropic Quickstart)` — markdown knowledge wiki reference notebook for Managed Agents (MIT).
+  - **🎨 Media, Design & Creative (`03-media-and-creative`, +2):** `Gestalt` — design orchestration service that directs coding and asset models (sign-up required); `Handy` — offline open-source dictation app (MIT, listed by its GitHub repo; site handy.computer).
+  - **🖥️ Local AI, Serving & Infrastructure (`06-local-ai-and-infra`, +3):** `Unsloth Qwen4-35B-A3B GGUF`, `loopedqwen` (Looped Qwen4 code and benchmark repo), and `Amazon Ergo` (1.1T MoE open weights, custom license).
+  - Skipped: `MiniMax M4` (no official open weights or model page yet), and the already listed Qwen4-35B-A3B, Qwen4 EXL3 16GB, Cohere Transcribe 2 and Nano, OpenUI, Juice-1, OpenWorker, QM, AFFiNE, Stitch Skills, diagram-design, awesome-design-md, last30days-skill, AutoClip, Heretic, formal-math, Claude Code.
+- **Star refresh (2026-12-18, second run):** 243 entries (242 of 243 repos) updated, 1 repo not found (`kyopark2014/llm-agent-book`, HTTP 404, previous value kept). `stars_week_delta` is filled for 235 entries against the 2026-12-11 snapshot (the newest one at least 7 days old); the rest are new this week, org pages, or not on GitHub. Entries pointing to a sub-folder of a repo show that repo's stars.
+- **9 new entries** (catalog: **286 → 295 tools**, 2026-12-18 third update), each linked to its Korean deep-dive post and checked against its GitHub repo, Hugging Face page, or project page:
   - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +3):** `better-claude` and `claude-code-mods (hamzafer)` — Claude Code mod and plugin collections; `awesome-claude-code-mods` — directory of 9,500+ Claude Code mods with access info shown before install.
   - **🎨 Media, Design & Creative (`03-media-and-creative`, +3):** `Pocket City` — skill that builds offline 3D hand-drawn mini maps from OpenStreetMap data; `MiniMax H3` — open-weight multimodal video model; `FreeVideo` — runs MiniMax H3 locally from 8 GB VRAM.
   - **📚 Education, Research & Learning (`05-education-and-research`, +1):** `Game-Anything` — skill that turns a concept into an interactive browser game.
   - **🖥️ Local AI, Serving & Infrastructure (`06-local-ai-and-infra`, +2):** `Amperite` (Basalt port to NVIDIA Ampere / RTX 30) and `Basalt-Ada` (community fork for Ada / RTX 40).
   - Skipped as already listed: Basalt, agent-desktop, text-to-cad (now linked to its new deep dive), DeepSeek Harness and DSH Desktop (one combined entry), Matt Pocock Skills, Archify, diagram-design, Ponytail, WaterMarks-Remover, MoneyPrinterTurbo, OmniRoute.
-- **Star refresh (2026-12-18, second run):** 247 entries (247 of 248 repos) updated, 1 repo not found (`kyopark2014/llm-agent-book`, HTTP 404); `stars_week_delta` filled against the 2026-12-11 snapshot and the day's snapshot replaced.
-- **Trends (2026-12-18, second run):** added a Claude Code mods ecosystem bullet, refreshed the local inference engine bullet with Amperite and Basalt-Ada (RTX 30 / 40), linked the new deep dives (EN and KO), and dropped the stalest bullet (generative UI).
+- **Star refresh (2026-12-18, third run):** 249 entries (249 of 250 repos) updated, 1 repo not found (`kyopark2014/llm-agent-book`, HTTP 404); `stars_week_delta` filled against the 2026-12-11 snapshot and the day's snapshot replaced.
+- **Trends (2026-12-18, third run):** added a Claude Code mods ecosystem bullet, refreshed the local inference engine bullet with Amperite and Basalt-Ada (RTX 30 / 40), linked the new deep dives (EN and KO), and dropped the stalest bullet (generative UI).
 - **8 new entries** (catalog: **272 → 280 tools**, 2026-12-18 update), each linked to its Korean deep-dive post and checked against its GitHub repo or Hugging Face page:
   - **💻 Coding & Dev Workflows (`01-coding-and-dev`, +1):** `Paseo Hub` — self-hosted automation control plane for Paseo daemons.
   - **⚡ Productivity, Collaboration & Business (`02-productivity-and-business`, +2):** `LangBot` — messenger bot platform for AI agents (Discord, Slack, LINE, Telegram, WeChat); `Claude Explore` — Claude beta page for cloning and remixing public or org artifacts.

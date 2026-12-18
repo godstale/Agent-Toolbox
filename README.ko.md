@@ -7,7 +7,7 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-289-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-295-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
 
 > ⭐ GitHub 스타 수 기준일: `2026-12-18` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
@@ -45,11 +45,11 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
 | 💻 **IT · 코딩 & 개발 워크플로우** | 89개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
-| ⚡ **생산성 · 협업 & 비즈니스** | 41개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
-| 🎨 **미디어 · 디자인 & 크리에이티브** | 68개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
+| ⚡ **생산성 · 협업 & 비즈니스** | 42개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
+| 🎨 **미디어 · 디자인 & 크리에이티브** | 70개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
 | 🎮 **게임 개발 & 에셋 제작** | 16개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
 | 📚 **교육 · 학습 & 연구** | 19개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
-| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 42개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
+| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 45개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
 | 🛡️ **보안 · 역공학 & OSINT** | 14개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
 
 ## 📋 전체 목록 한눈에 보기 (Quick Browse)
@@ -99,7 +99,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Graphify** | 코드·문서·PDF를 로컬 Tree-sitter 기반 지식 그래프로 매핑해 에이전트 탐색 비용을 줄여주는 CLI 및 스킬. | [링크](https://github.com/Graphify-Labs/graphify) |
 | **Archify** | 코드베이스나 시스템 설명을 분석해 아키텍처 다이어그램으로 자동 변환하는 도구. | [링크](https://github.com/tt-a1i/archify) |
 | **NVIDIA SkillEvaluator** | AI 에이전트 스킬(SKILL.md)의 스키마·보안·실제 성능 향상 효과를 다단계로 검증하는 NVIDIA 오픈소스 평가 프레임워크. | [링크](https://github.com/NVIDIA/SkillEvaluator) |
-| **chrome-devtools-mcp** | 에이전트가 실제 Chrome 브라우저를 열어 네트워크, 콘솔, 성능 프로파일까지 직접 점검하는 구글 공식 MCP 서버. | [링크](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| **chrome-devtools-mcp** | 에이전트가 실제 Chrome 브라우저를 열어 네트워크, 콘솔, 성능 프로파일까지 직접 점검하는 구글 공식 MCP 서버 (BSD-3-Clause). | [링크](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | **vercel-labs/agent-desktop** | OS 접근성 트리를 읽어 AI 에이전트가 Mac·Windows·Linux 데스크톱 앱을 직접 조작하도록 돕는 오픈소스 CLI·스킬. | [링크](https://github.com/vercel-labs/agent-desktop) |
 | **vercel-labs/agent-browser** | 에이전트가 셸 명령으로 웹 브라우저를 간결하게 탐색·조작할 수 있도록 만든 CLI 도구. | [링크](https://github.com/vercel-labs/agent-browser) |
 | **browser-use** | LLM 에이전트가 웹 브라우저의 클릭·입력·스크롤 작업을 자율적으로 수행하도록 연결하는 오픈소스 프레임워크. | [링크](https://github.com/browser-use/browser-use) |
@@ -156,7 +156,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (41개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (42개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`02-productivity-and-business/README.ko.md`)](02-productivity-and-business/README.ko.md)
 
@@ -203,11 +203,12 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **AFFiNE** | 문서 정리와 화이트보드를 하나로 통합하고 로컬 우선 저장·MCP 문서 연동을 지원하는 오픈소스 지식 관리 앱(코어 MIT, 서버 일부 별도 라이선스). | [링크](https://github.com/toeverything/AFFiNE) |
 | **LangBot** | Discord·Slack·LINE·Telegram·WeChat 등 메신저에 AI 에이전트와 워크플로·지식베이스·플러그인을 연결하는 오픈소스 봇 플랫폼 (Apache-2.0). | [링크](https://github.com/langbot-app/LangBot) |
 | **Claude Explore** | Anthropic이 엄선한 공개 아티팩트와 사내 공유 아티팩트를 둘러보고 '내 버전 만들기'로 복제해 대화로 수정할 수 있는 클로드 웹·데스크톱 베타 기능. | [링크](https://claude.ai/explore) |
+| **Knowledge Wiki (Anthropic Quickstart)** | 문서 묶음을 한 번 읽어 출처·충돌 정보를 남긴 마크다운 지식 위키로 만들어 두고 소형 모델이 읽기 전용으로 답하게 하는 Anthropic의 Managed Agents 참조 구현 노트북(MIT, 비용 절감 수치는 Anthropic 자체 벤치마크). | [링크](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) |
 
 </details>
 
 <details>
-<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (68개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (70개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`03-media-and-creative/README.ko.md`)](03-media-and-creative/README.ko.md)
 
@@ -278,6 +279,8 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Gemini Nano Banana 3** | 객체 개별 분리 편집, 3~6개 RGBA 레이어 분해, 라이브 텍스트 편집 가능 SVG 출력, HEX 색상·지정 폰트 제어, 최대 8K 업스케일을 지원하는 구글의 이미지 생성·편집 모델. | [링크](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) |
 | **Real-ESRGAN** | 저해상도 일러스트·배경 이미지를 로컬에서 4배 이상 고해상도로 복원·확대하는 BSD-3-Clause 오픈소스 AI 업스케일러(2024년 8월 이후 업데이트 중단). | [링크](https://github.com/xinntao/Real-ESRGAN) |
 | **UI Pattern Atlas** | 604개 UI·UX 패턴과 65쌍 비교를 한글·생김새·서비스명으로 찾고 React/Tailwind 코드 복사와 무료 MCP 서버를 쓰는 오픈소스 UI 사전(MIT, 사이트: ui-pattern-atlas.pages.dev). | [링크](https://github.com/ydj515/ui-pattern-atlas) |
+| **Gestalt** | 직접 코드를 짜는 대신 크리에이티브 디렉터로서 코딩·에셋 모델에 구현을 지시해 웹 UI를 만드는 디자인 오케스트레이션 서비스 (가입 후 API 키로 사용, 벤치마크 순위는 개발사 발표 기준). | [링크](https://gestalt.stream) |
+| **Handy** | 단축키로 음성을 녹음해 완전 오프라인으로 텍스트를 입력해 주는 무료 오픈소스 받아쓰기 데스크톱 앱 (macOS·Windows·Linux, MIT, 공식 사이트 handy.computer). | [링크](https://github.com/cjpais/Handy) |
 | **Pocket City** | OpenStreetMap 지도 데이터와 AI 리서치로 원하는 동네·랜드마크를 계절·행사 전환이 가능한 오프라인 3D 손그림 미니 지도로 만드는 Claude Code·Codex·Cursor 스킬 (비상업 무료). | [링크](https://april-zhu.com/pocketcity/) |
 | **MiniMax H3** | 텍스트·이미지·영상·오디오 입력을 통합 처리하고 스테레오 오디오가 동기화된 영상을 생성하는 MiniMax의 33B 오픈웨이트 멀티모달 영상 모델 (별도 커뮤니티 라이선스). | [링크](https://huggingface.co/MiniMaxAI/MiniMax-H3) |
 | **FreeVideo** | Video DeltaNet과 int8 최적화로 RTX 30 시리즈 이상 8GB VRAM·16GB RAM PC에서 MiniMax H3 영상·이미지를 로컬 생성하게 해 주는 앱 (Apache-2.0). | [링크](https://github.com/FlashML-org/FreeVideo) |
@@ -340,7 +343,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (42개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (45개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`06-local-ai-and-infra/README.ko.md`)](06-local-ai-and-infra/README.ko.md)
 
@@ -386,6 +389,9 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Qwen4-35B-A3B GSQ-RCO GGUF** | ISTA-DASLab이 GSQ·RCO 비균일 양자화로 Qwen4-35B-A3B를 2.75~4.50비트 GGUF로 압축하고 BF16 n-gram SSD 오프로딩을 지원하는 모델 저장소 (Apache-2.0). | [링크](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 | **GSQ (Gumbel-Softmax Quantization)** | 좌표별 그리드 할당과 그룹 스케일을 함께 학습해 1~3비트 스칼라 양자화의 정확도 손실을 줄이고 GGUF K-Quant와도 호환되는 사후 양자화 도구 (Apache-2.0). | [링크](https://github.com/IST-DASLab/GSQ) |
 | **RCO (Riemannian Constrained Optimization)** | 목표 파일 크기 예산을 정확히 지키면서 텐서별 민감도에 따라 양자화 비트·가지치기를 배분하는 최적화 도구 (Apache-2.0). | [링크](https://github.com/IST-DASLab/RCO) |
+| **Unsloth Qwen4-35B-A3B GGUF** | 로컬 실행용으로 Unsloth가 제공하는 Qwen4-35B-A3B GGUF 양자화 모델 모음 (Apache-2.0, Hugging Face 다운로드 3,600만 회 이상). | [링크](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
+| **loopedqwen** | Qwen4-35B-A3B의 중간 레이어를 반복 통과시키는 Looped Qwen4 실험의 코드·벤치마크 근거·재현 절차 저장소 (MIT, 저장소 설명에는 이전 실험명 Qwen3.8 MLX가 남아 있음). | [링크](https://github.com/jasontitus/loopedqwen) |
+| **Amazon Ergo** | Amazon FMR이 소프트웨어 엔지니어링·에이전트 작업용으로 공개한 1.1조 파라미터(활성 550억)·100만 토큰 문맥 MoE 오픈웨이트 모델 (MXFP4 약 626GB, 커스텀 라이선스라 개인 로컬 실행은 어려움). | [링크](https://huggingface.co/Amazon-FMR/Ergo) |
 | **Amperite** | NVIDIA Blackwell 전용 Basalt 추론 엔진을 Ampere(sm_86, RTX 3060~3090 Ti·A2000~A6000)로 포팅해 .basalt 팩과 멀티 GPU 피어 모드를 지원하는 로컬 LLM 엔진 (MIT). | [링크](https://github.com/Artiik373/amperite) |
 | **Basalt-Ada** | jesdga95/basalt에 NVIDIA Ada Lovelace(RTX 40 시리즈) 지원을 추가한 커뮤니티 포크 로컬 LLM 엔진 (MIT). | [링크](https://github.com/ilfarpro/basalt-ada) |
 

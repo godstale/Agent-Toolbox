@@ -81,7 +81,7 @@
 | **plannotator** | 에이전트가 세운 작업 계획과 코드 변경 사항을 브라우저에서 댓글로 검토해 한 번에 피드백을 돌려보내고, 받은편지함(Inbox)으로 여러 에이전트의 질문·검토 요청을 모아 처리하는 도구. ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | 17.6k | [github.com/backnotprop/plannotator](https://github.com/backnotprop/plannotator) |
 | **Understand-Anything** | 대규모 코드베이스를 멀티 에이전트와 Tree-sitter로 탐색해 지식 그래프와 웹 대시보드로 시각화하는 플러그인. ([심층 가이드](https://godstale.mycafe24.com/?p=801)) | `Skill` | 96.9k | [github.com/Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) |
 | **Graphify** | 코드·문서·PDF를 로컬 Tree-sitter 기반 지식 그래프로 매핑해 에이전트 탐색 비용을 줄여주는 CLI 및 스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=801)) | `Tool/CLI` | 162.3k | [github.com/Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
-| **Archify** | 코드베이스나 시스템 설명을 분석해 아키텍처 다이어그램으로 자동 변환하는 도구. | `Tool/CLI` | 112k | [github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) |
+| **Archify** | 코드베이스나 시스템 설명을 분석해 아키텍처 다이어그램으로 자동 변환하는 도구. | `Tool/CLI` | 112.1k | [github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) |
 | **NVIDIA SkillEvaluator** | AI 에이전트 스킬(SKILL.md)의 스키마·보안·실제 성능 향상 효과를 다단계로 검증하는 NVIDIA 오픈소스 평가 프레임워크. ([심층 가이드](https://godstale.mycafe24.com/?p=1168)) | `Framework/Harness` | 5k | [github.com/NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) |
 | **Gortex** | Tree-sitter(257개 언어)로 코드베이스를 로컬 지식 그래프로 인덱싱해 AI 에이전트의 탐색 성능과 토큰 효율을 높이는 Go 기반 MCP 엔진. | `MCP` | 3k | [github.com/zzet/gortex](https://github.com/zzet/gortex) |
 
@@ -89,7 +89,7 @@
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **chrome-devtools-mcp** | 에이전트가 실제 Chrome 브라우저를 열어 네트워크, 콘솔, 성능 프로파일까지 직접 점검하는 구글 공식 MCP 서버. | `MCP` | 63.9k | [github.com/ChromeDevTools/chrome-devtoo...](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| **chrome-devtools-mcp** | 에이전트가 실제 Chrome 브라우저를 열어 네트워크, 콘솔, 성능 프로파일까지 직접 점검하는 구글 공식 MCP 서버 (BSD-3-Clause). | `MCP` | 63.9k | [github.com/ChromeDevTools/chrome-devtoo...](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | **vercel-labs/agent-desktop** | OS 접근성 트리를 읽어 AI 에이전트가 Mac·Windows·Linux 데스크톱 앱을 직접 조작하도록 돕는 오픈소스 CLI·스킬. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 29.2k | [github.com/vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) |
 | **vercel-labs/agent-browser** | 에이전트가 셸 명령으로 웹 브라우저를 간결하게 탐색·조작할 수 있도록 만든 CLI 도구. | `Tool/CLI` | 56.5k | [github.com/vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) |
 | **browser-use** | LLM 에이전트가 웹 브라우저의 클릭·입력·스크롤 작업을 자율적으로 수행하도록 연결하는 오픈소스 프레임워크. | `Framework/Harness` | 123.8k | [github.com/browser-use/browser-use](https://github.com/browser-use/browser-use) |

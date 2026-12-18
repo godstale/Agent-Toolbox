@@ -6,14 +6,14 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=03-media-and-creative) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A03-media-and-creative)
 
-총 **68개** 항목 수록 · 최종 업데이트: `2026-12-18` · ⭐ GitHub 스타 기준일: `2026-12-18`
+총 **70개** 항목 수록 · 최종 업데이트: `2026-12-18` · ⭐ GitHub 스타 기준일: `2026-12-18`
 
 ## 세부 분류 목차
 
 - [영상 제작 · 편집 & 모션그래픽](#영상-제작-편집-모션그래픽) (21)
-- [음성(TTS/STT) · 오디오 & 음악](#음성ttsstt-오디오-음악) (11)
+- [음성(TTS/STT) · 오디오 & 음악](#음성ttsstt-오디오-음악) (12)
 - [이미지 · 3D · CAD & 웹 그래픽스](#이미지-3d-cad-웹-그래픽스) (22)
-- [UI/UX 디자인 스킬 & Anti-Slop](#uiux-디자인-스킬-anti-slop) (14)
+- [UI/UX 디자인 스킬 & Anti-Slop](#uiux-디자인-스킬-anti-slop) (15)
 
 ## 영상 제작 · 편집 & 모션그래픽
 
@@ -56,6 +56,7 @@
 | **Cohere Transcribe 2** | 한국어 포함 14개 언어, 10ms 단어 타임스탬프, 강제 정렬, Verbatim/Clean 모드를 지원하는 Apache 2.0 2B 오픈웨이트 음성인식(ASR) 모델. ([심층 가이드](https://godstale.mycafe24.com/cohere-transcribe-2-nano-open-weight-asr-korean/)) | `Model` | - | [huggingface.co/CohereLabs/cohere-transc...](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
 | **Cohere Transcribe 2 Nano** | 450M 파라미터 크기로 원본 대비 1/4 용량에서 14개 언어 인식과 타임스탬프·vLLM 8,120 RTFx 고속 처리를 지원하는 경량 Apache 2.0 ASR 모델. ([심층 가이드](https://godstale.mycafe24.com/cohere-transcribe-2-nano-open-weight-asr-korean/)) | `Model` | - | [huggingface.co/CohereLabs/cohere-transc...](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) |
 | **Fish Audio S3 Pro** | 첫 오디오 지연 40~80ms, 68개 언어, 숫자·이메일·주소 문맥 정규화를 지원하는 실시간 음성 에이전트용 저지연 TTS 모델(Transcribe Stream 2 동시 공개). ([심층 가이드](https://godstale.mycafe24.com/ai-news-dec-2nd-pqc-cryptography-formal-papers-medgemma2-flux31-juice1/)) | `Model` | - | [fish.audio/blog/fish-audio-s3-pro](https://fish.audio/blog/fish-audio-s3-pro/) |
+| **Handy** | 단축키로 음성을 녹음해 완전 오프라인으로 텍스트를 입력해 주는 무료 오픈소스 받아쓰기 데스크톱 앱 (macOS·Windows·Linux, MIT, 공식 사이트 handy.computer). ([심층 가이드](https://godstale.mycafe24.com/?p=1199)) | `App` | 43.1k | [github.com/cjpais/Handy](https://github.com/cjpais/Handy) |
 
 ## 이미지 · 3D · CAD & 웹 그래픽스
 
@@ -102,6 +103,7 @@
 | **OpenDesign** | OpenGame을 만든 nexu-io의 로컬 우선 오픈소스 협업 AI 디자인 워크스페이스. 모션·프로토타입·웹사이트·영상 등을 에이전트와 함께 제작 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/)) | `App` | 112.7k | [github.com/nexu-io/open-design](https://github.com/nexu-io/open-design) |
 | **Juice-1** | 단일 파일 웹·모바일 UI의 시각적 레이아웃과 타이포그래피에 특화되어 스튜디오·API·MCP로 코딩 에이전트와 연동되는 MagicPath의 27B 디자인 모델. ([심층 가이드](https://godstale.mycafe24.com/juice-1-ai-design-model-slop-off-mcp-guide/)) | `Model` | - | [tryjuice.ai](https://tryjuice.ai/) |
 | **UI Pattern Atlas** | 604개 UI·UX 패턴과 65쌍 비교를 한글·생김새·서비스명으로 찾고 React/Tailwind 코드 복사와 무료 MCP 서버를 쓰는 오픈소스 UI 사전(MIT, 사이트: ui-pattern-atlas.pages.dev). ([심층 가이드](https://godstale.mycafe24.com/ui-pattern-atlas-korean-ui-dictionary-ai-prompting-mcp-guide/)) | `Resource/Guide` | 338 | [github.com/ydj515/ui-pattern-atlas](https://github.com/ydj515/ui-pattern-atlas) |
+| **Gestalt** | 직접 코드를 짜는 대신 크리에이티브 디렉터로서 코딩·에셋 모델에 구현을 지시해 웹 UI를 만드는 디자인 오케스트레이션 서비스 (가입 후 API 키로 사용, 벤치마크 순위는 개발사 발표 기준). ([심층 가이드](https://godstale.mycafe24.com/?p=1198)) | `Model` | - | [gestalt.stream](https://gestalt.stream) |
 
 ---
 

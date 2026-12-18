@@ -6,12 +6,12 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=02-productivity-and-business) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A02-productivity-and-business)
 
-**41 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
+**42 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
 
 ## Subcategories
 
 - [Documents, Office & Personal Productivity](#documents-office-personal-productivity) (9)
-- [Agent Memory, Wikis & Context](#agent-memory-wikis-context) (8)
+- [Agent Memory, Wikis & Context](#agent-memory-wikis-context) (9)
 - [Web Scraping, Research & Automation](#web-scraping-research-automation) (5)
 - [Marketing, SEO & Business Workflows](#marketing-seo-business-workflows) (4)
 - [Finance, Budgeting & Data Analysis](#finance-budgeting-data-analysis) (6)
@@ -43,6 +43,7 @@
 | **Semantica** | Graph-based memory infrastructure allowing AI agents to recall context while tracking source provenance. | `Framework/Harness` | - | [github.com/semantica-ai](https://github.com/semantica-ai) |
 | **NVIDIA Auto-Ontology** | Open-source framework that compiles database schemas and business terms into an ontology for reliable natural-language Text-to-SQL. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 20.5k | [github.com/NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) |
 | **Headroom** | Library, local proxy, and MCP server that compresses tool outputs, logs, JSON, and RAG chunks before they reach the LLM to cut input tokens (Apache-2.0; savings are the maintainers' own benchmarks). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Library` | 82.3k | [github.com/headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) |
+| **Knowledge Wiki (Anthropic Quickstart)** | Anthropic's Managed Agents reference notebook (MIT) that reads a document set once into a markdown knowledge wiki keeping sources and conflicts, then lets a small model answer read-only (cost savings are Anthropic's own benchmark figures). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1198)) | `Resource/Guide` | 22.8k | [github.com/anthropics/claude-quickstart...](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) |
 
 ## Web Scraping, Research & Automation
 

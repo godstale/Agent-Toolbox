@@ -6,12 +6,12 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=02-productivity-and-business) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A02-productivity-and-business)
 
-총 **41개** 항목 수록 · 최종 업데이트: `2026-12-18` · ⭐ GitHub 스타 기준일: `2026-12-18`
+총 **42개** 항목 수록 · 최종 업데이트: `2026-12-18` · ⭐ GitHub 스타 기준일: `2026-12-18`
 
 ## 세부 분류 목차
 
 - [문서 · 오피스 & 개인 생산성](#문서-오피스-개인-생산성) (9)
-- [에이전트 메모리 · 위키 & 컨텍스트](#에이전트-메모리-위키-컨텍스트) (8)
+- [에이전트 메모리 · 위키 & 컨텍스트](#에이전트-메모리-위키-컨텍스트) (9)
 - [웹 수집 · 리서치 & 자동화](#웹-수집-리서치-자동화) (5)
 - [마케팅 · SEO · 직무별 비즈니스](#마케팅-seo-직무별-비즈니스) (4)
 - [금융 · 가계부 & 데이터 분석](#금융-가계부-데이터-분석) (6)
@@ -43,6 +43,7 @@
 | **Semantica** | AI가 대화와 문서의 맥락을 지식 그래프로 기억하고 답변의 출처 근거까지 추적하게 하는 메모리 인프라. | `Framework/Harness` | - | [github.com/semantica-ai](https://github.com/semantica-ai) |
 | **NVIDIA Auto-Ontology** | 사내 DB 스키마와 비즈니스 용어를 온톨로지로 컴파일해 자연어 질문을 정확한 SQL로 변환하는 오픈소스 프레임워크. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 20.5k | [github.com/NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) |
 | **Headroom** | 도구 출력·로그·JSON·RAG 청크를 LLM에 보내기 전에 로컬에서 압축해 입력 토큰을 줄이는 라이브러리·프록시·MCP 서버 (Apache-2.0, 효과는 제작자 벤치마크 기준). ([심층 가이드](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Library` | 82.3k | [github.com/headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) |
+| **Knowledge Wiki (Anthropic Quickstart)** | 문서 묶음을 한 번 읽어 출처·충돌 정보를 남긴 마크다운 지식 위키로 만들어 두고 소형 모델이 읽기 전용으로 답하게 하는 Anthropic의 Managed Agents 참조 구현 노트북(MIT, 비용 절감 수치는 Anthropic 자체 벤치마크). ([심층 가이드](https://godstale.mycafe24.com/?p=1198)) | `Resource/Guide` | 22.8k | [github.com/anthropics/claude-quickstart...](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) |
 
 ## 웹 수집 · 리서치 & 자동화
 

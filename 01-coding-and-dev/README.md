@@ -81,7 +81,7 @@
 | **plannotator** | Browser UI for reviewing agent plans and diffs with inline comments in one pass, featuring a unified Inbox collecting questions and review requests from multiple agents. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | 17.6k | [github.com/backnotprop/plannotator](https://github.com/backnotprop/plannotator) |
 | **Understand-Anything** | Multi-agent plugin combining Tree-sitter analysis and interactive web dashboards to map large codebases. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | 96.9k | [github.com/Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) |
 | **Graphify** | Lightweight CLI and skill converting code, docs, and PDFs into a queryable local Tree-sitter knowledge graph. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Tool/CLI` | 162.3k | [github.com/Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
-| **Archify** | Converts codebases or system descriptions into clear architecture diagrams automatically. | `Tool/CLI` | 112k | [github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) |
+| **Archify** | Converts codebases or system descriptions into clear architecture diagrams automatically. | `Tool/CLI` | 112.1k | [github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) |
 | **NVIDIA SkillEvaluator** | Multi-tier open-source framework from NVIDIA to validate agent skills (SKILL.md) for schema, security, and behavioral lift. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Framework/Harness` | 5k | [github.com/NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) |
 | **Gortex** | Go-based local code knowledge graph engine (Tree-sitter across 257 languages) exposing MCP/CLI queries to cut agent token usage. | `MCP` | 3k | [github.com/zzet/gortex](https://github.com/zzet/gortex) |
 
@@ -89,7 +89,7 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **chrome-devtools-mcp** | Official Google MCP server letting agents open real Chrome DevTools to inspect network, console, and performance. | `MCP` | 63.9k | [github.com/ChromeDevTools/chrome-devtoo...](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| **chrome-devtools-mcp** | Official Google MCP server letting agents open real Chrome DevTools to inspect network, console, and performance (BSD-3-Clause). | `MCP` | 63.9k | [github.com/ChromeDevTools/chrome-devtoo...](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | **vercel-labs/agent-desktop** | Open-source Rust CLI and skill letting agents operate macOS, Windows, and Linux desktop apps via OS accessibility trees. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 29.2k | [github.com/vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) |
 | **vercel-labs/agent-browser** | Minimal CLI enabling AI agents to navigate and interact with web browsers through shell commands. | `Tool/CLI` | 56.5k | [github.com/vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) |
 | **browser-use** | Open-source Python framework enabling LLM agents to autonomously click, type, and navigate web pages. | `Framework/Harness` | 123.8k | [github.com/browser-use/browser-use](https://github.com/browser-use/browser-use) |
