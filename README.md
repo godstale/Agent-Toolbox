@@ -7,7 +7,7 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-280-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-289-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
 
 > ⭐ GitHub star counts as of `2026-12-18` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
@@ -23,8 +23,8 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 ## 🔥 Latest AI Agent Trends
 
 - **Agent Workspace Apps: Orca, Paseo & T3 Code Run Many Coding Agents in One Place**: Workspace apps that run several coding agents such as Claude Code and Codex in one place, rather than being agents themselves, are drawing attention together. Orca reuses your existing subscriptions and adds role-based bot teams and a built-in browser, Paseo keeps a local daemon you direct remotely from mobile or web and uses Paseo Hub to route GitHub and Slack events, and T3 Code layers inline charts and guest-link collaboration on a chat UI. Competition is moving from the agent itself to the workspace that ties many agents together. — [Deep Dive (KR)](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)
-- **Local Inference Engines Surge with Qwen4: Tuned per Hardware and Memory Layout**: Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading, so the choice is shifting from one generic engine to the engine that fits your machine. All speed figures are the authors' own measurements. — [Deep Dive (KR)](https://godstale.mycafe24.com/local-ai-inference-engines-comparison-2026-guide/)
-- **Generative UI: Agent Answers Rendered as Charts, Forms & Cards**: Thesys's OpenUI (MIT, 20,000+ GitHub stars) has the LLM stream OpenUI Lang, a token-saving language, instead of long markdown, so the client renders charts, forms, and cards from registered components only (up to 67% fewer tokens than JSON, by the vendor's own figures), including React, mobile, Slack, and Discord cards. As Juice-1, a design-specialized model, plugs into coding agents as a frontend design layer through MCP, agent output is shifting from text to interactive UI. — [Deep Dive (KR)](https://godstale.mycafe24.com/openui-thesysdev-generative-ui-openui-lang-guide/)
+- **Claude Code Mods Ecosystem: Check Permissions Before You Install**: Mods built on Claude Code's function hooks and plugin structure, such as image preview, voice recap, /timeline Git-snapshot rollback, and usage meters, are piling up quickly. better-claude and claude-code-mods bundle practical mods, while awesome-claude-code-mods indexes 9,500+ mods together with what each one can access before you install it. Many mods come from individual developers, so check the access notes before installing. — [Deep Dive (KR)](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)
+- **Local Inference Engines Surge with Qwen4: Tuned per Hardware, Now Reaching RTX 30 and 40**: Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading. Amperite, a port of Basalt to RTX 30 (Ampere), and Basalt-Ada, a fork for RTX 40 (Ada), now widen the choice of an engine that fits your machine to consumer GPUs. All speed figures are the authors' own measurements. — [Deep Dive (KR)](https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/)
 - **Open-Source Game Dev & Sprite Asset Pipelines**: Beyond pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt, and plinkfx, pixelcore now builds pixel art and HTML games from WebGL2 code with no image-generation AI, so open-source pipelines for generating and cleaning 2D game sprites, VFX, and SFX with agents keep growing fast. — [Deep Dive (KR)](https://godstale.mycafe24.com/ai-game-asset-skills-pixelcore-agent-sprite-forge-guide/)
 
 ## 📖 Claude Code Usage Guides & Changelog Handbook
@@ -44,12 +44,12 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 86 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| 💻 **Coding & Dev Workflows** | 89 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
 | ⚡ **Productivity, Collaboration & Business** | 41 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
-| 🎨 **Media, Design & Creative** | 65 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
+| 🎨 **Media, Design & Creative** | 68 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
 | 🎮 **Game Dev & Assets** | 16 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
-| 📚 **Education, Learning & Research** | 18 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
-| 🖥️ **Local AI, Serving & Infrastructure** | 40 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
+| 📚 **Education, Learning & Research** | 19 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
+| 🖥️ **Local AI, Serving & Infrastructure** | 42 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 14 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
 ## 📋 Quick Browse
@@ -57,7 +57,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (86)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (89)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -149,6 +149,9 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **OpenCLI** | Apache-2.0 tool that drives your logged-in Chrome session through an extension and local daemon, turning 170+ websites into CLI commands with JSON output (check each site's terms). | [Link](https://github.com/jackwener/OpenCLI) |
 | **Laravel for Rust** | Full-stack Rust web framework on Tokio and Axum from the Laravel team (MIT, early 0.x release). | [Link](https://github.com/laravel/rust) |
 | **Paseo Hub** | Self-hosted automation control plane that routes GitHub, Linear, Slack, and Discord events and schedules into agent sessions on local Paseo daemons (Apache-2.0). | [Link](https://github.com/getpaseo/hub) |
+| **better-claude** | MIT-licensed set of small Claude Code plugins and mods, including /timeline Git-snapshot rollback, voice recap, pasted-image preview, and a subscription usage meter. | [Link](https://github.com/midudev/better-claude) |
+| **claude-code-mods (hamzafer)** | MIT-licensed repo of function-hook based Claude Code mods and themes, such as next-step prompt suggestions, an account usage bar, and a security guard. | [Link](https://github.com/hamzafer/claude-code-mods) |
+| **awesome-claude-code-mods** | CC0-1.0 community directory indexing 9,500+ Claude Code mods together with what each one can access before you install it. | [Link](https://github.com/karanb192/awesome-claude-code-mods) |
 
 </details>
 
@@ -204,7 +207,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>🎨 Media, Design & Creative (65)</strong> — click to expand</summary>
+<summary><strong>🎨 Media, Design & Creative (68)</strong> — click to expand</summary>
 
 👉 [Open full category page (`03-media-and-creative/README.md`)](03-media-and-creative/README.md)
 
@@ -275,6 +278,9 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Gemini Nano Banana 3** | Google's image model that edits individual objects, splits images into 3-6 RGBA layers, outputs layered SVG with live text, applies exact HEX colors and fonts, and upscales up to 8K. | [Link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) |
 | **Real-ESRGAN** | BSD-3-Clause AI upscaler that enlarges low-resolution illustrations and photos 4x or more locally, with portable executables (maintenance paused since August 2024). | [Link](https://github.com/xinntao/Real-ESRGAN) |
 | **UI Pattern Atlas** | MIT Korean-first UI/UX dictionary: search 604 patterns and 65 comparisons by name, look, or service, copy React/Tailwind code, and connect its free MCP server (site: ui-pattern-atlas.pages.dev). | [Link](https://github.com/ydj515/ui-pattern-atlas) |
+| **Pocket City** | Claude Code, Codex, and Cursor skill that combines OpenStreetMap data with AI research to build any neighborhood or landmark into an offline, hand-drawn 3D mini map with season and event switching (free for non-commercial use). | [Link](https://april-zhu.com/pocketcity/) |
+| **MiniMax H3** | MiniMax's 33B open-weight multimodal video model that takes text, image, video, and audio inputs and generates video with synchronized stereo audio (separate community license). | [Link](https://huggingface.co/MiniMaxAI/MiniMax-H3) |
+| **FreeVideo** | Apache-2.0 app that runs MiniMax H3 video and image generation locally on RTX 30-series or newer PCs with 8GB VRAM and 16GB RAM, using Video DeltaNet and int8 optimizations. | [Link](https://github.com/FlashML-org/FreeVideo) |
 
 </details>
 
@@ -305,7 +311,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>📚 Education, Learning & Research (18)</strong> — click to expand</summary>
+<summary><strong>📚 Education, Learning & Research (19)</strong> — click to expand</summary>
 
 👉 [Open full category page (`05-education-and-research/README.md`)](05-education-and-research/README.md)
 
@@ -329,11 +335,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **CellGemma** | Google DeepMind's open biology foundation model trained on 564M+ cell states to predict cell responses to drugs and gene edits. | [Link](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) |
 | **Anthropic Formal Math** | Anthropic research repository (Apache-2.0) publishing preliminary Claude-written math and theory papers with Lean 4 proofs; machine checking confirms proof consistency with the formal statement, not peer review. | [Link](https://github.com/anthropics/formal-math) |
 | **asd-ste100-skill** | MIT Claude Code skill that applies the ASD-STE100 Simplified Technical English rules to rewrite ambiguous, wordy English docs and agent instructions without losing information. | [Link](https://github.com/danyuchn/asd-ste100-skill) |
+| **Game-Anything** | MIT-licensed agent skill and harness from HKUDS that turns any concept you want to learn into an interactive browser game and runs automatic quality checks (ga verify). | [Link](https://github.com/HKUDS/Game-Anything) |
 
 </details>
 
 <details>
-<summary><strong>🖥️ Local AI, Serving & Infrastructure (40)</strong> — click to expand</summary>
+<summary><strong>🖥️ Local AI, Serving & Infrastructure (42)</strong> — click to expand</summary>
 
 👉 [Open full category page (`06-local-ai-and-infra/README.md`)](06-local-ai-and-infra/README.md)
 
@@ -379,6 +386,8 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Qwen4-35B-A3B GSQ-RCO GGUF** | Apache-2.0 model repo where ISTA-DASLab compresses Qwen4-35B-A3B to 2.75-4.50-bit GGUF with non-uniform GSQ and RCO quantization, plus BF16 n-gram SSD offloading. | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 | **GSQ (Gumbel-Softmax Quantization)** | Apache-2.0 post-training quantization toolkit that jointly learns per-coordinate grid assignments and group scales to cut accuracy loss at 1-3 bits, compatible with INT kernels and GGUF K-Quants. | [Link](https://github.com/IST-DASLab/GSQ) |
 | **RCO (Riemannian Constrained Optimization)** | Apache-2.0 optimization tool that allocates quantization bits and pruning per tensor by sensitivity while meeting an exact target file-size budget. | [Link](https://github.com/IST-DASLab/RCO) |
+| **Amperite** | MIT-licensed local LLM engine porting the Blackwell-only Basalt inference engine to NVIDIA Ampere (sm_86: RTX 3060-3090 Ti, A2000-A6000), with .basalt packs and a multi-GPU peer mode. | [Link](https://github.com/Artiik373/amperite) |
+| **Basalt-Ada** | MIT-licensed community fork of jesdga95/basalt that adds NVIDIA Ada Lovelace (RTX 40 series) support to the local LLM engine. | [Link](https://github.com/ilfarpro/basalt-ada) |
 
 </details>
 

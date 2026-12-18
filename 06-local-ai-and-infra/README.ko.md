@@ -6,11 +6,11 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=06-local-ai-and-infra) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A06-local-ai-and-infra)
 
-총 **40개** 항목 수록 · 최종 업데이트: `2026-12-18` · ⭐ GitHub 스타 기준일: `2026-12-18`
+총 **42개** 항목 수록 · 최종 업데이트: `2026-12-18` · ⭐ GitHub 스타 기준일: `2026-12-18`
 
 ## 세부 분류 목차
 
-- [로컬 LLM 추론 & 파인튜닝 엔진](#로컬-llm-추론-파인튜닝-엔진) (23)
+- [로컬 LLM 추론 & 파인튜닝 엔진](#로컬-llm-추론-파인튜닝-엔진) (25)
 - [LLM 게이트웨이 & 초경량 모델](#llm-게이트웨이-초경량-모델) (5)
 - [문서 파싱 & OCR](#문서-파싱-ocr) (4)
 - [에이전트 샌드박스 & OS 유틸리티](#에이전트-샌드박스-os-유틸리티) (8)
@@ -42,6 +42,8 @@
 | **Qwen4-35B-A3B GSQ-RCO GGUF** | ISTA-DASLab이 GSQ·RCO 비균일 양자화로 Qwen4-35B-A3B를 2.75~4.50비트 GGUF로 압축하고 BF16 n-gram SSD 오프로딩을 지원하는 모델 저장소 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/qwen4-35b-a3b-gsq-rco-3-25bit-16gb-vram-local-guide/)) | `Model` | - | [huggingface.co/ISTA-DASLab/Qwen4-35B-A3...](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 | **GSQ (Gumbel-Softmax Quantization)** | 좌표별 그리드 할당과 그룹 스케일을 함께 학습해 1~3비트 스칼라 양자화의 정확도 손실을 줄이고 GGUF K-Quant와도 호환되는 사후 양자화 도구 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/qwen4-35b-a3b-gsq-rco-3-25bit-16gb-vram-local-guide/)) | `Tool/CLI` | 187 | [github.com/IST-DASLab/GSQ](https://github.com/IST-DASLab/GSQ) |
 | **RCO (Riemannian Constrained Optimization)** | 목표 파일 크기 예산을 정확히 지키면서 텐서별 민감도에 따라 양자화 비트·가지치기를 배분하는 최적화 도구 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/qwen4-35b-a3b-gsq-rco-3-25bit-16gb-vram-local-guide/)) | `Tool/CLI` | 106 | [github.com/IST-DASLab/RCO](https://github.com/IST-DASLab/RCO) |
+| **Amperite** | NVIDIA Blackwell 전용 Basalt 추론 엔진을 Ampere(sm_86, RTX 3060~3090 Ti·A2000~A6000)로 포팅해 .basalt 팩과 멀티 GPU 피어 모드를 지원하는 로컬 LLM 엔진 (MIT). ([심층 가이드](https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/)) | `Tool/CLI` | 54 | [github.com/Artiik373/amperite](https://github.com/Artiik373/amperite) |
+| **Basalt-Ada** | jesdga95/basalt에 NVIDIA Ada Lovelace(RTX 40 시리즈) 지원을 추가한 커뮤니티 포크 로컬 LLM 엔진 (MIT). ([심층 가이드](https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/)) | `Tool/CLI` | 23 | [github.com/ilfarpro/basalt-ada](https://github.com/ilfarpro/basalt-ada) |
 
 ## LLM 게이트웨이 & 초경량 모델
 

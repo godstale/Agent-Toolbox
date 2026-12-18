@@ -86,7 +86,7 @@
 | **WorldMonitor** | 65개 이상의 실시간 글로벌 API 데이터를 3D 지구본 위에 시각화하는 오픈소스 대시보드 (AGPL). | `App` | 95.5k | [github.com/koala73/worldmonitor](https://github.com/koala73/worldmonitor) |
 | **God's Eye View** | 실제 항공·선박·위성·교통 데이터를 3D 지구본에 올려 브라우저에서 관측하는 시각화 도구. | `App` | 69.6k | [github.com/bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) |
 | **AI Job Search** | Claude Code와 LaTeX 기반으로 채용 공고 평가, 맞춤형 이력서·커버레터 작성, 면접 준비를 자동화하는 로컬 구직 프레임워크 (MIT). ([심층 가이드](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Tool/CLI` | 76.5k | [github.com/ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) |
-| **LangBot** | Discord·Slack·LINE·Telegram·WeChat 등 메신저에 AI 에이전트와 워크플로·지식베이스·플러그인을 연결하는 오픈소스 봇 플랫폼 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/ai-cybersecurity-perplexity-attack-decepticon-github-trending-dec-2nd/)) | `Framework/Harness` | 25.7k | [github.com/langbot-app/LangBot](https://github.com/langbot-app/LangBot) |
+| **LangBot** | Discord·Slack·LINE·Telegram·WeChat 등 메신저에 AI 에이전트와 워크플로·지식베이스·플러그인을 연결하는 오픈소스 봇 플랫폼 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/ai-cybersecurity-perplexity-attack-decepticon-github-trending-dec-2nd/)) | `Framework/Harness` | 25.8k | [github.com/langbot-app/LangBot](https://github.com/langbot-app/LangBot) |
 
 ---
 

@@ -6,13 +6,13 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=03-media-and-creative) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A03-media-and-creative)
 
-총 **65개** 항목 수록 · 최종 업데이트: `2026-12-18` · ⭐ GitHub 스타 기준일: `2026-12-18`
+총 **68개** 항목 수록 · 최종 업데이트: `2026-12-18` · ⭐ GitHub 스타 기준일: `2026-12-18`
 
 ## 세부 분류 목차
 
-- [영상 제작 · 편집 & 모션그래픽](#영상-제작-편집-모션그래픽) (19)
+- [영상 제작 · 편집 & 모션그래픽](#영상-제작-편집-모션그래픽) (21)
 - [음성(TTS/STT) · 오디오 & 음악](#음성ttsstt-오디오-음악) (11)
-- [이미지 · 3D · CAD & 웹 그래픽스](#이미지-3d-cad-웹-그래픽스) (21)
+- [이미지 · 3D · CAD & 웹 그래픽스](#이미지-3d-cad-웹-그래픽스) (22)
 - [UI/UX 디자인 스킬 & Anti-Slop](#uiux-디자인-스킬-anti-slop) (14)
 
 ## 영상 제작 · 편집 & 모션그래픽
@@ -27,7 +27,7 @@
 | **claude-video** | 영상 파일에서 프레임 이미지와 자막을 추출해 Claude가 시각적으로 분석할 수 있게 돕는 도구. | `Tool/CLI` | 23.9k | [github.com/bradautomates/claude-video](https://github.com/bradautomates/claude-video) |
 | **OpenCut** | 브라우저에서 가볍게 실행되는 오픈소스 웹 기반 영상 편집기. | `App` | 100.7k | [github.com/opencut-app/opencut](https://github.com/opencut-app/opencut) |
 | **ArtCraft** | 2D 합성 및 3D 무대·포즈·카메라 구도를 직접 잡은 뒤 60여 종 AI 모델로 영상을 생성하는 오픈소스 데스크톱 IDE. | `App` | 43.9k | [github.com/storytold/artcraft](https://github.com/storytold/artcraft) |
-| **Lemo-Opuscar** | Claude Code에서 영화 스타일의 영상 연출과 구성을 보조하는 크리에이티브 도구함. | `Skill` | 30.7k | [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) |
+| **Lemo-Opuscar** | Claude Code에서 영화 스타일의 영상 연출과 구성을 보조하는 크리에이티브 도구함. | `Skill` | 30.8k | [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) |
 | **Manim (Community)** | 수학·알고리즘·기술 설명용 2D/3D 애니메이션을 파이썬 코드로 렌더링하는 오픈소스 엔진 (Claude Code 연동 활용). | `Library` | 44.4k | [github.com/ManimCommunity/manim](https://github.com/ManimCommunity/manim) |
 | **Opus 5.5 Motion Graphic Collection (claudevideo.org)** | Claude Opus 5.5로 제작된 코드 기반 모션그래픽 영상과 프롬프트를 모아둔 레퍼런스 컬렉션. ([심층 가이드](https://godstale.mycafe24.com/?p=1111)) | `Resource/Guide` | - | [claudevideo.org](https://claudevideo.org/) |
 | **awesome-opus5-5-videos** | 커뮤니티가 Claude Opus 5.5로 제작한 화제의 모션그래픽 영상과 프롬프트 큐레이션 저장소. | `Resource/Guide` | 18k | [github.com/yihui-dev/awesome-opus5-5-vi...](https://github.com/yihui-dev/awesome-opus5-5-videos) |
@@ -38,6 +38,8 @@
 | **video-shotcraft** | 제품 사이트 화면을 캡처해 150여 종 홍보 영상 스킬과 음악·효과음으로 Remotion 기반 프로모션 영상을 제작하는 에이전트 스킬. | `Skill` | 27.8k | [github.com/vincentwei1021/video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) |
 | **DriveBlox** | 주행 영상을 코드 정의 블록 월드(Blocks World)와 인스턴스 메모리로 변환해 일관되게 재생성하는 주행 영상 생성 모델. | `Model` | - | [minseop-kwak.github.io/DriveBlox](https://minseop-kwak.github.io/DriveBlox/) |
 | **AutoClip** | 긴 영상이나 유튜브 링크를 로컬에서 하이라이트 쇼츠로 분할하고 자막·썸네일·게시 문구까지 생성하는 오픈소스 영상 클리핑·MCP 도구(MIT). ([심층 가이드](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `Tool/CLI` | 24.5k | [github.com/zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) |
+| **MiniMax H3** | 텍스트·이미지·영상·오디오 입력을 통합 처리하고 스테레오 오디오가 동기화된 영상을 생성하는 MiniMax의 33B 오픈웨이트 멀티모달 영상 모델 (별도 커뮤니티 라이선스). ([심층 가이드](https://godstale.mycafe24.com/minimax-h3-open-video-model-freevideo-local-news/)) | `Model` | - | [huggingface.co/MiniMaxAI/MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) |
+| **FreeVideo** | Video DeltaNet과 int8 최적화로 RTX 30 시리즈 이상 8GB VRAM·16GB RAM PC에서 MiniMax H3 영상·이미지를 로컬 생성하게 해 주는 앱 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/minimax-h3-open-video-model-freevideo-local-news/)) | `App` | 6.4k | [github.com/FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) |
 
 ## 음성(TTS/STT) · 오디오 & 음악
 
@@ -67,7 +69,7 @@
 | **TRELLIS.2 (Microsoft)** | 사진이나 문장으로 고품질 3D 에셋을 생성하고 재질이나 일부 영역만 부분 수정할 수 있는 마이크로소프트 오픈소스 3D 모델. ([심층 가이드](https://godstale.mycafe24.com/?p=855)) | `Model` | 13.8k | [github.com/microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) |
 | **Modly** | 로컬 그래픽카드를 활용해 이미지나 프롬프트에서 3D 모델을 생성하는 오픈소스 도구. | `App` | 9.1k | [github.com/lightningpixel/modly](https://github.com/lightningpixel/modly) |
 | **Rodin Gen-2.5 (Hyper3D)** | 단일 이미지나 텍스트에서 정교한 3D 메시와 텍스처를 생성하는 상용 3D 생성 플랫폼. | `App` | - | [hyper3d.ai](https://hyper3d.ai/) |
-| **text-to-cad** | 자연어 설명으로 3D 부품을 설계하고 STEP·STL·3MF·GLB 파일로 출력하는 오픈소스 CAD 도구. | `Tool/CLI` | 29k | [github.com/earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
+| **text-to-cad** | 자연어 설명으로 3D 부품을 설계하고 STEP·STL·3MF·GLB 파일로 출력하는 오픈소스 CAD 도구. ([심층 가이드](https://godstale.mycafe24.com/claude-code-codex-domain-skills-game-anything-pocket-city-text-to-cad-guide/)) | `Tool/CLI` | 29k | [github.com/earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
 | **Pascal Editor** | 브라우저에서 바로 실행되며 MCP와 에이전트 스킬을 기본 지원하는 오픈소스 3D 건축 설계 도구. | `App` | 26.3k | [github.com/pascalorg/editor](https://github.com/pascalorg/editor) |
 | **Three.js** | 웹 브라우저에서 WebGL·WebGPU 기반 3D 씬과 인터랙티브 그래픽을 구현하는 표준 자바스크립트 라이브러리. | `Library` | 121.6k | [github.com/mrdoob/three.js](https://github.com/mrdoob/three.js) |
 | **Anime.js** | 가볍고 직관적인 문법으로 웹 2D·SVG·CSS 애니메이션을 구현하는 MIT 라이선스 라이브러리. | `Library` | 76.1k | [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) |
@@ -80,6 +82,7 @@
 | **FLUX 3.1 Image** | 텍스트→이미지 생성과 마스크·바운딩박스·최대 10장 참조 이미지 편집을 단일 모델로 통합하고 최대 4K 해상도를 지원하는 Black Forest Labs의 이미지 모델. ([심층 가이드](https://godstale.mycafe24.com/ai-news-dec-2nd-pqc-cryptography-formal-papers-medgemma2-flux31-juice1/)) | `Model` | - | [bfl.ai/blog/flux-3-1](https://bfl.ai/blog/flux-3-1) |
 | **Gemini Nano Banana 3** | 객체 개별 분리 편집, 3~6개 RGBA 레이어 분해, 라이브 텍스트 편집 가능 SVG 출력, HEX 색상·지정 폰트 제어, 최대 8K 업스케일을 지원하는 구글의 이미지 생성·편집 모델. ([심층 가이드](https://godstale.mycafe24.com/google-gemini-nano-banana-3-release-and-anneal-rust-lean4/)) | `Model` | - | [blog.google/innovation-and-ai/models-an...](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) |
 | **Real-ESRGAN** | 저해상도 일러스트·배경 이미지를 로컬에서 4배 이상 고해상도로 복원·확대하는 BSD-3-Clause 오픈소스 AI 업스케일러(2024년 8월 이후 업데이트 중단). ([심층 가이드](https://godstale.mycafe24.com/solo-game-dev-free-open-source-tools-plinkfx-pixelfx-realesrgan-guide/)) | `Tool/CLI` | 38.2k | [github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) |
+| **Pocket City** | OpenStreetMap 지도 데이터와 AI 리서치로 원하는 동네·랜드마크를 계절·행사 전환이 가능한 오프라인 3D 손그림 미니 지도로 만드는 Claude Code·Codex·Cursor 스킬 (비상업 무료). ([심층 가이드](https://godstale.mycafe24.com/claude-code-codex-domain-skills-game-anything-pocket-city-text-to-cad-guide/)) | `Skill` | - | [april-zhu.com/pocketcity](https://april-zhu.com/pocketcity/) |
 
 ## UI/UX 디자인 스킬 & Anti-Slop
 

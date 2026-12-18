@@ -6,7 +6,7 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=01-coding-and-dev) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A01-coding-and-dev)
 
-**86 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
+**89 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
 
 ## Subcategories
 
@@ -15,17 +15,17 @@
 - [Multi-Agent Orchestration & Harnesses](#multi-agent-orchestration-harnesses) (19)
 - [Code Review, Analysis & Knowledge Graphs](#code-review-analysis-knowledge-graphs) (10)
 - [Browser, Desktop Automation & Testing](#browser-desktop-automation-testing) (9)
-- [Terminals, IDEs & Dev Utilities](#terminals-ides-dev-utilities) (10)
+- [Terminals, IDEs & Dev Utilities](#terminals-ides-dev-utilities) (12)
 - [Backend, Database & Infra Dev Tools](#backend-database-infra-dev-tools) (10)
-- [MCP, APIs & Reference Collections](#mcp-apis-reference-collections) (7)
+- [MCP, APIs & Reference Collections](#mcp-apis-reference-collections) (8)
 - [Systems, Compilers & Core Libraries](#systems-compilers-core-libraries) (5)
 
 ## Coding Agent Skills
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **Superpowers** | Structured coding workflow skills covering spec verification, planning, TDD, and two-stage code review (pick only the sub-skills you need). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | 340.1k | [github.com/obra/superpowers](https://github.com/obra/superpowers) |
-| **Matt Pocock Skills (incl. Grill-me)** | Practical AI coding skills by Matt Pocock, including interview-style design critique (Grill-me) and session retrospectives (/retro). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 351.5k | [github.com/mattpocock/skills](https://github.com/mattpocock/skills) |
+| **Superpowers** | Structured coding workflow skills covering spec verification, planning, TDD, and two-stage code review (pick only the sub-skills you need). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | 340.2k | [github.com/obra/superpowers](https://github.com/obra/superpowers) |
+| **Matt Pocock Skills (incl. Grill-me)** | Practical AI coding skills by Matt Pocock, including interview-style design critique (Grill-me) and session retrospectives (/retro). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 351.6k | [github.com/mattpocock/skills](https://github.com/mattpocock/skills) |
 | **addyosmani/agent-skills** | Production-grade coding agent skills by Addy Osmani covering spec, plan, build, test, review, simplify, and ship stages. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 125.6k | [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) |
 | **pstack (Lauren Tan)** | Practical coding agent plugin and skill suite by Lauren Tan for structured implementation and verification loops. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1136)) | `Skill` | 26.1k | [github.com/cursor/plugins/tree/main/pstack](https://github.com/cursor/plugins/tree/main/pstack) |
 | **Andrej Karpathy Skills** | Coding efficiency skills inspired by Andrej Karpathy to prevent code bloat and unnecessary edits to surrounding files. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=801)) | `Skill` | 241.9k | [github.com/forrestchang/andrej-karpathy...](https://github.com/forrestchang/andrej-karpathy-skills) |
@@ -50,12 +50,12 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **affaan-m/ECC (Everything Claude Code)** | Large-scale agent harness bundling specialized sub-agents (planning, review, security), hooks, and hundreds of workflow skills. | `Framework/Harness` | 324.5k | [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC) |
+| **affaan-m/ECC (Everything Claude Code)** | Large-scale agent harness bundling specialized sub-agents (planning, review, security), hooks, and hundreds of workflow skills. | `Framework/Harness` | 324.6k | [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC) |
 | **Paseo** | Multi-agent workspace running Claude Code, Codex, and other agents in parallel isolated Git worktrees with web and mobile control. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1163)) | `App` | 28.4k | [github.com/getpaseo/paseo](https://github.com/getpaseo/paseo) |
 | **Worktrunk** | CLI tool that assigns separate Git worktree folders to parallel coding agents and merges results cleanly. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 13.1k | [github.com/max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) |
 | **OpenRig** | Agent orchestration framework separating responsibilities between lead and worker agents. | `Framework/Harness` | 9.1k | [github.com/mvschwarz/openrig](https://github.com/mvschwarz/openrig) |
 | **ruflo** | Multi-agent orchestration layer built on top of Claude Code and Codex. ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Framework/Harness` | 84.7k | [github.com/ruvnet/ruflo](https://github.com/ruvnet/ruflo) |
-| **DeepSeek Harness / DSH Desktop** | Plugin-based execution harness unifying models, tools, skills, and run histories for AI agents. | `Framework/Harness` | 297k | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
+| **DeepSeek Harness / DSH Desktop** | Plugin-based execution harness unifying models, tools, skills, and run histories for AI agents. | `Framework/Harness` | 297.1k | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 | **Google Research Harness²** | Research repository exploring self-improving agent execution harnesses through automated experimentation. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1170)) | `Framework/Harness` | 29.5k | [github.com/google-research/harness2](https://github.com/google-research/harness2) |
 | **GSD (Get Sh*t Done)** | Spec-driven AI development framework designed to keep context windows clean and focused. | `Framework/Harness` | 64k | [github.com/gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) |
 | **Agency Agents** | Desktop app and CLI for browsing and installing specialized developer, architect, and domain agent personas. ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `App` | 176.8k | [github.com/msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) |
@@ -65,7 +65,7 @@
 | **Nodeterm** | Infinite-canvas desktop app displaying multiple AI agent terminals as visual nodes for at-a-glance monitoring. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=848)) | `App` | 2.6k | [github.com/eneskirca/nodeterm](https://github.com/eneskirca/nodeterm) |
 | **Hermes Agent** | Open-source local AI agent and bot-mode execution framework by Nous Research. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=804)) | `Framework/Harness` | 274.1k | [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) |
 | **LoopForge** | Open-source workspace by Tencent for delegating and coordinating team-level software tasks across AI agents. | `Framework/Harness` | 6.9k | [github.com/Tencent/LoopForge](https://github.com/Tencent/LoopForge) |
-| **Orca** | Open-source agent IDE that runs your own Claude Code, Codex, Grok and other subscribed agents in parallel on desktop, mobile, and remote runtimes with Git worktree isolation and bots (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `App` | 193.6k | [github.com/stablyai/orca](https://github.com/stablyai/orca) |
+| **Orca** | Open-source agent IDE that runs your own Claude Code, Codex, Grok and other subscribed agents in parallel on desktop, mobile, and remote runtimes with Git worktree isolation and bots (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `App` | 193.7k | [github.com/stablyai/orca](https://github.com/stablyai/orca) |
 | **OpenWorker** | Andrew Ng's local-first desktop AI assistant and Harness SDK with approval gates, Ollama local models, and 25+ external tool integrations (MIT, still beta). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `App` | 23.9k | [github.com/andrewyng/openworker](https://github.com/andrewyng/openworker) |
 | **QM (Quartermaster)** | Multiplayer team AI agent harness that Y Combinator built for internal use and open-sourced under MIT, with Slack and web integration, isolated workspaces, and permission controls (needs team self-hosting). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `Framework/Harness` | 16.7k | [github.com/yc-software/qm](https://github.com/yc-software/qm) |
 | **Paseo Hub** | Self-hosted automation control plane that routes GitHub, Linear, Slack, and Discord events and schedules into agent sessions on local Paseo daemons (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)) | `Tool/CLI` | 104 | [github.com/getpaseo/hub](https://github.com/getpaseo/hub) |
@@ -113,6 +113,8 @@
 | **OpenCode** | Vendor-neutral MIT open-source AI coding agent for terminal and desktop that switches between build and read-only plan modes with the Tab key. ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Tool/CLI` | 234.1k | [github.com/anomalyco/opencode](https://github.com/anomalyco/opencode) |
 | **OpenUI** | MIT open-source generative UI framework (site: openui.com) that renders LLM responses as native UI in React, Vue, Svelte, mobile, and messengers (Slack, Discord, etc.) via OpenUI Lang, a token-saving streaming language. ([Deep Dive (KR)](https://godstale.mycafe24.com/openui-thesysdev-generative-ui-openui-lang-guide/)) | `Framework/Harness` | 24.4k | [github.com/thesysdev/openui](https://github.com/thesysdev/openui) |
 | **Claude Code** | Anthropic's AI coding agent for terminal, IDE, and SDK; since v2.1.334 the default auto-compact threshold on 1M-context models sits near 400K tokens, adjustable via /autocompact, /config, or an environment variable. ([Deep Dive (KR)](https://godstale.mycafe24.com/claude-code-autocompact-400k-threshold-update-guide/)) | `Tool/CLI` | 159.6k | [github.com/anthropics/claude-code](https://github.com/anthropics/claude-code) |
+| **better-claude** | MIT-licensed set of small Claude Code plugins and mods, including /timeline Git-snapshot rollback, voice recap, pasted-image preview, and a subscription usage meter. ([Deep Dive (KR)](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)) | `Tool/CLI` | 334 | [github.com/midudev/better-claude](https://github.com/midudev/better-claude) |
+| **claude-code-mods (hamzafer)** | MIT-licensed repo of function-hook based Claude Code mods and themes, such as next-step prompt suggestions, an account usage bar, and a security guard. ([Deep Dive (KR)](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)) | `Tool/CLI` | 565 | [github.com/hamzafer/claude-code-mods](https://github.com/hamzafer/claude-code-mods) |
 
 ## Backend, Database & Infra Dev Tools
 
@@ -140,6 +142,7 @@
 | **claude-code-tips** | Community guide compiling practical tips and workflow tricks for getting more out of Claude Code. | `Resource/Guide` | 10.5k | [github.com/ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips) |
 | **AG-UI** | Open standard protocol connecting AI agents to web and app frontends, designed to complement MCP and A2A. | `Framework/Harness` | 23k | [github.com/ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
 | **MADR** | Markdown template standard for writing Architectural Decision Records (ADRs) and versioning them in Git, so agents and teammates share the context and trade-offs behind design decisions. ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-era-software-architecture-8-terms/)) | `Resource/Guide` | 2.7k | [github.com/adr/madr](https://github.com/adr/madr) |
+| **awesome-claude-code-mods** | CC0-1.0 community directory indexing 9,500+ Claude Code mods together with what each one can access before you install it. ([Deep Dive (KR)](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)) | `Resource/Guide` | 1.2k | [github.com/karanb192/awesome-claude-cod...](https://github.com/karanb192/awesome-claude-code-mods) |
 
 ## Systems, Compilers & Core Libraries
 

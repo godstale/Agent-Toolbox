@@ -86,7 +86,7 @@
 | **WorldMonitor** | Open-source 3D globe dashboard visualizing 65+ live global API feeds (AGPL). | `App` | 95.5k | [github.com/koala73/worldmonitor](https://github.com/koala73/worldmonitor) |
 | **God's Eye View** | Browser-based 3D globe viewer displaying real-time aircraft, ship, satellite, and traffic data. | `App` | 69.6k | [github.com/bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) |
 | **AI Job Search** | Local job-search framework built on Claude Code and LaTeX that evaluates postings, tailors CVs and cover letters, and preps interviews (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Tool/CLI` | 76.5k | [github.com/ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) |
-| **LangBot** | Open-source bot platform that connects AI agents, workflows, knowledge bases, and plugins to Discord, Slack, LINE, Telegram, WeChat, and other messengers (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-cybersecurity-perplexity-attack-decepticon-github-trending-dec-2nd/)) | `Framework/Harness` | 25.7k | [github.com/langbot-app/LangBot](https://github.com/langbot-app/LangBot) |
+| **LangBot** | Open-source bot platform that connects AI agents, workflows, knowledge bases, and plugins to Discord, Slack, LINE, Telegram, WeChat, and other messengers (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-cybersecurity-perplexity-attack-decepticon-github-trending-dec-2nd/)) | `Framework/Harness` | 25.8k | [github.com/langbot-app/LangBot](https://github.com/langbot-app/LangBot) |
 
 ---
 

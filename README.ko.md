@@ -7,7 +7,7 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-280-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-289-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
 
 > ⭐ GitHub 스타 수 기준일: `2026-12-18` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
@@ -23,8 +23,8 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 ## 🔥 최신 AI 에이전트 트렌드 요약
 
 - **코딩 에이전트를 한 화면에서 지휘하는 워크스페이스 앱: Orca·Paseo·T3 Code**: Claude Code·Codex 같은 에이전트를 직접 만들지 않고 한곳에서 여러 개 돌리는 워크스페이스 앱이 한꺼번에 주목받고 있습니다. Orca는 기존 구독을 그대로 쓰며 역할별 봇 팀과 내장 브라우저를, Paseo는 로컬 데몬을 두고 모바일·웹에서 원격 지휘하며 Paseo Hub로 GitHub·Slack 이벤트를 연결하고, T3 Code는 채팅 UI에 인라인 차트와 게스트 링크 협업을 얹었습니다. 에이전트 자체보다 여러 에이전트를 묶는 작업 환경에서 경쟁이 벌어지는 흐름입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)
-- **Qwen4 출시와 함께 몰린 로컬 추론 엔진: 장비·메모리 구조별 전문화**: Qwen4-35B-A3B 공개 직후 Magnitude·Basalt·Strata·oMLX 네 엔진이 GitHub 주간 트렌딩 Top 10에 함께 올랐습니다. Basalt는 NVIDIA Blackwell 전용, oMLX는 애플 실리콘 전용이고 Strata·Magnitude는 GPU·RAM·SSD 계층 오프로딩을 내세워, 범용 엔진 하나보다 내 장비에 맞는 엔진을 고르는 흐름이 뚜렷합니다. 속도 수치는 모두 제작자 자체 측정입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/local-ai-inference-engines-comparison-2026-guide/)
-- **AI 답변을 차트·폼·카드로 바로 그려 주는 생성형 UI**: Thesys의 OpenUI(MIT, GitHub 스타 2만 개 이상)는 LLM이 긴 마크다운 대신 토큰을 줄인 스트리밍 전용 언어 OpenUI Lang을 내보내면 클라이언트가 등록된 컴포넌트만 골라 차트·폼·카드로 즉시 렌더링하며(제작사 기준 JSON 대비 토큰 최대 67% 절감), React·모바일·Slack·Discord 카드까지 지원합니다. 디자인 특화 모델 Juice-1이 MCP로 코딩 에이전트의 프런트엔드 디자인 레이어에 붙는 것처럼, 에이전트의 출력이 텍스트에서 인터랙티브 UI로 옮겨 가고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/openui-thesysdev-generative-ui-openui-lang-guide/)
+- **Claude Code 모드 생태계: 설치 전 권한 확인과 실무형 플러그인**: Claude Code의 함수 훅과 플러그인 구조 위에서 이미지 미리보기, 음성 요약, /timeline Git 스냅샷 되돌리기, 사용량 미터 같은 모드(Mods)가 빠르게 쌓이고 있습니다. better-claude와 claude-code-mods가 실무형 모드를 묶어 제공하고, awesome-claude-code-mods는 9,500개 이상의 모드를 설치 전 접근 권한 정보와 함께 색인합니다. 모드는 개인 개발자가 배포하는 경우가 많아 권한 안내를 확인한 뒤 설치하는 것이 안전합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)
+- **Qwen4와 함께 몰린 로컬 추론 엔진: 장비별 전문화, 이제 RTX 30·40까지**: Qwen4-35B-A3B 공개 직후 Magnitude·Basalt·Strata·oMLX 네 엔진이 GitHub 주간 트렌딩 Top 10에 함께 올랐습니다. Basalt는 NVIDIA Blackwell 전용, oMLX는 애플 실리콘 전용이고 Strata·Magnitude는 GPU·RAM·SSD 계층 오프로딩을 내세웁니다. 여기에 Basalt를 RTX 30(Ampere)으로 포팅한 Amperite와 RTX 40(Ada) 포크 Basalt-Ada가 나와, 범용 엔진 하나보다 내 장비에 맞는 엔진을 고르는 흐름이 소비자 GPU로 넓어지고 있습니다. 속도 수치는 모두 제작자 자체 측정입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/)
 - **게임 개발·스프라이트 제작 오픈소스 파이프라인**: pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt, plinkfx에 더해 이미지 생성 AI 없이 WebGL2 코드만으로 픽셀 아트와 HTML 게임을 만드는 pixelcore까지, 2D 게임용 스프라이트·VFX·효과음을 에이전트로 생성하고 정리하는 오픈소스 파이프라인이 빠르게 늘고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/ai-game-asset-skills-pixelcore-agent-sprite-forge-guide/)
 
 ## 📖 클로드 코드 최신 사용법 & 변경사항 가이드
@@ -44,12 +44,12 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
-| 💻 **IT · 코딩 & 개발 워크플로우** | 86개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
+| 💻 **IT · 코딩 & 개발 워크플로우** | 89개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
 | ⚡ **생산성 · 협업 & 비즈니스** | 41개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
-| 🎨 **미디어 · 디자인 & 크리에이티브** | 65개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
+| 🎨 **미디어 · 디자인 & 크리에이티브** | 68개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
 | 🎮 **게임 개발 & 에셋 제작** | 16개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
-| 📚 **교육 · 학습 & 연구** | 18개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
-| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 40개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
+| 📚 **교육 · 학습 & 연구** | 19개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
+| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 42개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
 | 🛡️ **보안 · 역공학 & OSINT** | 14개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
 
 ## 📋 전체 목록 한눈에 보기 (Quick Browse)
@@ -57,7 +57,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 각 분야를 클릭해 펼쳐 보거나, 분야별 폴더의 `README.ko.md`에서 세부 분류별로 열람할 수 있습니다.
 
 <details>
-<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (86개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (89개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`01-coding-and-dev/README.ko.md`)](01-coding-and-dev/README.ko.md)
 
@@ -149,6 +149,9 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **OpenCLI** | 로그인된 Chrome 세션을 확장 프로그램과 로컬 데몬으로 연결해 170개 이상 웹사이트를 CLI 명령과 JSON으로 다루는 도구(Apache-2.0, 사이트 이용약관 확인 필요). | [링크](https://github.com/jackwener/OpenCLI) |
 | **Laravel for Rust** | 라라벨 팀이 Tokio·Axum 기반으로 만든 Rust 풀스택 웹 프레임워크(MIT, 0.x 초기 버전). | [링크](https://github.com/laravel/rust) |
 | **Paseo Hub** | GitHub·Linear·Slack·Discord 이벤트와 스케줄을 로컬 Paseo 데몬의 에이전트 세션으로 자동 연결하는 셀프호스팅 자동화 컨트롤 플레인 (Apache-2.0). | [링크](https://github.com/getpaseo/hub) |
+| **better-claude** | Claude Code에 /timeline Git 스냅샷 되돌리기, 음성 요약, 이미지 미리보기, 구독 사용량 미터 등을 더하는 소형 플러그인·모드 모음 (MIT). | [링크](https://github.com/midudev/better-claude) |
+| **claude-code-mods (hamzafer)** | 다음 단계 프롬프트 제안, 계정 사용량 표시줄, 보안 가드 등 Claude Code용 함수 훅 기반 모드와 테마 저장소 (MIT). | [링크](https://github.com/hamzafer/claude-code-mods) |
+| **awesome-claude-code-mods** | 9,500개 이상의 Claude Code 모드를 설치 전 접근 권한 정보와 함께 색인한 커뮤니티 디렉터리 (CC0-1.0). | [링크](https://github.com/karanb192/awesome-claude-code-mods) |
 
 </details>
 
@@ -204,7 +207,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (65개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (68개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`03-media-and-creative/README.ko.md`)](03-media-and-creative/README.ko.md)
 
@@ -275,6 +278,9 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Gemini Nano Banana 3** | 객체 개별 분리 편집, 3~6개 RGBA 레이어 분해, 라이브 텍스트 편집 가능 SVG 출력, HEX 색상·지정 폰트 제어, 최대 8K 업스케일을 지원하는 구글의 이미지 생성·편집 모델. | [링크](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) |
 | **Real-ESRGAN** | 저해상도 일러스트·배경 이미지를 로컬에서 4배 이상 고해상도로 복원·확대하는 BSD-3-Clause 오픈소스 AI 업스케일러(2024년 8월 이후 업데이트 중단). | [링크](https://github.com/xinntao/Real-ESRGAN) |
 | **UI Pattern Atlas** | 604개 UI·UX 패턴과 65쌍 비교를 한글·생김새·서비스명으로 찾고 React/Tailwind 코드 복사와 무료 MCP 서버를 쓰는 오픈소스 UI 사전(MIT, 사이트: ui-pattern-atlas.pages.dev). | [링크](https://github.com/ydj515/ui-pattern-atlas) |
+| **Pocket City** | OpenStreetMap 지도 데이터와 AI 리서치로 원하는 동네·랜드마크를 계절·행사 전환이 가능한 오프라인 3D 손그림 미니 지도로 만드는 Claude Code·Codex·Cursor 스킬 (비상업 무료). | [링크](https://april-zhu.com/pocketcity/) |
+| **MiniMax H3** | 텍스트·이미지·영상·오디오 입력을 통합 처리하고 스테레오 오디오가 동기화된 영상을 생성하는 MiniMax의 33B 오픈웨이트 멀티모달 영상 모델 (별도 커뮤니티 라이선스). | [링크](https://huggingface.co/MiniMaxAI/MiniMax-H3) |
+| **FreeVideo** | Video DeltaNet과 int8 최적화로 RTX 30 시리즈 이상 8GB VRAM·16GB RAM PC에서 MiniMax H3 영상·이미지를 로컬 생성하게 해 주는 앱 (Apache-2.0). | [링크](https://github.com/FlashML-org/FreeVideo) |
 
 </details>
 
@@ -305,7 +311,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>📚 교육 · 학습 & 연구 (18개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>📚 교육 · 학습 & 연구 (19개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`05-education-and-research/README.ko.md`)](05-education-and-research/README.ko.md)
 
@@ -329,11 +335,12 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **CellGemma** | 5억 6,400만 개 이상 세포 상태를 학습해 약물·유전자 편집에 대한 세포 반응을 예측하는 Google DeepMind의 오픈 생물학 파운데이션 모델. | [링크](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) |
 | **Anthropic Formal Math** | Anthropic이 Claude가 작성한 수학·계산이론 예비 논문과 Lean 4 형식 검증 코드를 공개하는 연구 저장소(Apache-2.0). | [링크](https://github.com/anthropics/formal-math) |
 | **asd-ste100-skill** | 항공우주 간이 기술 영어 표준(ASD-STE100) 규칙으로 모호하고 장황한 영문 기술 문서·에이전트 지시문을 정보 손실 없이 재작성하는 Claude Code 스킬 (MIT). | [링크](https://github.com/danyuchn/asd-ste100-skill) |
+| **Game-Anything** | 배우고 싶은 개념을 인터랙티브 브라우저 게임으로 생성하고 자동 품질 검증(ga verify)까지 수행하는 HKUDS의 에이전트 스킬·하네스 (MIT). | [링크](https://github.com/HKUDS/Game-Anything) |
 
 </details>
 
 <details>
-<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (40개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (42개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`06-local-ai-and-infra/README.ko.md`)](06-local-ai-and-infra/README.ko.md)
 
@@ -379,6 +386,8 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Qwen4-35B-A3B GSQ-RCO GGUF** | ISTA-DASLab이 GSQ·RCO 비균일 양자화로 Qwen4-35B-A3B를 2.75~4.50비트 GGUF로 압축하고 BF16 n-gram SSD 오프로딩을 지원하는 모델 저장소 (Apache-2.0). | [링크](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 | **GSQ (Gumbel-Softmax Quantization)** | 좌표별 그리드 할당과 그룹 스케일을 함께 학습해 1~3비트 스칼라 양자화의 정확도 손실을 줄이고 GGUF K-Quant와도 호환되는 사후 양자화 도구 (Apache-2.0). | [링크](https://github.com/IST-DASLab/GSQ) |
 | **RCO (Riemannian Constrained Optimization)** | 목표 파일 크기 예산을 정확히 지키면서 텐서별 민감도에 따라 양자화 비트·가지치기를 배분하는 최적화 도구 (Apache-2.0). | [링크](https://github.com/IST-DASLab/RCO) |
+| **Amperite** | NVIDIA Blackwell 전용 Basalt 추론 엔진을 Ampere(sm_86, RTX 3060~3090 Ti·A2000~A6000)로 포팅해 .basalt 팩과 멀티 GPU 피어 모드를 지원하는 로컬 LLM 엔진 (MIT). | [링크](https://github.com/Artiik373/amperite) |
+| **Basalt-Ada** | jesdga95/basalt에 NVIDIA Ada Lovelace(RTX 40 시리즈) 지원을 추가한 커뮤니티 포크 로컬 LLM 엔진 (MIT). | [링크](https://github.com/ilfarpro/basalt-ada) |
 
 </details>
 

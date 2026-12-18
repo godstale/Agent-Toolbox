@@ -15,12 +15,12 @@ TRENDS_EN = [
         "Workspace apps that run several coding agents such as Claude Code and Codex in one place, rather than being agents themselves, are drawing attention together. Orca reuses your existing subscriptions and adds role-based bot teams and a built-in browser, Paseo keeps a local daemon you direct remotely from mobile or web and uses Paseo Hub to route GitHub and Slack events, and T3 Code layers inline charts and guest-link collaboration on a chat UI. Competition is moving from the agent itself to the workspace that ties many agents together.",
     ),
     (
-        "Local Inference Engines Surge with Qwen4: Tuned per Hardware and Memory Layout",
-        "Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading, so the choice is shifting from one generic engine to the engine that fits your machine. All speed figures are the authors' own measurements.",
+        "Claude Code Mods Ecosystem: Check Permissions Before You Install",
+        "Mods built on Claude Code's function hooks and plugin structure, such as image preview, voice recap, /timeline Git-snapshot rollback, and usage meters, are piling up quickly. better-claude and claude-code-mods bundle practical mods, while awesome-claude-code-mods indexes 9,500+ mods together with what each one can access before you install it. Many mods come from individual developers, so check the access notes before installing.",
     ),
     (
-        "Generative UI: Agent Answers Rendered as Charts, Forms & Cards",
-        "Thesys's OpenUI (MIT, 20,000+ GitHub stars) has the LLM stream OpenUI Lang, a token-saving language, instead of long markdown, so the client renders charts, forms, and cards from registered components only (up to 67% fewer tokens than JSON, by the vendor's own figures), including React, mobile, Slack, and Discord cards. As Juice-1, a design-specialized model, plugs into coding agents as a frontend design layer through MCP, agent output is shifting from text to interactive UI.",
+        "Local Inference Engines Surge with Qwen4: Tuned per Hardware, Now Reaching RTX 30 and 40",
+        "Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading. Amperite, a port of Basalt to RTX 30 (Ampere), and Basalt-Ada, a fork for RTX 40 (Ada), now widen the choice of an engine that fits your machine to consumer GPUs. All speed figures are the authors' own measurements.",
     ),
     (
         "Open-Source Game Dev & Sprite Asset Pipelines",

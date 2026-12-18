@@ -6,13 +6,13 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=03-media-and-creative) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A03-media-and-creative)
 
-**65 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
+**68 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
 
 ## Subcategories
 
-- [Video Production, Editing & Motion Graphics](#video-production-editing-motion-graphics) (19)
+- [Video Production, Editing & Motion Graphics](#video-production-editing-motion-graphics) (21)
 - [Voice (TTS/STT), Audio & Music](#voice-ttsstt-audio-music) (11)
-- [Image, 3D, CAD & Web Graphics](#image-3d-cad-web-graphics) (21)
+- [Image, 3D, CAD & Web Graphics](#image-3d-cad-web-graphics) (22)
 - [UI/UX Design Skills & Anti-Slop](#uiux-design-skills-anti-slop) (14)
 
 ## Video Production, Editing & Motion Graphics
@@ -27,7 +27,7 @@
 | **claude-video** | Extracts video frames and subtitles so Claude can inspect and analyze video content visually. | `Tool/CLI` | 23.9k | [github.com/bradautomates/claude-video](https://github.com/bradautomates/claude-video) |
 | **OpenCut** | Lightweight open-source video editor running directly in the web browser. | `App` | 100.7k | [github.com/opencut-app/opencut](https://github.com/opencut-app/opencut) |
 | **ArtCraft** | Open-source desktop IDE for 2D compositing and 3D pose/camera staging that renders video across 60+ AI models. | `App` | 43.9k | [github.com/storytold/artcraft](https://github.com/storytold/artcraft) |
-| **Lemo-Opuscar** | Film-style creative direction toolkit designed for Claude Code. | `Skill` | 30.7k | [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) |
+| **Lemo-Opuscar** | Film-style creative direction toolkit designed for Claude Code. | `Skill` | 30.8k | [github.com/lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) |
 | **Manim (Community)** | Open-source Python animation engine for math, algorithm, and technical explainers (pairs well with Claude Code). | `Library` | 44.4k | [github.com/ManimCommunity/manim](https://github.com/ManimCommunity/manim) |
 | **Opus 5.5 Motion Graphic Collection (claudevideo.org)** | Community index showcasing code-rendered motion graphics and prompts created with Claude Opus 5.5. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1111)) | `Resource/Guide` | - | [claudevideo.org](https://claudevideo.org/) |
 | **awesome-opus5-5-videos** | Curated GitHub collection of notable motion graphic videos and prompts built with Claude Opus 5.5. | `Resource/Guide` | 18k | [github.com/yihui-dev/awesome-opus5-5-vi...](https://github.com/yihui-dev/awesome-opus5-5-videos) |
@@ -38,6 +38,8 @@
 | **video-shotcraft** | Agent skill for Claude Code and Codex packing 150+ promo-video recipes to capture product sites and render beat-synced Remotion promo videos. | `Skill` | 27.8k | [github.com/vincentwei1021/video-shotcraft](https://github.com/vincentwei1021/video-shotcraft) |
 | **DriveBlox** | Driving video diffusion model that converts driving scenes into code-defined blocks worlds with instance-level memory for consistent rollouts. | `Model` | - | [minseop-kwak.github.io/DriveBlox](https://minseop-kwak.github.io/DriveBlox/) |
 | **AutoClip** | Open-source tool (MIT) that splits long videos or YouTube links into highlight shorts locally and generates subtitles, thumbnails, and posting copy, with MCP support. ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `Tool/CLI` | 24.5k | [github.com/zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) |
+| **MiniMax H3** | MiniMax's 33B open-weight multimodal video model that takes text, image, video, and audio inputs and generates video with synchronized stereo audio (separate community license). ([Deep Dive (KR)](https://godstale.mycafe24.com/minimax-h3-open-video-model-freevideo-local-news/)) | `Model` | - | [huggingface.co/MiniMaxAI/MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) |
+| **FreeVideo** | Apache-2.0 app that runs MiniMax H3 video and image generation locally on RTX 30-series or newer PCs with 8GB VRAM and 16GB RAM, using Video DeltaNet and int8 optimizations. ([Deep Dive (KR)](https://godstale.mycafe24.com/minimax-h3-open-video-model-freevideo-local-news/)) | `App` | 6.4k | [github.com/FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) |
 
 ## Voice (TTS/STT), Audio & Music
 
@@ -67,7 +69,7 @@
 | **TRELLIS.2 (Microsoft)** | Microsoft's open-source 3D asset generator supporting image/text-to-3D and localized material or part editing. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=855)) | `Model` | 13.8k | [github.com/microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) |
 | **Modly** | Open-source tool that generates 3D models from images or prompts using a local GPU. | `App` | 9.1k | [github.com/lightningpixel/modly](https://github.com/lightningpixel/modly) |
 | **Rodin Gen-2.5 (Hyper3D)** | Commercial 3D generation platform producing detailed meshes and textures from single images or text. | `App` | - | [hyper3d.ai](https://hyper3d.ai/) |
-| **text-to-cad** | Open-source CAD generator that turns natural-language descriptions into STEP, STL, 3MF, and GLB 3D parts. | `Tool/CLI` | 29k | [github.com/earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
+| **text-to-cad** | Open-source CAD generator that turns natural-language descriptions into STEP, STL, 3MF, and GLB 3D parts. ([Deep Dive (KR)](https://godstale.mycafe24.com/claude-code-codex-domain-skills-game-anything-pocket-city-text-to-cad-guide/)) | `Tool/CLI` | 29k | [github.com/earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) |
 | **Pascal Editor** | Browser-first open-source 3D architectural editor with native MCP and agent-skill support. | `App` | 26.3k | [github.com/pascalorg/editor](https://github.com/pascalorg/editor) |
 | **Three.js** | Standard JavaScript library for building WebGL and WebGPU 3D scenes in the browser. | `Library` | 121.6k | [github.com/mrdoob/three.js](https://github.com/mrdoob/three.js) |
 | **Anime.js** | Lightweight MIT-licensed JavaScript library for 2D, SVG, and CSS web animations. | `Library` | 76.1k | [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) |
@@ -80,6 +82,7 @@
 | **FLUX 3.1 Image** | Black Forest Labs' image model unifying text-to-image with mask, bounding-box, and up-to-10-reference-image editing in one model, up to 4K resolution. ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-news-dec-2nd-pqc-cryptography-formal-papers-medgemma2-flux31-juice1/)) | `Model` | - | [bfl.ai/blog/flux-3-1](https://bfl.ai/blog/flux-3-1) |
 | **Gemini Nano Banana 3** | Google's image model that edits individual objects, splits images into 3-6 RGBA layers, outputs layered SVG with live text, applies exact HEX colors and fonts, and upscales up to 8K. ([Deep Dive (KR)](https://godstale.mycafe24.com/google-gemini-nano-banana-3-release-and-anneal-rust-lean4/)) | `Model` | - | [blog.google/innovation-and-ai/models-an...](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) |
 | **Real-ESRGAN** | BSD-3-Clause AI upscaler that enlarges low-resolution illustrations and photos 4x or more locally, with portable executables (maintenance paused since August 2024). ([Deep Dive (KR)](https://godstale.mycafe24.com/solo-game-dev-free-open-source-tools-plinkfx-pixelfx-realesrgan-guide/)) | `Tool/CLI` | 38.2k | [github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) |
+| **Pocket City** | Claude Code, Codex, and Cursor skill that combines OpenStreetMap data with AI research to build any neighborhood or landmark into an offline, hand-drawn 3D mini map with season and event switching (free for non-commercial use). ([Deep Dive (KR)](https://godstale.mycafe24.com/claude-code-codex-domain-skills-game-anything-pocket-city-text-to-cad-guide/)) | `Skill` | - | [april-zhu.com/pocketcity](https://april-zhu.com/pocketcity/) |
 
 ## UI/UX Design Skills & Anti-Slop
 
