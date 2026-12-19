@@ -7,9 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-295-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-296-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
 
-> ⭐ GitHub star counts as of `2026-12-18` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
+> ⭐ GitHub star counts as of `2026-12-19` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -49,7 +49,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 | 🎨 **Media, Design & Creative** | 70 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
 | 🎮 **Game Dev & Assets** | 16 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
 | 📚 **Education, Learning & Research** | 19 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
-| 🖥️ **Local AI, Serving & Infrastructure** | 45 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
+| 🖥️ **Local AI, Serving & Infrastructure** | 46 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 14 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
 ## 📋 Quick Browse
@@ -308,7 +308,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **AnyPS5** | Experimental open-source tool re-linking PS5 executables to run natively on Linux and Windows without an emulator. | [Link](https://github.com/boykopovar/AnyPS5) |
 | **Quixel Megascans (Fab)** | Complete library of ~23,000 photorealistic 3D scans, surfaces, decals, and foliage available free on Epic Games' Fab. | [Link](https://www.fab.com/sellers/Quixel) |
 | **OpenGame** | Open-source game studio that adds web-game templates, automated playtesting, and trailer-rendering MCP tools to 22 local coding agents such as Claude Code, Codex, and Cursor (Apache-2.0, early 0.0.1). | [Link](https://github.com/nexu-io/opengame) |
-| **plinkfx** | Open-source library of 274 code-parametrized sound effects (4 takes each) with a 3.1 kB web player, WAV/OGG CLI, and 30 ms duplicate suppression (sounds CC0 1.0, code MIT). | [Link](https://github.com/maximilianfeix/plinkfx) |
+| **plinkfx** | Open-source library of 303 code-parametrized sound effects (4 takes each, loudness-normalized) with a 3.1 kB web player, WAV/OGG CLI, and 30 ms duplicate suppression (sounds CC0 1.0, code MIT). | [Link](https://github.com/maximilianfeix/plinkfx) |
 | **pixelcore** | MIT agent skill that makes lit, shadowed pixel art, looping animations, and playable HTML games from code and a WebGL2 engine alone, with no image or video generation AI. | [Link](https://github.com/xikhar/pixelcore) |
 
 </details>
@@ -343,7 +343,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>🖥️ Local AI, Serving & Infrastructure (45)</strong> — click to expand</summary>
+<summary><strong>🖥️ Local AI, Serving & Infrastructure (46)</strong> — click to expand</summary>
 
 👉 [Open full category page (`06-local-ai-and-infra/README.md`)](06-local-ai-and-infra/README.md)
 
@@ -352,7 +352,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **llama.cpp** | Standard C/C++ inference engine for fast, quantized local LLM execution using the GGUF format. | [Link](https://github.com/ggml-org/llama.cpp) |
 | **vLLM** | High-throughput production LLM serving engine powered by PagedAttention. | [Link](https://github.com/vllm-project/vllm) |
 | **Strata** | Local inference engine optimized for running ultra-large Mixture-of-Experts (MoE) models on consumer hardware. | [Link](https://github.com/Niko1221/Strata) |
-| **Colibri** | Local LLM engine that streams active experts from SSD storage to run hundreds-of-billions-parameter models with limited RAM. | [Link](https://github.com/JustVugg/colibri) |
+| **Colibri** | C-based tiered MoE inference engine (Apache-2.0) that keeps frequently used experts on the GPU (CUDA, Vulkan) and spills less-used ones to RAM and NVMe SSD. | [Link](https://github.com/JustVugg/colibri) |
 | **AirLLM** | Python library loading one model layer at a time to run large LLMs on low-VRAM GPUs. | [Link](https://github.com/lyogavin/airllm) |
 | **FreeToken** | Fast local inference engine keeping hot weights on GPU so 8GB NVIDIA Linux laptops can run large local coding models. | [Link](https://github.com/FlashML-org/FreeToken) |
 | **Unsloth** | Open-source fine-tuning library accelerating local LLM training while cutting GPU memory usage. | [Link](https://github.com/unslothai/unsloth) |
@@ -394,6 +394,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Amazon Ergo** | Amazon FMR's open-weight MoE model for software engineering and agentic work (1.1T parameters, 55B active, 1M-token context; MXFP4 is about 626GB under a custom license, so personal local use is impractical). | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
 | **Amperite** | MIT-licensed local LLM engine porting the Blackwell-only Basalt inference engine to NVIDIA Ampere (sm_86: RTX 3060-3090 Ti, A2000-A6000), with .basalt packs and a multi-GPU peer mode. | [Link](https://github.com/Artiik373/amperite) |
 | **Basalt-Ada** | MIT-licensed community fork of jesdga95/basalt that adds NVIDIA Ada Lovelace (RTX 40 series) support to the local LLM engine. | [Link](https://github.com/ilfarpro/basalt-ada) |
+| **Bitcoin Core** | Reference full-node, wallet, and RPC implementation of the Bitcoin network in C++ (MIT). Not an AI project; included because it trended weekly: CVE-2026-117348 was patched in v30.5, v31.3, and v32.1, so node operators should update. | [Link](https://github.com/bitcoin/bitcoin) |
 
 </details>
 
@@ -415,7 +416,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Sherlock** | Open-source OSINT tool that checks username availability across 400+ websites. | [Link](https://github.com/sherlock-project/sherlock) |
 | **Holehe** | OSINT security-check CLI verifying which online services an email address is registered on. | [Link](https://github.com/megadose/holehe) |
 | **authentik** | Self-hosted open-source identity provider supporting SSO, OAuth2, SAML, and LDAP. | [Link](https://github.com/goauthentik/authentik) |
-| **Heretic** | Research tool for adjusting refusal behavior and tone in open-weight models without retraining (use responsibly). | [Link](https://github.com/p-e-w/heretic) |
+| **Heretic** | Research tool for adjusting refusal, sycophancy, and slop in open-weight models without retraining (AGPL-3.0; the repository is archived and read-only as of December 2026, so no further updates; use responsibly). | [Link](https://github.com/p-e-w/heretic) |
 | **Infisical** | Open-source secrets management platform for API keys, passwords, and certificates, with an intermediary vault for AI agents that tracks tokens and cost (core MIT Expat, enterprise features under ee/). | [Link](https://github.com/Infisical/infisical) |
 | **Decepticon** | Apache-2.0 autonomous red-team agent framework for penetration-testing exercises. For authorized testing only: use it only on systems whose owner has given written permission. | [Link](https://github.com/BitterSecurity/Decepticon) |
 

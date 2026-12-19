@@ -6,7 +6,7 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=07-security-and-osint) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A07-security-and-osint)
 
-**14 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-18`
+**14 tools** listed · Last updated: `2026-12-18` · ⭐ GitHub stars as of `2026-12-19`
 
 ## Subcategories
 
@@ -19,17 +19,17 @@
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
 | **openai/codex-security** | Official OpenAI AppSec CLI and SDK that builds threat models, verifies vulnerabilities in sandboxes, and proposes patches. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | 14.8k | [github.com/openai/codex-security](https://github.com/openai/codex-security) |
-| **Cloudflare security-audit-skill** | Open-source multi-stage security audit skill from Cloudflare turning coding agents into consistent security reviewers. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Skill` | 88.7k | [github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
+| **Cloudflare security-audit-skill** | Open-source multi-stage security audit skill from Cloudflare turning coding agents into consistent security reviewers. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Skill` | 88.9k | [github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
 | **NVIDIA SkillSpector** | Security scanner from NVIDIA that inspects third-party agent skills for hidden malware and prompt injection. | `Tool/CLI` | 30k | [github.com/NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
-| **Claude-BugHunter** | Bug bounty and penetration-testing workflow skills (use strictly on owned or written-authorized targets). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Skill` | 39.4k | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
-| **Decepticon** | Apache-2.0 autonomous red-team agent framework for penetration-testing exercises. For authorized testing only: use it only on systems whose owner has given written permission. ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-dec-2nd-qwen4-local-engines-icm-architect-opencli-decepticon/)) | `Framework/Harness` | 19.7k | [github.com/BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) |
+| **Claude-BugHunter** | Bug bounty and penetration-testing workflow skills (use strictly on owned or written-authorized targets). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Skill` | 39.6k | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
+| **Decepticon** | Apache-2.0 autonomous red-team agent framework for penetration-testing exercises. For authorized testing only: use it only on systems whose owner has given written permission. ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-dec-2nd-qwen4-local-engines-icm-architect-opencli-decepticon/)) | `Framework/Harness` | 20.3k | [github.com/BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) |
 
 ## Reverse Engineering & Clean-Room Analysis
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **Craft Anything** | Rust-based MCP and CLI engine performing clean-room (Study→Build→Check) software analysis and reconstruction (respect copyright/ToS). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `MCP` | 53.8k | [github.com/storytold/craft-anything](https://github.com/storytold/craft-anything) |
-| **REA (Reverse Engineer Anything)** | Local-first MCP tool and skill for analyzing binaries, apps, and websites (verify legal and license scope). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1113)) | `MCP` | 503.6k | [github.com/morluto/rea](https://github.com/morluto/rea) |
+| **Craft Anything** | Rust-based MCP and CLI engine performing clean-room (Study→Build→Check) software analysis and reconstruction (respect copyright/ToS). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `MCP` | 54.1k | [github.com/storytold/craft-anything](https://github.com/storytold/craft-anything) |
+| **REA (Reverse Engineer Anything)** | Local-first MCP tool and skill for analyzing binaries, apps, and websites (verify legal and license scope). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1113)) | `MCP` | 504.5k | [github.com/morluto/rea](https://github.com/morluto/rea) |
 | **reverse-skill** | Single-router skill collection unifying 20+ reverse-engineering and pentesting workflows for IDA and Ghidra. | `Skill` | 46.6k | [github.com/zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) |
 | **Ghidra** | Open-source software reverse-engineering framework developed by the NSA. | `App` | 103.4k | [github.com/NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) |
 
@@ -40,7 +40,7 @@
 | **Sherlock** | Open-source OSINT tool that checks username availability across 400+ websites. | `Tool/CLI` | 123.4k | [github.com/sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) |
 | **Holehe** | OSINT security-check CLI verifying which online services an email address is registered on. | `Tool/CLI` | 16.1k | [github.com/megadose/holehe](https://github.com/megadose/holehe) |
 | **authentik** | Self-hosted open-source identity provider supporting SSO, OAuth2, SAML, and LDAP. | `App` | 26.7k | [github.com/goauthentik/authentik](https://github.com/goauthentik/authentik) |
-| **Heretic** | Research tool for adjusting refusal behavior and tone in open-weight models without retraining (use responsibly). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 47.7k | [github.com/p-e-w/heretic](https://github.com/p-e-w/heretic) |
+| **Heretic** | Research tool for adjusting refusal, sycophancy, and slop in open-weight models without retraining (AGPL-3.0; the repository is archived and read-only as of December 2026, so no further updates; use responsibly). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 47.9k | [github.com/p-e-w/heretic](https://github.com/p-e-w/heretic) |
 | **Infisical** | Open-source secrets management platform for API keys, passwords, and certificates, with an intermediary vault for AI agents that tracks tokens and cost (core MIT Expat, enterprise features under ee/). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `Tool/CLI` | 34.3k | [github.com/Infisical/infisical](https://github.com/Infisical/infisical) |
 
 ---

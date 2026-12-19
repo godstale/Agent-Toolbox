@@ -7,9 +7,9 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-295-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-296-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
 
-> ⭐ GitHub 스타 수 기준일: `2026-12-18` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
+> ⭐ GitHub 스타 수 기준일: `2026-12-19` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -49,7 +49,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | 🎨 **미디어 · 디자인 & 크리에이티브** | 70개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
 | 🎮 **게임 개발 & 에셋 제작** | 16개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
 | 📚 **교육 · 학습 & 연구** | 19개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
-| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 45개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
+| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 46개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
 | 🛡️ **보안 · 역공학 & OSINT** | 14개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
 
 ## 📋 전체 목록 한눈에 보기 (Quick Browse)
@@ -308,7 +308,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **AnyPS5** | PS5 실행 파일을 에뮬레이터 없이 Linux·Windows용으로 다시 링크하는 실험적 오픈소스 프로젝트. | [링크](https://github.com/boykopovar/AnyPS5) |
 | **Quixel Megascans (Fab)** | 언리얼·게임·3D 제작에 쓰이는 초고품질 포토스캔 3D 에셋·표면·식생 라이브러리 전체(약 23,000개)를 Fab에서 무료 제공. | [링크](https://www.fab.com/sellers/Quixel) |
 | **OpenGame** | Claude Code, Codex, Cursor 등 22종 로컬 AI 코딩 에이전트에 웹 게임 템플릿, 자동 플레이테스트, 예고편 렌더링 MCP 도구를 연결하는 오픈소스 게임 스튜디오 (Apache-2.0, 0.0.1 초기 단계). | [링크](https://github.com/nexu-io/opengame) |
-| **plinkfx** | 274종 게임 효과음(각 4개 변형)을 코드 파라미터로 정의하고 3.1kB 웹 플레이어·WAV/OGG CLI·30ms 중복 방지를 제공하는 오픈소스(소리 CC0 1.0, 코드 MIT). | [링크](https://github.com/maximilianfeix/plinkfx) |
+| **plinkfx** | 303종 게임 효과음(각 4개 변형, LUFS 음량 정규화)을 코드 파라미터로 정의하고 3.1kB 웹 플레이어·WAV/OGG CLI·30ms 중복 방지를 제공하는 오픈소스(소리 CC0 1.0, 코드 MIT). | [링크](https://github.com/maximilianfeix/plinkfx) |
 | **pixelcore** | 이미지·영상 생성 AI 없이 WebGL2 엔진과 코드만으로 조명·그림자가 계산된 픽셀 아트, 루프 애니메이션, 플레이 가능한 HTML 게임을 만드는 에이전트 스킬 (MIT). | [링크](https://github.com/xikhar/pixelcore) |
 
 </details>
@@ -343,7 +343,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (45개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (46개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`06-local-ai-and-infra/README.ko.md`)](06-local-ai-and-infra/README.ko.md)
 
@@ -352,7 +352,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **llama.cpp** | GGUF 포맷 기반으로 일반 PC와 서버에서 로컬 LLM을 빠르고 정밀하게 추론하는 C/C++ 표준 엔진. | [링크](https://github.com/ggml-org/llama.cpp) |
 | **vLLM** | PagedAttention 기반으로 대규모 동시 요청을 고처리량으로 서빙하는 프로덕션 LLM 추론 엔진. | [링크](https://github.com/vllm-project/vllm) |
 | **Strata** | 초거대 로컬 MoE 모델을 소비자 하드웨어에서 효율적으로 구동하기 위한 로컬 추론 엔진. | [링크](https://github.com/Niko1221/Strata) |
-| **Colibri** | 수천억 파라미터급 초대형 모델을 RAM에 다 올리지 않고 필요한 부분만 SSD 디스크에서 꺼내 구동하는 로컬 LLM 엔진. | [링크](https://github.com/JustVugg/colibri) |
+| **Colibri** | 자주 쓰는 전문가는 GPU(CUDA·Vulkan)에, 덜 쓰는 전문가는 RAM과 NVMe SSD로 분산해 실행하는 C 기반 계층형 MoE 추론 엔진 (Apache-2.0). | [링크](https://github.com/JustVugg/colibri) |
 | **AirLLM** | 모델 레이어를 한 장씩만 GPU 메모리에 올려 적은 VRAM에서도 대형 LLM을 추론할 수 있게 해주는 도구. | [링크](https://github.com/lyogavin/airllm) |
 | **FreeToken** | 자주 쓰는 모델 가중치만 GPU에 올려 8GB 노트북에서도 로컬 대형 코딩 모델을 빠르게 실행하는 추론 도구 (Linux+NVIDIA). | [링크](https://github.com/FlashML-org/FreeToken) |
 | **Unsloth** | 로컬 GPU 환경에서 LLM 파인튜닝 속도를 높이고 메모리 사용량을 크게 줄여주는 오픈소스 학습 라이브러리. | [링크](https://github.com/unslothai/unsloth) |
@@ -394,6 +394,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Amazon Ergo** | Amazon FMR이 소프트웨어 엔지니어링·에이전트 작업용으로 공개한 1.1조 파라미터(활성 550억)·100만 토큰 문맥 MoE 오픈웨이트 모델 (MXFP4 약 626GB, 커스텀 라이선스라 개인 로컬 실행은 어려움). | [링크](https://huggingface.co/Amazon-FMR/Ergo) |
 | **Amperite** | NVIDIA Blackwell 전용 Basalt 추론 엔진을 Ampere(sm_86, RTX 3060~3090 Ti·A2000~A6000)로 포팅해 .basalt 팩과 멀티 GPU 피어 모드를 지원하는 로컬 LLM 엔진 (MIT). | [링크](https://github.com/Artiik373/amperite) |
 | **Basalt-Ada** | jesdga95/basalt에 NVIDIA Ada Lovelace(RTX 40 시리즈) 지원을 추가한 커뮤니티 포크 로컬 LLM 엔진 (MIT). | [링크](https://github.com/ilfarpro/basalt-ada) |
+| **Bitcoin Core** | 비트코인 네트워크의 공식 레퍼런스 노드 구현체로, 풀 노드·지갑·RPC를 제공하는 C++ 오픈소스 (MIT, AI 프로젝트 아님 — 2026-12 CVE-2026-117348 보안 패치로 v30.5·v31.3·v32.1 업데이트 권고). | [링크](https://github.com/bitcoin/bitcoin) |
 
 </details>
 
@@ -415,7 +416,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Sherlock** | 400개 이상의 웹사이트에서 특정 아이디(Username) 사용 여부를 조회하는 오픈소스 OSINT 도구. | [링크](https://github.com/sherlock-project/sherlock) |
 | **Holehe** | 이메일 주소 하나로 어떤 온라인 서비스에 가입되어 있는지 확인하는 개인 보안 점검용 OSINT 도구. | [링크](https://github.com/megadose/holehe) |
 | **authentik** | SSO, OAuth2, SAML, LDAP를 지원하는 셀프호스팅 오픈소스 통합 인증(IdP) 서버. | [링크](https://github.com/goauthentik/authentik) |
-| **Heretic** | 재학습 없이 오픈 웨이트 모델의 과도한 거절 성향이나 상투적 말투를 조정하는 연구용 도구 (윤리·안전 범위 내 사용). | [링크](https://github.com/p-e-w/heretic) |
+| **Heretic** | 재학습 없이 오픈 웨이트 모델의 거절·아첨·AI 슬롭 성향을 조정하는 연구용 도구 (AGPL-3.0, 2026-12 기준 저장소가 아카이브되어 유지보수 중단, 윤리·안전 범위 내 사용). | [링크](https://github.com/p-e-w/heretic) |
 | **Infisical** | API 키·비밀번호·인증서 관리와 AI 에이전트용 중간 비밀 금고(토큰·비용 추적)를 제공하는 오픈소스 시크릿 관리 플랫폼(코어 MIT Expat, ee/ 별도). | [링크](https://github.com/Infisical/infisical) |
 | **Decepticon** | 모의 침투(레드팀) 훈련용 자율 보안 에이전트 프레임워크(Apache-2.0). 소유자의 서면 허가를 받은 시스템의 점검에만 사용해야 합니다. | [링크](https://github.com/BitterSecurity/Decepticon) |
 

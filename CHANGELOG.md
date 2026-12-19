@@ -9,11 +9,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [Unreleased]
 
 ### Fixed
+- **Status and numbers refreshed (2026-12-19):** `Heretic` now states that `p-e-w/heretic` is archived and read-only (AGPL-3.0, no more updates); `plinkfx` now lists 303 sound effects (was 274, README as of 2026-12-19); `Colibri` description now says hot experts stay on the GPU while cold ones spill to RAM and NVMe SSD. `Real-ESRGAN` was already marked as paused since August 2024 (last push 2024-08-06) and needed no change.
 - **Moved GitHub repos (2026-12-07):** `Ponytail` → `https://github.com/DietrichGebert/ponytail` and `HyperFrames` → `https://github.com/heygen-com/hyperframes` (old URLs returned 404); star counts refreshed (5 other 404 entries left unchanged).
 - **Juice-1 link (2026-12-10):** `juice-1.com` no longer resolves; the entry now points to the official `https://tryjuice.ai/` and links the new Korean deep dive.
 - **chrome-devtools-mcp license (2026-12-18):** description now states the BSD-3-Clause license (an earlier deep dive listed Apache-2.0). AFFiNE (mixed license) and AutoClip (`zhouxiaoka/autoclip`) were already correct.
 
 ### Added
+- **1 new entry** (catalog: **295 → 296 tools**, 2026-12-19 update), linked to the Korean GitHub weekly trending post and checked against its GitHub repo:
+  - **🖥️ Local AI, Serving & Infrastructure (`06-local-ai-and-infra`, +1):** `Bitcoin Core` — reference Bitcoin full node (MIT); not an AI project, listed because it trended and shipped the CVE-2026-117348 fix in v30.5 / v31.3 / v32.1.
+  - Skipped as already listed: Strata, Colibri, oMLX, Magnitude, Basalt, Project Maya, DwarfStar (ds4), TensorFold, Unsloth, Orca, CrossDesk, Infisical, Laravel for Rust, last30days-skill, OpenWorker, formal-math, awesome-design-md, Gemini Nano Banana 3 (already covered), OpenAI Codex Capture Plugin, UI Pattern Atlas, Juice-1, pixelfx. Skipped as unconfirmable: `ChatGPT Images 2.6 (GPT-Image-2.6)` (only the generic openai.com home page is cited, no model page).
+- **Star refresh (2026-12-19):** 251 entries (250 of 251 repos) updated, 1 repo not found (`kyopark2014/llm-agent-book`, HTTP 404, previous value kept). `stars_week_delta` is filled for 235 entries against the 2026-12-11 snapshot; the rest are new, org pages, or not on GitHub. The README star date and the web app's Popular and Rising sorts read the refreshed fields.
+- **Trends (2026-12-19):** no change; the local inference engine bullet already covers GPU, RAM, and SSD tiered offloading.
 - **6 new entries** (catalog: **280 → 286 tools**, 2026-12-18 second pass), each linked to its Korean deep-dive post and checked against its GitHub repo, Hugging Face page or site:
   - **⚡ Productivity, Collaboration & Business (`02-productivity-and-business`, +1):** `Knowledge Wiki (Anthropic Quickstart)` — markdown knowledge wiki reference notebook for Managed Agents (MIT).
   - **🎨 Media, Design & Creative (`03-media-and-creative`, +2):** `Gestalt` — design orchestration service that directs coding and asset models (sign-up required); `Handy` — offline open-source dictation app (MIT, listed by its GitHub repo; site handy.computer).
