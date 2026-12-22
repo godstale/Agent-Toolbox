@@ -6,12 +6,19 @@
     "pages_url": "https://godstale.github.io/Agent-Toolbox/",
     "blog_url": "https://godstale.mycafe24.com/",
     "hub_post_url": "https://godstale.mycafe24.com/?p=1115",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-22",
     "subtitle_en": "Curated Directory of AI Agent Open Source, Skills, MCP Servers, Apps & Tools",
     "version": "1.0.1",
-    "stars_updated_at": "2026-12-19"
+    "stars_updated_at": "2026-12-22"
   },
   "trends": [
+    {
+      "title": "에이전트 전용 클라우드 샌드박스 경쟁: Daytona·E2B·Modal·Cloudflare·Vercel·AWS",
+      "summary": "에이전트가 만든 코드를 격리된 가상 컴퓨터에서 실행하는 샌드박스 서비스가 잇따라 규모를 공개하고 있습니다. Daytona·E2B·Modal은 연환산 매출과 기업가치를 발표했고, Cloudflare·Vercel·AWS AgentCore도 microVM 격리와 스냅샷, 대기 시간 과금 방식을 앞세워 경쟁합니다. 선택 기준은 기동 속도, 격리 수준, 스냅샷 지원, 유휴 시간 과금이며, 연환산 매출은 현재 속도를 환산한 수치이고 Daytona는 오픈소스 저장소 유지보수를 중단한 점을 확인해야 합니다.",
+      "related_url": "https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/",
+      "title_en": "Agent Cloud Sandboxes: Daytona, E2B, Modal, Cloudflare, Vercel & AWS Compete",
+      "summary_en": "Sandbox services that run agent-written code in isolated virtual computers keep reporting larger numbers. Daytona, E2B, and Modal have announced annualized revenue or valuations, while Cloudflare, Vercel, and AWS AgentCore compete on microVM isolation, snapshots, and billing that skips idle wait time. Compare start-up speed, isolation level, snapshot support, and idle billing, and note that annualized revenue is a run-rate figure and that Daytona has stopped maintaining its open-source repo."
+    },
     {
       "title": "코딩 에이전트를 한 화면에서 지휘하는 워크스페이스 앱: Orca·Paseo·T3 Code",
       "summary": "Claude Code·Codex 같은 에이전트를 직접 만들지 않고 한곳에서 여러 개 돌리는 워크스페이스 앱이 한꺼번에 주목받고 있습니다. Orca는 기존 구독을 그대로 쓰며 역할별 봇 팀과 내장 브라우저를, Paseo는 로컬 데몬을 두고 모바일·웹에서 원격 지휘하며 Paseo Hub로 GitHub·Slack 이벤트를 연결하고, T3 Code는 채팅 UI에 인라인 차트와 게스트 링크 협업을 얹었습니다. 에이전트 자체보다 여러 에이전트를 묶는 작업 환경에서 경쟁이 벌어지는 흐름입니다.",
@@ -32,13 +39,6 @@
       "related_url": "https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/",
       "title_en": "Local Inference Engines Surge with Qwen4: Tuned per Hardware, Now Reaching RTX 30 and 40",
       "summary_en": "Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading. Amperite, a port of Basalt to RTX 30 (Ampere), and Basalt-Ada, a fork for RTX 40 (Ada), now widen the choice of an engine that fits your machine to consumer GPUs. All speed figures are the authors' own measurements."
-    },
-    {
-      "title": "게임 개발·스프라이트 제작 오픈소스 파이프라인",
-      "summary": "pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt, plinkfx에 더해 이미지 생성 AI 없이 WebGL2 코드만으로 픽셀 아트와 HTML 게임을 만드는 pixelcore까지, 2D 게임용 스프라이트·VFX·효과음을 에이전트로 생성하고 정리하는 오픈소스 파이프라인이 빠르게 늘고 있습니다.",
-      "related_url": "https://godstale.mycafe24.com/ai-game-asset-skills-pixelcore-agent-sprite-forge-guide/",
-      "title_en": "Open-Source Game Dev & Sprite Asset Pipelines",
-      "summary_en": "Beyond pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt, and plinkfx, pixelcore now builds pixel art and HTML games from WebGL2 code with no image-generation AI, so open-source pipelines for generating and cleaning 2D game sprites, VFX, and SFX with agents keep growing fast."
     }
   ],
   "categories": [
@@ -116,8 +116,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=801",
       "subcategory_en": "Coding Agent Skills",
       "description_en": "Structured coding workflow skills covering spec verification, planning, TDD, and two-stage code review (pick only the sub-skills you need).",
-      "stars": 340701,
-      "stars_week_delta": 4451
+      "stars": 341831,
+      "stars_week_delta": 5581
     },
     {
       "name": "Matt Pocock Skills (Grill-me 포함)",
@@ -136,8 +136,8 @@
       "name_en": "Matt Pocock Skills (incl. Grill-me)",
       "subcategory_en": "Coding Agent Skills",
       "description_en": "Practical AI coding skills by Matt Pocock, including interview-style design critique (Grill-me) and session retrospectives (/retro).",
-      "stars": 352630,
-      "stars_week_delta": 7829
+      "stars": 354634,
+      "stars_week_delta": 9833
     },
     {
       "name": "addyosmani/agent-skills",
@@ -154,8 +154,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1136",
       "subcategory_en": "Coding Agent Skills",
       "description_en": "Production-grade coding agent skills by Addy Osmani covering spec, plan, build, test, review, simplify, and ship stages.",
-      "stars": 125711,
-      "stars_week_delta": 1582
+      "stars": 126075,
+      "stars_week_delta": 1946
     },
     {
       "name": "pstack (Lauren Tan)",
@@ -172,8 +172,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1136",
       "subcategory_en": "Coding Agent Skills",
       "description_en": "Practical coding agent plugin and skill suite by Lauren Tan for structured implementation and verification loops.",
-      "stars": 26335,
-      "stars_week_delta": 3083
+      "stars": 26921,
+      "stars_week_delta": 3669
     },
     {
       "name": "Andrej Karpathy Skills",
@@ -190,8 +190,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=801",
       "subcategory_en": "Coding Agent Skills",
       "description_en": "Coding efficiency skills inspired by Andrej Karpathy to prevent code bloat and unnecessary edits to surrounding files.",
-      "stars": 241989,
-      "stars_week_delta": 1965
+      "stars": 242438,
+      "stars_week_delta": 2414
     },
     {
       "name": "Ponytail",
@@ -206,8 +206,8 @@
       ],
       "subcategory_en": "Coding Agent Skills",
       "description_en": "Concise senior-developer style coding skill focused on saving tokens and avoiding over-engineered code.",
-      "stars": 216342,
-      "stars_week_delta": 7438,
+      "stars": 217779,
+      "stars_week_delta": 8875,
       "wp_url": "https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/"
     },
     {
@@ -223,8 +223,8 @@
       ],
       "subcategory_en": "Coding Agent Skills",
       "description_en": "Agent skill applying Robert C. Martin's (Uncle Bob) Clean Code discipline and TDD workflow.",
-      "stars": 9578,
-      "stars_week_delta": 172
+      "stars": 9603,
+      "stars_week_delta": 197
     },
     {
       "name": "GoogleChrome/modern-web-guidance-src",
@@ -243,8 +243,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1168",
       "subcategory_en": "Official Platform & Framework Skills",
       "description_en": "Official Google Chrome skill and CLI guiding coding agents to use modern HTML, CSS, native browser APIs, and Baseline standards.",
-      "stars": 13024,
-      "stars_week_delta": 167
+      "stars": 13057,
+      "stars_week_delta": 200
     },
     {
       "name": "anthropics/skills (Skill Creator 포함)",
@@ -262,8 +262,8 @@
       "name_en": "anthropics/skills (incl. Skill Creator)",
       "subcategory_en": "Official Platform & Framework Skills",
       "description_en": "Official Anthropic agent skills repository, including document workflows (pptx, xlsx) and Skill Creator for building and evaluating skills.",
-      "stars": 209704,
-      "stars_week_delta": 2725
+      "stars": 210577,
+      "stars_week_delta": 3598
     },
     {
       "name": "Supabase Agent Skills",
@@ -279,8 +279,8 @@
       ],
       "subcategory_en": "Official Platform & Framework Skills",
       "description_en": "Official skills teaching coding agents how to manage Supabase databases, authentication, and migrations.",
-      "stars": 3255,
-      "stars_week_delta": 24
+      "stars": 3266,
+      "stars_week_delta": 35
     },
     {
       "name": "Vercel Agent Skills",
@@ -296,8 +296,8 @@
       ],
       "subcategory_en": "Official Platform & Framework Skills",
       "description_en": "Official Vercel Labs skills for Next.js, React Server Components, and deployment best practices.",
-      "stars": 36112,
-      "stars_week_delta": 305
+      "stars": 36203,
+      "stars_week_delta": 396
     },
     {
       "name": "Google Cloud Skills (google/skills)",
@@ -313,8 +313,8 @@
       ],
       "subcategory_en": "Official Platform & Framework Skills",
       "description_en": "Official Google repository packing 100+ agent skills for working with Google Cloud Platform (GCP) services.",
-      "stars": 26265,
-      "stars_week_delta": 314
+      "stars": 26475,
+      "stars_week_delta": 524
     },
     {
       "name": "android/skills",
@@ -330,8 +330,8 @@
       ],
       "subcategory_en": "Official Platform & Framework Skills",
       "description_en": "Official Google agent skills for Android development including CameraX and Jetpack Compose.",
-      "stars": 11076,
-      "stars_week_delta": 104
+      "stars": 11095,
+      "stars_week_delta": 123
     },
     {
       "name": "affaan-m/ECC (Everything Claude Code)",
@@ -347,8 +347,8 @@
       ],
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Large-scale agent harness bundling specialized sub-agents (planning, review, security), hooks, and hundreds of workflow skills.",
-      "stars": 324907,
-      "stars_week_delta": 3780
+      "stars": 326299,
+      "stars_week_delta": 5172
     },
     {
       "name": "Paseo",
@@ -366,8 +366,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1163",
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Multi-agent workspace running Claude Code, Codex, and other agents in parallel isolated Git worktrees with web and mobile control.",
-      "stars": 28427,
-      "stars_week_delta": 601
+      "stars": 28574,
+      "stars_week_delta": 748
     },
     {
       "name": "Worktrunk",
@@ -384,8 +384,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "CLI tool that assigns separate Git worktree folders to parallel coding agents and merges results cleanly.",
-      "stars": 13081,
-      "stars_week_delta": 68
+      "stars": 13092,
+      "stars_week_delta": 79
     },
     {
       "name": "OpenRig",
@@ -400,8 +400,8 @@
       ],
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Agent orchestration framework separating responsibilities between lead and worker agents.",
-      "stars": 9129,
-      "stars_week_delta": 51
+      "stars": 9154,
+      "stars_week_delta": 76
     },
     {
       "name": "ruflo",
@@ -417,8 +417,8 @@
       ],
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Multi-agent orchestration layer built on top of Claude Code and Codex.",
-      "stars": 84727,
-      "stars_week_delta": 639,
+      "stars": 84888,
+      "stars_week_delta": 800,
       "wp_url": "https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/"
     },
     {
@@ -435,8 +435,8 @@
       ],
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Plugin-based execution harness unifying models, tools, skills, and run histories for AI agents.",
-      "stars": 297445,
-      "stars_week_delta": 4013
+      "stars": 298368,
+      "stars_week_delta": 4936
     },
     {
       "name": "Google Research Harness²",
@@ -453,8 +453,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1170",
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Research repository exploring self-improving agent execution harnesses through automated experimentation.",
-      "stars": 30233,
-      "stars_week_delta": 2233
+      "stars": 31760,
+      "stars_week_delta": 3760
     },
     {
       "name": "GSD (Get Sh*t Done)",
@@ -469,8 +469,8 @@
       ],
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Spec-driven AI development framework designed to keep context windows clean and focused.",
-      "stars": 64033,
-      "stars_week_delta": -27
+      "stars": 64020,
+      "stars_week_delta": -40
     },
     {
       "name": "Agency Agents",
@@ -486,8 +486,8 @@
       ],
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Desktop app and CLI for browsing and installing specialized developer, architect, and domain agent personas.",
-      "stars": 176891,
-      "stars_week_delta": 2720,
+      "stars": 177179,
+      "stars_week_delta": 3008,
       "wp_url": "https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/"
     },
     {
@@ -504,8 +504,8 @@
       ],
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Plugin that lets you invoke OpenAI Codex directly from inside a Claude Code session for reviews or sub-tasks.",
-      "stars": 36027,
-      "stars_week_delta": 163
+      "stars": 36094,
+      "stars_week_delta": 230
     },
     {
       "name": "t3code",
@@ -521,8 +521,8 @@
       ],
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Web, desktop, and mobile control interface for running your local Claude Code, Codex, or Cursor sessions remotely.",
-      "stars": 105355,
-      "stars_week_delta": 8811
+      "stars": 107740,
+      "stars_week_delta": 11196
     },
     {
       "name": "OpenMausBot",
@@ -538,8 +538,8 @@
       ],
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Open-source local desktop app managing Claude, Codex, and other CLI agents inside a messaging-style interface with permission controls.",
-      "stars": 32841,
-      "stars_week_delta": 995
+      "stars": 33025,
+      "stars_week_delta": 1179
     },
     {
       "name": "Nodeterm",
@@ -556,8 +556,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=848",
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Infinite-canvas desktop app displaying multiple AI agent terminals as visual nodes for at-a-glance monitoring.",
-      "stars": 2617,
-      "stars_week_delta": 12
+      "stars": 2619,
+      "stars_week_delta": 14
     },
     {
       "name": "Hermes Agent",
@@ -573,8 +573,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=804",
       "subcategory_en": "Multi-Agent Orchestration & Harnesses",
       "description_en": "Open-source local AI agent and bot-mode execution framework by Nous Research.",
-      "stars": 274425,
-      "stars_week_delta": 3851
+      "stars": 275207,
+      "stars_week_delta": 4633
     },
     {
       "name": "codebase-memory-mcp",
@@ -591,8 +591,8 @@
       ],
       "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
       "description_en": "Local MCP server that indexes an entire codebase into an offline Tree-sitter knowledge graph to drastically cut search tokens.",
-      "stars": 50172,
-      "stars_week_delta": 256
+      "stars": 50242,
+      "stars_week_delta": 326
     },
     {
       "name": "Trail-code (구 Graft)",
@@ -609,8 +609,8 @@
       "name_en": "Trail-code (formerly Graft)",
       "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
       "description_en": "Self-learning local context layer that builds function call maps and reports change blast radius on every prompt.",
-      "stars": 11837,
-      "stars_week_delta": 72
+      "stars": 11858,
+      "stars_week_delta": 93
     },
     {
       "name": "code-review-graph",
@@ -626,8 +626,8 @@
       ],
       "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
       "description_en": "Builds a repository dependency graph so AI reviewers only read the files relevant to a change.",
-      "stars": 33217,
-      "stars_week_delta": 88
+      "stars": 33252,
+      "stars_week_delta": 123
     },
     {
       "name": "open-code-review",
@@ -642,8 +642,8 @@
       ],
       "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
       "description_en": "Code review tool from Alibaba separating deterministic rule matching from LLM-based contextual judgment.",
-      "stars": 59658,
-      "stars_week_delta": 422
+      "stars": 59755,
+      "stars_week_delta": 519
     },
     {
       "name": "plannotator",
@@ -660,8 +660,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1168",
       "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
       "description_en": "Browser UI for reviewing agent plans and diffs with inline comments in one pass, featuring a unified Inbox collecting questions and review requests from multiple agents.",
-      "stars": 17585,
-      "stars_week_delta": 398
+      "stars": 17676,
+      "stars_week_delta": 489
     },
     {
       "name": "Understand-Anything",
@@ -678,8 +678,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=801",
       "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
       "description_en": "Multi-agent plugin combining Tree-sitter analysis and interactive web dashboards to map large codebases.",
-      "stars": 97012,
-      "stars_week_delta": 838
+      "stars": 97294,
+      "stars_week_delta": 1120
     },
     {
       "name": "Graphify",
@@ -696,8 +696,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=801",
       "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
       "description_en": "Lightweight CLI and skill converting code, docs, and PDFs into a queryable local Tree-sitter knowledge graph.",
-      "stars": 162635,
-      "stars_week_delta": 2897
+      "stars": 163611,
+      "stars_week_delta": 3873
     },
     {
       "name": "Archify",
@@ -712,8 +712,8 @@
       ],
       "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
       "description_en": "Converts codebases or system descriptions into clear architecture diagrams automatically.",
-      "stars": 112272,
-      "stars_week_delta": 4533
+      "stars": 113020,
+      "stars_week_delta": 5281
     },
     {
       "name": "NVIDIA SkillEvaluator",
@@ -730,8 +730,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1168",
       "subcategory_en": "Code Review, Analysis & Knowledge Graphs",
       "description_en": "Multi-tier open-source framework from NVIDIA to validate agent skills (SKILL.md) for schema, security, and behavioral lift.",
-      "stars": 5048,
-      "stars_week_delta": 116
+      "stars": 5086,
+      "stars_week_delta": 154
     },
     {
       "name": "chrome-devtools-mcp",
@@ -748,8 +748,8 @@
       ],
       "subcategory_en": "Browser, Desktop Automation & Testing",
       "description_en": "Official Google MCP server letting agents open real Chrome DevTools to inspect network, console, and performance (BSD-3-Clause).",
-      "stars": 63949,
-      "stars_week_delta": 597
+      "stars": 64041,
+      "stars_week_delta": 689
     },
     {
       "name": "vercel-labs/agent-desktop",
@@ -766,8 +766,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Browser, Desktop Automation & Testing",
       "description_en": "Open-source Rust CLI and skill letting agents operate macOS, Windows, and Linux desktop apps via OS accessibility trees.",
-      "stars": 29277,
-      "stars_week_delta": 469
+      "stars": 29392,
+      "stars_week_delta": 584
     },
     {
       "name": "vercel-labs/agent-browser",
@@ -783,8 +783,8 @@
       ],
       "subcategory_en": "Browser, Desktop Automation & Testing",
       "description_en": "Minimal CLI enabling AI agents to navigate and interact with web browsers through shell commands.",
-      "stars": 56524,
-      "stars_week_delta": 434
+      "stars": 56652,
+      "stars_week_delta": 562
     },
     {
       "name": "browser-use",
@@ -799,8 +799,8 @@
       ],
       "subcategory_en": "Browser, Desktop Automation & Testing",
       "description_en": "Open-source Python framework enabling LLM agents to autonomously click, type, and navigate web pages.",
-      "stars": 123890,
-      "stars_week_delta": 653
+      "stars": 124064,
+      "stars_week_delta": 827
     },
     {
       "name": "Playwright",
@@ -817,8 +817,8 @@
       ],
       "subcategory_en": "Browser, Desktop Automation & Testing",
       "description_en": "Microsoft's open-source cross-browser automation and end-to-end UI testing framework.",
-      "stars": 102892,
-      "stars_week_delta": 568
+      "stars": 103067,
+      "stars_week_delta": 743
     },
     {
       "name": "tester-army/e2e",
@@ -834,8 +834,8 @@
       ],
       "subcategory_en": "Browser, Desktop Automation & Testing",
       "description_en": "End-to-end testing framework that lets you mix natural-language test steps with standard code assertions.",
-      "stars": 15225,
-      "stars_week_delta": 191
+      "stars": 15270,
+      "stars_week_delta": 236
     },
     {
       "name": "Google ARTEMIS",
@@ -851,8 +851,8 @@
       ],
       "subcategory_en": "Browser, Desktop Automation & Testing",
       "description_en": "Google's UI testing agent that automatically drives and tests Android apps from natural-language instructions.",
-      "stars": 19194,
-      "stars_week_delta": 255
+      "stars": 19263,
+      "stars_week_delta": 324
     },
     {
       "name": "CLI-Anything",
@@ -868,8 +868,8 @@
       ],
       "subcategory_en": "Terminals, IDEs & Dev Utilities",
       "description_en": "Skill and wrapper toolkit that exposes GUI programs and general software as agent-friendly CLI commands.",
-      "stars": 74704,
-      "stars_week_delta": 2038
+      "stars": 75181,
+      "stars_week_delta": 2515
     },
     {
       "name": "JetBrains Thinkrail",
@@ -885,8 +885,8 @@
       ],
       "subcategory_en": "Terminals, IDEs & Dev Utilities",
       "description_en": "Lightweight desktop AI coding tool from JetBrains Incubator with the open-source pi coding agent built in.",
-      "stars": 8627,
-      "stars_week_delta": 36
+      "stars": 8634,
+      "stars_week_delta": 43
     },
     {
       "name": "Open Interpreter",
@@ -902,8 +902,8 @@
       ],
       "subcategory_en": "Terminals, IDEs & Dev Utilities",
       "description_en": "Open-source terminal coding agent that lets local and open-weight models write and execute code directly.",
-      "stars": 69096,
-      "stars_week_delta": 37
+      "stars": 69116,
+      "stars_week_delta": 57
     },
     {
       "name": "Ghostty",
@@ -919,8 +919,8 @@
       ],
       "subcategory_en": "Terminals, IDEs & Dev Utilities",
       "description_en": "Fast, lightweight, GPU-accelerated native terminal emulator for macOS and Linux.",
-      "stars": 65297,
-      "stars_week_delta": 149
+      "stars": 65368,
+      "stars_week_delta": 220
     },
     {
       "name": "Expo Exact",
@@ -937,8 +937,8 @@
       ],
       "subcategory_en": "Backend, Database & Infra Dev Tools",
       "description_en": "AI-friendly, Rust-backed cross-platform runtime by Expo for building web, macOS, iOS, and Linux apps without React.",
-      "stars": 6337,
-      "stars_week_delta": 223
+      "stars": 6375,
+      "stars_week_delta": 261
     },
     {
       "name": "drawDB",
@@ -954,8 +954,8 @@
       ],
       "subcategory_en": "Backend, Database & Infra Dev Tools",
       "description_en": "Browser-based open-source database ERD editor and SQL generator requiring zero setup.",
-      "stars": 40520,
-      "stars_week_delta": 13
+      "stars": 40524,
+      "stars_week_delta": 17
     },
     {
       "name": "Appwrite",
@@ -971,8 +971,8 @@
       ],
       "subcategory_en": "Backend, Database & Infra Dev Tools",
       "description_en": "Open-source Backend-as-a-Service (BaaS) providing auth, databases, storage, functions, and hosting in one stack.",
-      "stars": 59082,
-      "stars_week_delta": 156
+      "stars": 59122,
+      "stars_week_delta": 196
     },
     {
       "name": "Floci",
@@ -989,8 +989,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Backend, Database & Infra Dev Tools",
       "description_en": "Lightweight local cloud emulator for running AWS-shaped services (S3, etc.) locally with zero cloud account or paid gates.",
-      "stars": 32625,
-      "stars_week_delta": 156
+      "stars": 32653,
+      "stars_week_delta": 184
     },
     {
       "name": "Arcane",
@@ -1006,8 +1006,8 @@
       ],
       "subcategory_en": "Backend, Database & Infra Dev Tools",
       "description_en": "Clean, self-hosted web UI for managing Docker containers, volumes, networks, and Compose stacks.",
-      "stars": 11122,
-      "stars_week_delta": 138
+      "stars": 11194,
+      "stars_week_delta": 210
     },
     {
       "name": "Coder",
@@ -1024,8 +1024,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1072",
       "subcategory_en": "Backend, Database & Infra Dev Tools",
       "description_en": "Self-hosted platform provisioning isolated remote dev environments for developers and AI agents via Docker and Terraform.",
-      "stars": 17678,
-      "stars_week_delta": 51
+      "stars": 17698,
+      "stars_week_delta": 71
     },
     {
       "name": "Supabase CLI",
@@ -1041,8 +1041,8 @@
       ],
       "subcategory_en": "Backend, Database & Infra Dev Tools",
       "description_en": "Official command-line tool for managing Supabase database migrations, Edge Functions, and local stacks.",
-      "stars": 2485,
-      "stars_week_delta": 5
+      "stars": 2487,
+      "stars_week_delta": 7
     },
     {
       "name": "Vercel CLI",
@@ -1058,8 +1058,8 @@
       ],
       "subcategory_en": "Backend, Database & Infra Dev Tools",
       "description_en": "Official CLI for controlling deployments, previews, and environment variables directly from agent loops.",
-      "stars": 16784,
-      "stars_week_delta": 28
+      "stars": 16795,
+      "stars_week_delta": 39
     },
     {
       "name": "GitHub CLI (gh)",
@@ -1090,8 +1090,8 @@
       ],
       "subcategory_en": "MCP, APIs & Reference Collections",
       "description_en": "Open-source MCP server toolbox by Google for connecting AI agents to databases and cloud services.",
-      "stars": 17303,
-      "stars_week_delta": 102
+      "stars": 17319,
+      "stars_week_delta": 118
     },
     {
       "name": "awesome-mcp-servers",
@@ -1106,8 +1106,8 @@
       ],
       "subcategory_en": "MCP, APIs & Reference Collections",
       "description_en": "Curated community directory of Model Context Protocol (MCP) servers organized by use case.",
-      "stars": 99367,
-      "stars_week_delta": 324
+      "stars": 99456,
+      "stars_week_delta": 413
     },
     {
       "name": "public-apis",
@@ -1123,8 +1123,8 @@
       ],
       "subcategory_en": "MCP, APIs & Reference Collections",
       "description_en": "Essential developer bookmark listing free public APIs across dozens of categories.",
-      "stars": 505467,
-      "stars_week_delta": 1190
+      "stars": 505831,
+      "stars_week_delta": 1554
     },
     {
       "name": "claude-quickstarts",
@@ -1140,8 +1140,8 @@
       ],
       "subcategory_en": "MCP, APIs & Reference Collections",
       "description_en": "Official starter templates from Anthropic for rapidly building Claude API and agent projects.",
-      "stars": 22769,
-      "stars_week_delta": 394
+      "stars": 22809,
+      "stars_week_delta": 434
     },
     {
       "name": "claude-code-tips",
@@ -1156,8 +1156,8 @@
       ],
       "subcategory_en": "MCP, APIs & Reference Collections",
       "description_en": "Community guide compiling practical tips and workflow tricks for getting more out of Claude Code.",
-      "stars": 10457,
-      "stars_week_delta": 22
+      "stars": 10460,
+      "stars_week_delta": 25
     },
     {
       "name": "RAD Debugger",
@@ -1173,8 +1173,8 @@
       ],
       "subcategory_en": "Systems, Compilers & Core Libraries",
       "description_en": "Native multi-process debugger open-sourced by Epic Games (Windows, with early Linux support).",
-      "stars": 8980,
-      "stars_week_delta": 22
+      "stars": 8991,
+      "stars_week_delta": 33
     },
     {
       "name": "LLVM Project",
@@ -1190,8 +1190,8 @@
       ],
       "subcategory_en": "Systems, Compilers & Core Libraries",
       "description_en": "Modular compiler and toolchain infrastructure powering Rust, Swift, Clang, and modern code optimization.",
-      "stars": 41881,
-      "stars_week_delta": 96
+      "stars": 41910,
+      "stars_week_delta": 125
     },
     {
       "name": "{fmt}",
@@ -1207,8 +1207,8 @@
       ],
       "subcategory_en": "Systems, Compilers & Core Libraries",
       "description_en": "Modern open-source C++ text formatting library offering fast, safe, Python-like syntax.",
-      "stars": 26019,
-      "stars_week_delta": -71
+      "stars": 26023,
+      "stars_week_delta": -67
     },
     {
       "name": "Modular Mojo",
@@ -1224,8 +1224,8 @@
       ],
       "subcategory_en": "Systems, Compilers & Core Libraries",
       "description_en": "High-performance programming language combining Python-friendly syntax with systems-level speed for AI.",
-      "stars": 30304,
-      "stars_week_delta": 26
+      "stars": 30312,
+      "stars_week_delta": 34
     },
     {
       "name": "OfficeCLI",
@@ -1244,8 +1244,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=867",
       "subcategory_en": "Documents, Office & Personal Productivity",
       "description_en": "Single-binary CLI for automating Word, Excel, and PowerPoint edits without installing Microsoft Office.",
-      "stars": 34158,
-      "stars_week_delta": 207
+      "stars": 34196,
+      "stars_week_delta": 245
     },
     {
       "name": "Taskwarrior",
@@ -1261,8 +1261,8 @@
       ],
       "subcategory_en": "Documents, Office & Personal Productivity",
       "description_en": "Lightweight, fast open-source command-line task and issue tracker.",
-      "stars": 6211,
-      "stars_week_delta": 5
+      "stars": 6215,
+      "stars_week_delta": 9
     },
     {
       "name": "Obsidian",
@@ -1294,8 +1294,8 @@
       ],
       "subcategory_en": "Documents, Office & Personal Productivity",
       "description_en": "Local-first open-source AI meeting assistant providing real-time transcription, speaker diarization, and summaries without cloud upload.",
-      "stars": 33576,
-      "stars_week_delta": 148
+      "stars": 33622,
+      "stars_week_delta": 194
     },
     {
       "name": "i-have-adhd",
@@ -1311,8 +1311,8 @@
       ],
       "subcategory_en": "Documents, Office & Personal Productivity",
       "description_en": "Response-style skill that forces AI agents to lead with the conclusion instead of burying answers under long preambles.",
-      "stars": 67092,
-      "stars_week_delta": 1052
+      "stars": 67356,
+      "stars_week_delta": 1316
     },
     {
       "name": "claude-mem",
@@ -1329,8 +1329,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Agent Memory, Wikis & Context",
       "description_en": "Summarizes session work and restores only relevant context in future sessions to mitigate context loss.",
-      "stars": 123406,
-      "stars_week_delta": 842
+      "stars": 123732,
+      "stars_week_delta": 1168
     },
     {
       "name": "OpenViking",
@@ -1347,8 +1347,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=848",
       "subcategory_en": "Agent Memory, Wikis & Context",
       "description_en": "Dedicated context database designed for AI agents to store and retrieve long-term memory systematically.",
-      "stars": 43855,
-      "stars_week_delta": 310
+      "stars": 43937,
+      "stars_week_delta": 392
     },
     {
       "name": "Hindsight",
@@ -1363,8 +1363,8 @@
       ],
       "subcategory_en": "Agent Memory, Wikis & Context",
       "description_en": "Memory system that records past agent sessions and reflections to inform future decisions.",
-      "stars": 74974,
-      "stars_week_delta": 4661
+      "stars": 75681,
+      "stars_week_delta": 5368
     },
     {
       "name": "context-mode",
@@ -1379,8 +1379,8 @@
       ],
       "subcategory_en": "Agent Memory, Wikis & Context",
       "description_en": "Utility that prevents coding agents from quickly exhausting their context window with verbose tool output.",
-      "stars": 42718,
-      "stars_week_delta": 6525
+      "stars": 43672,
+      "stars_week_delta": 7479
     },
     {
       "name": "WeKnora",
@@ -1396,8 +1396,8 @@
       ],
       "subcategory_en": "Agent Memory, Wikis & Context",
       "description_en": "Open-source Tencent platform that turns internal documents into an interlinked wiki maintained by agents.",
-      "stars": 39702,
-      "stars_week_delta": 350
+      "stars": 39793,
+      "stars_week_delta": 441
     },
     {
       "name": "Semantica",
@@ -1430,8 +1430,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Agent Memory, Wikis & Context",
       "description_en": "Open-source framework that compiles database schemas and business terms into an ontology for reliable natural-language Text-to-SQL.",
-      "stars": 20556,
-      "stars_week_delta": 625
+      "stars": 20737,
+      "stars_week_delta": 806
     },
     {
       "name": "Agent-Reach",
@@ -1447,8 +1447,8 @@
       ],
       "subcategory_en": "Web Scraping, Research & Automation",
       "description_en": "Multi-platform web reader letting agents fetch content from X (Twitter), Reddit, YouTube, and web pages without paid APIs.",
-      "stars": 122097,
-      "stars_week_delta": 2575
+      "stars": 122744,
+      "stars_week_delta": 3222
     },
     {
       "name": "Firecrawl",
@@ -1464,8 +1464,8 @@
       ],
       "subcategory_en": "Web Scraping, Research & Automation",
       "description_en": "Agent-oriented web scraping and crawling tool converting websites into clean LLM-ready markdown and structured data.",
-      "stars": 221868,
-      "stars_week_delta": 2585
+      "stars": 222738,
+      "stars_week_delta": 3455
     },
     {
       "name": "Scrapling",
@@ -1482,8 +1482,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Web Scraping, Research & Automation",
       "description_en": "Adaptive Python web crawler that relocates target elements when page structures change (MCP supported; follow site terms).",
-      "stars": 109923,
-      "stars_week_delta": 915
+      "stars": 110183,
+      "stars_week_delta": 1175
     },
     {
       "name": "last30days-skill",
@@ -1499,8 +1499,8 @@
       ],
       "subcategory_en": "Web Scraping, Research & Automation",
       "description_en": "Research skill that gathers the past 30 days of discussions across Reddit, X, YouTube, and Hacker News into a single summary.",
-      "stars": 85797,
-      "stars_week_delta": 2373
+      "stars": 86500,
+      "stars_week_delta": 3076
     },
     {
       "name": "NotebookLM Skill (NotebookLM-PI)",
@@ -1516,8 +1516,8 @@
       ],
       "subcategory_en": "Web Scraping, Research & Automation",
       "description_en": "Skill integrating Google NotebookLM research workflows directly into the Claude Code terminal.",
-      "stars": 7809,
-      "stars_week_delta": -1
+      "stars": 7812,
+      "stars_week_delta": 2
     },
     {
       "name": "marketingskills",
@@ -1533,8 +1533,8 @@
       ],
       "subcategory_en": "Marketing, SEO & Business Workflows",
       "description_en": "Collection of 50+ agent skills for marketers covering CRO, copywriting, and SEO.",
-      "stars": 67166,
-      "stars_week_delta": 1425
+      "stars": 67628,
+      "stars_week_delta": 1887
     },
     {
       "name": "claude-seo",
@@ -1550,8 +1550,8 @@
       ],
       "subcategory_en": "Marketing, SEO & Business Workflows",
       "description_en": "SEO and GEO (Generative Engine Optimization) audit plugin for Claude Code covering technical SEO, schema, and exposure checks.",
-      "stars": 36273,
-      "stars_week_delta": 828
+      "stars": 36500,
+      "stars_week_delta": 1055
     },
     {
       "name": "open-seo",
@@ -1582,8 +1582,8 @@
       ],
       "subcategory_en": "Marketing, SEO & Business Workflows",
       "description_en": "Official Anthropic plugins supporting non-engineering roles such as sales, legal, and operations.",
-      "stars": 38453,
-      "stars_week_delta": 567
+      "stars": 38522,
+      "stars_week_delta": 636
     },
     {
       "name": "anthropics/financial-services",
@@ -1599,8 +1599,8 @@
       ],
       "subcategory_en": "Finance, Budgeting & Data Analysis",
       "description_en": "Official Anthropic agent suite tailored for investment banking and asset management workflows.",
-      "stars": 41989,
-      "stars_week_delta": 197
+      "stars": 42136,
+      "stars_week_delta": 344
     },
     {
       "name": "Sure (we-promise/sure)",
@@ -1617,8 +1617,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1168",
       "subcategory_en": "Finance, Budgeting & Data Analysis",
       "description_en": "Self-hosted open-source personal finance and budgeting web app (community continuation of Maybe Finance).",
-      "stars": 19589,
-      "stars_week_delta": 148
+      "stars": 19653,
+      "stars_week_delta": 212
     },
     {
       "name": "daily_stock_analysis",
@@ -1635,8 +1635,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1168",
       "subcategory_en": "Finance, Budgeting & Data Analysis",
       "description_en": "Automated pipeline collecting stock quotes and news for LLM-generated reports sent via email or messenger (educational reference only).",
-      "stars": 77598,
-      "stars_week_delta": 448
+      "stars": 78120,
+      "stars_week_delta": 970
     },
     {
       "name": "Vibe-Trading",
@@ -1652,8 +1652,8 @@
       ],
       "subcategory_en": "Finance, Budgeting & Data Analysis",
       "description_en": "Open-source personal trading agent framework supporting natural-language strategy design, backtesting, and simulation.",
-      "stars": 40361,
-      "stars_week_delta": 408
+      "stars": 41680,
+      "stars_week_delta": 1727
     },
     {
       "name": "Kronos",
@@ -1670,8 +1670,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Finance, Budgeting & Data Analysis",
       "description_en": "Research model trained on financial charts to forecast price movements (not intended for live trading).",
-      "stars": 50225,
-      "stars_week_delta": 1481
+      "stars": 50470,
+      "stars_week_delta": 1726
     },
     {
       "name": "Google TimesFM",
@@ -1687,8 +1687,8 @@
       ],
       "subcategory_en": "Finance, Budgeting & Data Analysis",
       "description_en": "Pretrained foundation model from Google Research dedicated to time-series forecasting.",
-      "stars": 36521,
-      "stars_week_delta": 379
+      "stars": 36590,
+      "stars_week_delta": 448
     },
     {
       "name": "JobFinderOS (AI Job Search)",
@@ -1752,8 +1752,8 @@
       ],
       "subcategory_en": "Collaboration, Daily Life & Smart Home",
       "description_en": "MCP server connecting Home Assistant to Claude or ChatGPT for natural-language smart-home control and automation.",
-      "stars": 8490,
-      "stars_week_delta": 98
+      "stars": 8525,
+      "stars_week_delta": 133
     },
     {
       "name": "AIRI",
@@ -1769,8 +1769,8 @@
       ],
       "subcategory_en": "Collaboration, Daily Life & Smart Home",
       "description_en": "Self-hosted open-source AI companion supporting real-time voice chat and playing Minecraft.",
-      "stars": 52461,
-      "stars_week_delta": 204
+      "stars": 52510,
+      "stars_week_delta": 253
     },
     {
       "name": "WorldMonitor",
@@ -1786,8 +1786,8 @@
       ],
       "subcategory_en": "Collaboration, Daily Life & Smart Home",
       "description_en": "Open-source 3D globe dashboard visualizing 65+ live global API feeds (AGPL).",
-      "stars": 95667,
-      "stars_week_delta": 2994
+      "stars": 95956,
+      "stars_week_delta": 3283
     },
     {
       "name": "God's Eye View",
@@ -1803,8 +1803,8 @@
       ],
       "subcategory_en": "Collaboration, Daily Life & Smart Home",
       "description_en": "Browser-based 3D globe viewer displaying real-time aircraft, ship, satellite, and traffic data.",
-      "stars": 69710,
-      "stars_week_delta": 699
+      "stars": 69922,
+      "stars_week_delta": 911
     },
     {
       "name": "HyperFrames",
@@ -1821,8 +1821,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1071",
       "subcategory_en": "Video Production, Editing & Motion Graphics",
       "description_en": "Deterministic code-to-video engine that renders agent-written HTML/CSS/GSAP animations via headless Chrome.",
-      "stars": 110386,
-      "stars_week_delta": 11795
+      "stars": 111569,
+      "stars_week_delta": 12978
     },
     {
       "name": "Remotion",
@@ -1854,8 +1854,8 @@
       ],
       "subcategory_en": "Video Production, Editing & Motion Graphics",
       "description_en": "Multi-agent open-source video pipeline that analyzes reference reels, plans scenes, and edits complete videos.",
-      "stars": 89640,
-      "stars_week_delta": 2655
+      "stars": 90232,
+      "stars_week_delta": 3247
     },
     {
       "name": "MoneyPrinterTurbo",
@@ -1872,8 +1872,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=852",
       "subcategory_en": "Video Production, Editing & Motion Graphics",
       "description_en": "Open-source tool that generates full short-form videos (script, voiceover, subtitles, music) from a single topic line.",
-      "stars": 149769,
-      "stars_week_delta": 979
+      "stars": 150162,
+      "stars_week_delta": 1372
     },
     {
       "name": "video-use",
@@ -1889,8 +1889,8 @@
       ],
       "subcategory_en": "Video Production, Editing & Motion Graphics",
       "description_en": "Tool letting coding agents edit videos by reading word-level timestamped transcripts and building cut lists.",
-      "stars": 32544,
-      "stars_week_delta": 322
+      "stars": 32625,
+      "stars_week_delta": 403
     },
     {
       "name": "claude-video",
@@ -1906,8 +1906,8 @@
       ],
       "subcategory_en": "Video Production, Editing & Motion Graphics",
       "description_en": "Extracts video frames and subtitles so Claude can inspect and analyze video content visually.",
-      "stars": 23912,
-      "stars_week_delta": 559
+      "stars": 24101,
+      "stars_week_delta": 748
     },
     {
       "name": "OpenCut",
@@ -1922,8 +1922,8 @@
       ],
       "subcategory_en": "Video Production, Editing & Motion Graphics",
       "description_en": "Lightweight open-source video editor running directly in the web browser.",
-      "stars": 100710,
-      "stars_week_delta": 419
+      "stars": 100820,
+      "stars_week_delta": 529
     },
     {
       "name": "ArtCraft",
@@ -1939,8 +1939,8 @@
       ],
       "subcategory_en": "Video Production, Editing & Motion Graphics",
       "description_en": "Open-source desktop IDE for 2D compositing and 3D pose/camera staging that renders video across 60+ AI models.",
-      "stars": 43969,
-      "stars_week_delta": 486
+      "stars": 44094,
+      "stars_week_delta": 611
     },
     {
       "name": "Lemo-Opuscar",
@@ -1956,8 +1956,8 @@
       ],
       "subcategory_en": "Video Production, Editing & Motion Graphics",
       "description_en": "Film-style creative direction toolkit designed for Claude Code.",
-      "stars": 30984,
-      "stars_week_delta": 2761
+      "stars": 31668,
+      "stars_week_delta": 3445
     },
     {
       "name": "Manim (Community)",
@@ -1974,8 +1974,8 @@
       ],
       "subcategory_en": "Video Production, Editing & Motion Graphics",
       "description_en": "Open-source Python animation engine for math, algorithm, and technical explainers (pairs well with Claude Code).",
-      "stars": 44492,
-      "stars_week_delta": 613
+      "stars": 44641,
+      "stars_week_delta": 762
     },
     {
       "name": "Opus 5.5 Motion Graphic Collection (claudevideo.org)",
@@ -2007,8 +2007,8 @@
       ],
       "subcategory_en": "Video Production, Editing & Motion Graphics",
       "description_en": "Curated GitHub collection of notable motion graphic videos and prompts built with Claude Opus 5.5.",
-      "stars": 17996,
-      "stars_week_delta": 445
+      "stars": 18070,
+      "stars_week_delta": 519
     },
     {
       "name": "Skillry Motion Graphics Reference",
@@ -2069,8 +2069,8 @@
       ],
       "subcategory_en": "Voice (TTS/STT), Audio & Music",
       "description_en": "Open-source AI voice studio supporting voice cloning and transcription.",
-      "stars": 63186,
-      "stars_week_delta": 579
+      "stars": 63403,
+      "stars_week_delta": 796
     },
     {
       "name": "VoiceStudio",
@@ -2086,8 +2086,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1106",
       "subcategory_en": "Voice (TTS/STT), Audio & Music",
       "description_en": "Local-first open-source voice generator with built-in audio recording, trimming, and editing.",
-      "stars": 130131,
-      "stars_week_delta": 4202
+      "stars": 133115,
+      "stars_week_delta": 7186
     },
     {
       "name": "Chatterbox (Chatterbox-nano)",
@@ -2103,8 +2103,8 @@
       ],
       "subcategory_en": "Voice (TTS/STT), Audio & Music",
       "description_en": "Lightweight open-source text-to-speech (TTS) model by Resemble AI that runs smoothly on laptops.",
-      "stars": 28955,
-      "stars_week_delta": 287
+      "stars": 29089,
+      "stars_week_delta": 421
     },
     {
       "name": "ACE-Step",
@@ -2120,8 +2120,8 @@
       ],
       "subcategory_en": "Voice (TTS/STT), Audio & Music",
       "description_en": "Open-source AI music composition model available on GitHub and Hugging Face.",
-      "stars": 5262,
-      "stars_week_delta": 63
+      "stars": 5286,
+      "stars_week_delta": 87
     },
     {
       "name": "Suno",
@@ -2169,8 +2169,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=855",
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "Leading open-source node-graph GUI and inference engine for building custom image, video, 3D, and audio AI workflows.",
-      "stars": 152008,
-      "stars_week_delta": 1127
+      "stars": 152359,
+      "stars_week_delta": 1478
     },
     {
       "name": "Meta Segment Anything (SAM)",
@@ -2186,8 +2186,8 @@
       ],
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "Meta's segmentation model for isolating objects and removing backgrounds from images or video via text or clicks.",
-      "stars": 55263,
-      "stars_week_delta": 24
+      "stars": 55275,
+      "stars_week_delta": 36
     },
     {
       "name": "HiDream",
@@ -2219,8 +2219,8 @@
       ],
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "Ultra-lightweight (~8-10MB) open-source Photoshop alternative for macOS.",
-      "stars": 19298,
-      "stars_week_delta": 155
+      "stars": 19350,
+      "stars_week_delta": 207
     },
     {
       "name": "WaterMarks-Remover",
@@ -2236,8 +2236,8 @@
       ],
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "Open-source utility for removing image watermarks and cleaning file metadata.",
-      "stars": 30822,
-      "stars_week_delta": 603
+      "stars": 30998,
+      "stars_week_delta": 779
     },
     {
       "name": "TRELLIS.2 (Microsoft)",
@@ -2254,8 +2254,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=855",
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "Microsoft's open-source 3D asset generator supporting image/text-to-3D and localized material or part editing.",
-      "stars": 13804,
-      "stars_week_delta": 188
+      "stars": 13874,
+      "stars_week_delta": 258
     },
     {
       "name": "Modly",
@@ -2270,8 +2270,8 @@
       ],
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "Open-source tool that generates 3D models from images or prompts using a local GPU.",
-      "stars": 9088,
-      "stars_week_delta": 93
+      "stars": 9121,
+      "stars_week_delta": 126
     },
     {
       "name": "Rodin Gen-2.5 (Hyper3D)",
@@ -2302,8 +2302,8 @@
       ],
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "Open-source CAD generator that turns natural-language descriptions into STEP, STL, 3MF, and GLB 3D parts.",
-      "stars": 29060,
-      "stars_week_delta": 557,
+      "stars": 29200,
+      "stars_week_delta": 697,
       "wp_url": "https://godstale.mycafe24.com/claude-code-codex-domain-skills-game-anything-pocket-city-text-to-cad-guide/"
     },
     {
@@ -2321,8 +2321,8 @@
       ],
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "Browser-first open-source 3D architectural editor with native MCP and agent-skill support.",
-      "stars": 26379,
-      "stars_week_delta": 228
+      "stars": 26628,
+      "stars_week_delta": 477
     },
     {
       "name": "Three.js",
@@ -2338,8 +2338,8 @@
       ],
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "Standard JavaScript library for building WebGL and WebGPU 3D scenes in the browser.",
-      "stars": 121678,
-      "stars_week_delta": 799
+      "stars": 121953,
+      "stars_week_delta": 1074
     },
     {
       "name": "Anime.js",
@@ -2355,8 +2355,8 @@
       ],
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "Lightweight MIT-licensed JavaScript library for 2D, SVG, and CSS web animations.",
-      "stars": 76157,
-      "stars_week_delta": 506
+      "stars": 76267,
+      "stars_week_delta": 616
     },
     {
       "name": "react-force-graph",
@@ -2372,8 +2372,8 @@
       ],
       "subcategory_en": "Image, 3D, CAD & Web Graphics",
       "description_en": "React library for interactive 2D, 3D, and VR node-edge graph visualization.",
-      "stars": 3398,
-      "stars_week_delta": 3
+      "stars": 3400,
+      "stars_week_delta": 5
     },
     {
       "name": "Meta Astryx",
@@ -2391,8 +2391,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1168",
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
       "description_en": "Meta's internal React 19 + StyleX design system featuring a CLI and MCP server so agents query real components without hallucinating.",
-      "stars": 36702,
-      "stars_week_delta": 738
+      "stars": 36940,
+      "stars_week_delta": 976
     },
     {
       "name": "impeccable",
@@ -2408,8 +2408,8 @@
       ],
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
       "description_en": "Design language skill offering polish, bolder, critique, and audit commands to elevate agent-generated UIs.",
-      "stars": 128346,
-      "stars_week_delta": 3087
+      "stars": 129278,
+      "stars_week_delta": 4019
     },
     {
       "name": "taste-skill",
@@ -2425,8 +2425,8 @@
       ],
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
       "description_en": "Anti-slop frontend design skill instilling clear visual taste and layout discipline into coding agents.",
-      "stars": 131217,
-      "stars_week_delta": 3033
+      "stars": 132061,
+      "stars_week_delta": 3877
     },
     {
       "name": "ui-ux-pro-max-skill",
@@ -2442,8 +2442,8 @@
       ],
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
       "description_en": "Comprehensive UI/UX design intelligence skill packing 50+ styles, palettes, typography pairings, and framework guidelines.",
-      "stars": 165540,
-      "stars_week_delta": 3125
+      "stars": 166467,
+      "stars_week_delta": 4052
     },
     {
       "name": "Nutlope/hallmark",
@@ -2459,8 +2459,8 @@
       ],
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
       "description_en": "Design review skill from Together AI that checks fonts, colors, 50 theme candidates, and 8 browser viewports to eliminate AI slop.",
-      "stars": 71398,
-      "stars_week_delta": 1995
+      "stars": 71914,
+      "stars_week_delta": 2511
     },
     {
       "name": "jakubkrehel/skills",
@@ -2476,8 +2476,8 @@
       ],
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
       "description_en": "14 UI craftsmanship skills by design engineer Jakub Krehel covering spacing, typography, color, accessibility, and copy.",
-      "stars": 14314,
-      "stars_week_delta": 324
+      "stars": 14396,
+      "stars_week_delta": 406
     },
     {
       "name": "google-labs-code/stitch-skills",
@@ -2494,8 +2494,8 @@
       ],
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
       "description_en": "Official Google Labs skills integrating Stitch MCP for cohesive multi-page UI generation.",
-      "stars": 18467,
-      "stars_week_delta": 660
+      "stars": 18658,
+      "stars_week_delta": 851
     },
     {
       "name": "diagram-design",
@@ -2511,8 +2511,8 @@
       ],
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
       "description_en": "Claude Code skill generating 27 types of clean, self-contained HTML architecture and concept diagrams.",
-      "stars": 82944,
-      "stars_week_delta": 1477
+      "stars": 83404,
+      "stars_week_delta": 1937
     },
     {
       "name": "kill-ai-slop",
@@ -2527,8 +2527,8 @@
       ],
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
       "description_en": "Post-processing design skill focused on stripping generic AI visual clichés from generated interfaces.",
-      "stars": 1517,
-      "stars_week_delta": 11
+      "stars": 1519,
+      "stars_week_delta": 13
     },
     {
       "name": "im-not-ai / humanizer",
@@ -2544,8 +2544,8 @@
       ],
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
       "description_en": "Writing polish skill that removes mechanical AI phrasing and translation-like patterns for natural prose.",
-      "stars": 82367,
-      "stars_week_delta": 2940
+      "stars": 83257,
+      "stars_week_delta": 3830
     },
     {
       "name": "pixelfx",
@@ -2563,8 +2563,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Pixel VFX & Sprite Generation",
       "description_en": "MIT-licensed library rendering 244 procedural pixel-art VFX (fire, explosions, ice, lightning) via code into transparent sprite sheets.",
-      "stars": 13292,
-      "stars_week_delta": 1027
+      "stars": 13595,
+      "stars_week_delta": 1330
     },
     {
       "name": "sprite-gen",
@@ -2581,8 +2581,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1172",
       "subcategory_en": "Pixel VFX & Sprite Generation",
       "description_en": "Python CLI and agent skill generating cleanly aligned transparent 2D game sprite sheets and looping animation atlases.",
-      "stars": 4751,
-      "stars_week_delta": 117
+      "stars": 4790,
+      "stars_week_delta": 156
     },
     {
       "name": "PerfectPixel Studio",
@@ -2599,8 +2599,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1172",
       "subcategory_en": "Pixel VFX & Sprite Generation",
       "description_en": "Desktop studio app fixing AI sprite artifacts (halo bleed, frame jitter) via chroma-key matting, centroid alignment, and QA loops.",
-      "stars": 670,
-      "stars_week_delta": 5
+      "stars": 674,
+      "stars_week_delta": 9
     },
     {
       "name": "Agent Sprite Forge",
@@ -2617,8 +2617,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1172",
       "subcategory_en": "Pixel VFX & Sprite Generation",
       "description_en": "Agent skill turning a single master character image into idle, walk, run, and attack sprite sheets plus map tiles.",
-      "stars": 6897,
-      "stars_week_delta": 158
+      "stars": 6935,
+      "stars_week_delta": 196
     },
     {
       "name": "Codixel",
@@ -2635,8 +2635,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1172",
       "subcategory_en": "Pixel VFX & Sprite Generation",
       "description_en": "Claude Code skill converting reference images into pixel-art characters with background removal, quantization, and code-driven animation.",
-      "stars": 513,
-      "stars_week_delta": 64
+      "stars": 526,
+      "stars_week_delta": 77
     },
     {
       "name": "Pixelbolt",
@@ -2654,8 +2654,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1172",
       "subcategory_en": "Pixel VFX & Sprite Generation",
       "description_en": "Deterministic pixel-art renderer (CLI, web studio, and MCP server) turning JSON recipes into sprites, tiles, and fluid VFX.",
-      "stars": 192,
-      "stars_week_delta": 17
+      "stars": 193,
+      "stars_week_delta": 18
     },
     {
       "name": "Sprite Sheet Diffusion",
@@ -2690,8 +2690,8 @@
       ],
       "subcategory_en": "Game Engine Skills & Studio Orchestration",
       "description_en": "Structured agent skills and genre blueprints for Godot 4.7+ and Bevy (recommended to install selectively).",
-      "stars": 1086,
-      "stars_week_delta": 32
+      "stars": 1095,
+      "stars_week_delta": 41
     },
     {
       "name": "Claude Code Game Studios",
@@ -2707,8 +2707,8 @@
       ],
       "subcategory_en": "Game Engine Skills & Studio Orchestration",
       "description_en": "Multi-agent studio framework organizing Claude Code into specialized game-dev roles (design, engineering, QA, production).",
-      "stars": 43715,
-      "stars_week_delta": 806
+      "stars": 43951,
+      "stars_week_delta": 1042
     },
     {
       "name": "Kenney Assets",
@@ -2758,8 +2758,8 @@
       ],
       "subcategory_en": "Free Assets & Playable Prototyping",
       "description_en": "Experimental open-source tool re-linking PS5 executables to run natively on Linux and Windows without an emulator.",
-      "stars": 63974,
-      "stars_week_delta": 85
+      "stars": 63989,
+      "stars_week_delta": 100
     },
     {
       "name": "Microsoft AI-For-Beginners",
@@ -2777,8 +2777,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=853",
       "subcategory_en": "Open Curricula & Hands-On Projects",
       "description_en": "Microsoft's free 24-lesson introductory AI curriculum covering both PyTorch and TensorFlow.",
-      "stars": 72026,
-      "stars_week_delta": 295
+      "stars": 72129,
+      "stars_week_delta": 398
     },
     {
       "name": "LLM Agent Book (AI-Agent-Book)",
@@ -2810,8 +2810,8 @@
       ],
       "subcategory_en": "Open Curricula & Hands-On Projects",
       "description_en": "Open learning repository compiling hundreds of hands-on ML, deep learning, vision, NLP, and agent projects.",
-      "stars": 38131,
-      "stars_week_delta": 75
+      "stars": 38155,
+      "stars_week_delta": 99
     },
     {
       "name": "awesome-llm-apps",
@@ -2828,8 +2828,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=801",
       "subcategory_en": "Open Curricula & Hands-On Projects",
       "description_en": "Practical showcase repository with 100+ clone-and-run AI agent and RAG application examples.",
-      "stars": 148558,
-      "stars_week_delta": 934
+      "stars": 148805,
+      "stars_week_delta": 1181
     },
     {
       "name": "nanochat (Andrej Karpathy)",
@@ -2846,8 +2846,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Open Curricula & Hands-On Projects",
       "description_en": "Educational open-source project by Andrej Karpathy for training and running a minimal ChatGPT from scratch via a single script.",
-      "stars": 61415,
-      "stars_week_delta": 157
+      "stars": 61453,
+      "stars_week_delta": 195
     },
     {
       "name": "DeepTutor",
@@ -2864,8 +2864,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=853",
       "subcategory_en": "AI Tutors, Classrooms & Learning Skills",
       "description_en": "Open-source personal AI tutor that tracks long-term learning history and generates tailored curricula.",
-      "stars": 68231,
-      "stars_week_delta": 1339
+      "stars": 68597,
+      "stars_week_delta": 1705
     },
     {
       "name": "OpenMAIC",
@@ -2882,8 +2882,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=853",
       "subcategory_en": "AI Tutors, Classrooms & Learning Skills",
       "description_en": "Multi-agent AI classroom generating slides, quizzes, simulations, and peer discussions from any topic.",
-      "stars": 47984,
-      "stars_week_delta": 1170
+      "stars": 48485,
+      "stars_week_delta": 1671
     },
     {
       "name": "book-to-skill",
@@ -2899,8 +2899,8 @@
       ],
       "subcategory_en": "AI Tutors, Classrooms & Learning Skills",
       "description_en": "Splits technical PDF books into chapter-level agent skills loaded on demand to save tokens (do not redistribute copyrighted books).",
-      "stars": 40579,
-      "stars_week_delta": 389
+      "stars": 40683,
+      "stars_week_delta": 493
     },
     {
       "name": "academic-research-skills",
@@ -2916,8 +2916,8 @@
       ],
       "subcategory_en": "Academic Paper & Scientific Research Pipelines",
       "description_en": "End-to-end academic research skill pipeline covering literature review, structuring, drafting, and final checks.",
-      "stars": 61182,
-      "stars_week_delta": 742
+      "stars": 61410,
+      "stars_week_delta": 970
     },
     {
       "name": "PaperOrchestra",
@@ -2933,8 +2933,8 @@
       ],
       "subcategory_en": "Academic Paper & Scientific Research Pipelines",
       "description_en": "Multi-agent pipeline coordinating literature review, plotting, outlining, and drafting for academic papers.",
-      "stars": 847,
-      "stars_week_delta": 16
+      "stars": 851,
+      "stars_week_delta": 20
     },
     {
       "name": "Scientific Agent Skills",
@@ -2950,8 +2950,8 @@
       ],
       "subcategory_en": "Academic Paper & Scientific Research Pipelines",
       "description_en": "160+ scientific research skills covering biology, chemistry, medicine, physics, and data-analysis tool verification.",
-      "stars": 61002,
-      "stars_week_delta": 744
+      "stars": 61250,
+      "stars_week_delta": 992
     },
     {
       "name": "System Prompts Leaks Archive",
@@ -2966,8 +2966,8 @@
       ],
       "subcategory_en": "Prompt References",
       "description_en": "Educational archive of publicly documented system prompt patterns from major AI assistants.",
-      "stars": 10893,
-      "stars_week_delta": 15
+      "stars": 10896,
+      "stars_week_delta": 18
     },
     {
       "name": "llama.cpp",
@@ -2984,8 +2984,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1100",
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
       "description_en": "Standard C/C++ inference engine for fast, quantized local LLM execution using the GGUF format.",
-      "stars": 139837,
-      "stars_week_delta": 1079
+      "stars": 140125,
+      "stars_week_delta": 1367
     },
     {
       "name": "vLLM",
@@ -3002,8 +3002,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1100",
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
       "description_en": "High-throughput production LLM serving engine powered by PagedAttention.",
-      "stars": 99138,
-      "stars_week_delta": 484
+      "stars": 99292,
+      "stars_week_delta": 638
     },
     {
       "name": "Strata",
@@ -3020,8 +3020,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1100",
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
       "description_en": "Local inference engine optimized for running ultra-large Mixture-of-Experts (MoE) models on consumer hardware.",
-      "stars": 66148,
-      "stars_week_delta": 5837
+      "stars": 67375,
+      "stars_week_delta": 7064
     },
     {
       "name": "Colibri",
@@ -3038,8 +3038,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
       "description_en": "C-based tiered MoE inference engine (Apache-2.0) that keeps frequently used experts on the GPU (CUDA, Vulkan) and spills less-used ones to RAM and NVMe SSD.",
-      "stars": 57173,
-      "stars_week_delta": 1331
+      "stars": 57365,
+      "stars_week_delta": 1523
     },
     {
       "name": "AirLLM",
@@ -3055,8 +3055,8 @@
       ],
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
       "description_en": "Python library loading one model layer at a time to run large LLMs on low-VRAM GPUs.",
-      "stars": 44475,
-      "stars_week_delta": 286
+      "stars": 44545,
+      "stars_week_delta": 356
     },
     {
       "name": "FreeToken",
@@ -3073,8 +3073,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
       "description_en": "Fast local inference engine keeping hot weights on GPU so 8GB NVIDIA Linux laptops can run large local coding models.",
-      "stars": 18080,
-      "stars_week_delta": 115
+      "stars": 18129,
+      "stars_week_delta": 164
     },
     {
       "name": "Unsloth",
@@ -3091,8 +3091,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=848",
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
       "description_en": "Open-source fine-tuning library accelerating local LLM training while cutting GPU memory usage.",
-      "stars": 84678,
-      "stars_week_delta": 1421
+      "stars": 84894,
+      "stars_week_delta": 1637
     },
     {
       "name": "Open WebUI",
@@ -3108,8 +3108,8 @@
       ],
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
       "description_en": "Self-hosted ChatGPT-style web interface for local and API models with real-time voice conversation support.",
-      "stars": 161485,
-      "stars_week_delta": 684
+      "stars": 161677,
+      "stars_week_delta": 876
     },
     {
       "name": "OmniRoute",
@@ -3125,8 +3125,8 @@
       ],
       "subcategory_en": "LLM Gateways & Ultra-Light Edge Models",
       "description_en": "MIT-licensed open-source LLM gateway routing hundreds of models behind a single unified API endpoint.",
-      "stars": 94964,
-      "stars_week_delta": 1473
+      "stars": 95483,
+      "stars_week_delta": 1992
     },
     {
       "name": "freellmapi",
@@ -3142,8 +3142,8 @@
       ],
       "subcategory_en": "LLM Gateways & Ultra-Light Edge Models",
       "description_en": "Community directory cataloging 34 free-tier LLM providers and 600+ endpoints for personal experimentation.",
-      "stars": 67021,
-      "stars_week_delta": 2577
+      "stars": 67877,
+      "stars_week_delta": 3433
     },
     {
       "name": "Cactus Compute (Needle & Mirage)",
@@ -3160,8 +3160,8 @@
       ],
       "subcategory_en": "LLM Gateways & Ultra-Light Edge Models",
       "description_en": "Ultra-light edge AI suite featuring a 14MB tool-calling model (Needle) and a 22MB single-pass vision/OCR model (Mirage).",
-      "stars": 15549,
-      "stars_week_delta": 168
+      "stars": 15596,
+      "stars_week_delta": 215
     },
     {
       "name": "MarkItDown (Microsoft)",
@@ -3178,8 +3178,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=867",
       "subcategory_en": "Document Parsing & OCR",
       "description_en": "Fast Microsoft utility converting PDF, Word, Excel, and PowerPoint files into clean LLM-friendly Markdown.",
-      "stars": 202749,
-      "stars_week_delta": 1837
+      "stars": 203366,
+      "stars_week_delta": 2454
     },
     {
       "name": "Docling (IBM)",
@@ -3195,8 +3195,8 @@
       ],
       "subcategory_en": "Document Parsing & OCR",
       "description_en": "IBM's open-source document parsing library with strong accuracy on complex tables and scanned PDFs.",
-      "stars": 72167,
-      "stars_week_delta": 337
+      "stars": 72262,
+      "stars_week_delta": 432
     },
     {
       "name": "PaddleOCR (PaddleOCR-VL)",
@@ -3213,8 +3213,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=855",
       "subcategory_en": "Document Parsing & OCR",
       "description_en": "Open-source multilingual OCR engine excelling at scans, tables, flowcharts, and photographed numbers.",
-      "stars": 94686,
-      "stars_week_delta": 494
+      "stars": 94795,
+      "stars_week_delta": 603
     },
     {
       "name": "MinerU 2.5",
@@ -3231,8 +3231,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=855",
       "subcategory_en": "Document Parsing & OCR",
       "description_en": "Open-source PDF and academic paper OCR tool extracting formulas and tables cleanly into Markdown.",
-      "stars": 85428,
-      "stars_week_delta": 354
+      "stars": 85513,
+      "stars_week_delta": 439
     },
     {
       "name": "NVIDIA OpenShell",
@@ -3248,8 +3248,8 @@
       ],
       "subcategory_en": "Agent Sandboxes & OS Utilities",
       "description_en": "Open-source policy-based sandbox from NVIDIA isolating agent file, process, network, and credential access.",
-      "stars": 22568,
-      "stars_week_delta": 165
+      "stars": 22656,
+      "stars_week_delta": 253
     },
     {
       "name": "CubeSandbox",
@@ -3264,8 +3264,8 @@
       ],
       "subcategory_en": "Agent Sandboxes & OS Utilities",
       "description_en": "Ultra-lightweight sandbox from Tencent Cloud for safely isolating AI agent code execution.",
-      "stars": 13679,
-      "stars_week_delta": 53
+      "stars": 13697,
+      "stars_week_delta": 71
     },
     {
       "name": "Flue",
@@ -3280,8 +3280,8 @@
       ],
       "subcategory_en": "Agent Sandboxes & OS Utilities",
       "description_en": "Lightweight open-source sandbox environment for safe automated agent execution.",
-      "stars": 8745,
-      "stars_week_delta": 8
+      "stars": 8746,
+      "stars_week_delta": 9
     },
     {
       "name": "Omarchy v4.0",
@@ -3297,8 +3297,8 @@
       ],
       "subcategory_en": "Agent Sandboxes & OS Utilities",
       "description_en": "Developer-focused Arch Linux distribution maintained by Basecamp's Omacom foundation.",
-      "stars": 48741,
-      "stars_week_delta": 285
+      "stars": 48866,
+      "stars_week_delta": 410
     },
     {
       "name": "Hyprland",
@@ -3314,8 +3314,8 @@
       ],
       "subcategory_en": "Agent Sandboxes & OS Utilities",
       "description_en": "Dynamic tiling Wayland compositor for Linux with smooth animations and flexible layouts.",
-      "stars": 41018,
-      "stars_week_delta": 57
+      "stars": 41031,
+      "stars_week_delta": 70
     },
     {
       "name": "OpenLogi",
@@ -3331,8 +3331,8 @@
       ],
       "subcategory_en": "Agent Sandboxes & OS Utilities",
       "description_en": "Lightweight open-source Rust alternative to Logitech Options+ for mouse and keyboard configuration.",
-      "stars": 27248,
-      "stars_week_delta": 406
+      "stars": 27386,
+      "stars_week_delta": 544
     },
     {
       "name": "DiscImageStudio",
@@ -3348,8 +3348,8 @@
       ],
       "subcategory_en": "Agent Sandboxes & OS Utilities",
       "description_en": "Open-source C# tool that converts artwork into optical disc data for etching visible images onto CD/DVD/BD-R surfaces.",
-      "stars": 12127,
-      "stars_week_delta": 287
+      "stars": 12203,
+      "stars_week_delta": 363
     },
     {
       "name": "openai/codex-security",
@@ -3367,8 +3367,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1168",
       "subcategory_en": "Security Audits, Vulnerability Checks & Skill Scanners",
       "description_en": "Official OpenAI AppSec CLI and SDK that builds threat models, verifies vulnerabilities in sandboxes, and proposes patches.",
-      "stars": 14797,
-      "stars_week_delta": 118
+      "stars": 14836,
+      "stars_week_delta": 157
     },
     {
       "name": "Cloudflare security-audit-skill",
@@ -3385,8 +3385,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "Security Audits, Vulnerability Checks & Skill Scanners",
       "description_en": "Open-source multi-stage security audit skill from Cloudflare turning coding agents into consistent security reviewers.",
-      "stars": 88911,
-      "stars_week_delta": 4395
+      "stars": 89420,
+      "stars_week_delta": 4904
     },
     {
       "name": "NVIDIA SkillSpector",
@@ -3402,8 +3402,8 @@
       ],
       "subcategory_en": "Security Audits, Vulnerability Checks & Skill Scanners",
       "description_en": "Security scanner from NVIDIA that inspects third-party agent skills for hidden malware and prompt injection.",
-      "stars": 30037,
-      "stars_week_delta": 583
+      "stars": 30261,
+      "stars_week_delta": 807
     },
     {
       "name": "Claude-BugHunter",
@@ -3420,8 +3420,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1168",
       "subcategory_en": "Security Audits, Vulnerability Checks & Skill Scanners",
       "description_en": "Bug bounty and penetration-testing workflow skills (use strictly on owned or written-authorized targets).",
-      "stars": 39595,
-      "stars_week_delta": 2103
+      "stars": 40177,
+      "stars_week_delta": 2685
     },
     {
       "name": "Craft Anything",
@@ -3439,8 +3439,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1168",
       "subcategory_en": "Reverse Engineering & Clean-Room Analysis",
       "description_en": "Rust-based MCP and CLI engine performing clean-room (Study→Build→Check) software analysis and reconstruction (respect copyright/ToS).",
-      "stars": 54054,
-      "stars_week_delta": 2397
+      "stars": 54705,
+      "stars_week_delta": 3048
     },
     {
       "name": "REA (Reverse Engineer Anything)",
@@ -3457,8 +3457,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1113",
       "subcategory_en": "Reverse Engineering & Clean-Room Analysis",
       "description_en": "Local-first MCP tool and skill for analyzing binaries, apps, and websites (verify legal and license scope).",
-      "stars": 504451,
-      "stars_week_delta": 8157
+      "stars": 506780,
+      "stars_week_delta": 10486
     },
     {
       "name": "reverse-skill",
@@ -3474,8 +3474,8 @@
       ],
       "subcategory_en": "Reverse Engineering & Clean-Room Analysis",
       "description_en": "Single-router skill collection unifying 20+ reverse-engineering and pentesting workflows for IDA and Ghidra.",
-      "stars": 46587,
-      "stars_week_delta": 484
+      "stars": 46680,
+      "stars_week_delta": 577
     },
     {
       "name": "Ghidra",
@@ -3491,8 +3491,8 @@
       ],
       "subcategory_en": "Reverse Engineering & Clean-Room Analysis",
       "description_en": "Open-source software reverse-engineering framework developed by the NSA.",
-      "stars": 103435,
-      "stars_week_delta": 682
+      "stars": 103659,
+      "stars_week_delta": 906
     },
     {
       "name": "Sherlock",
@@ -3508,8 +3508,8 @@
       ],
       "subcategory_en": "OSINT, Account Checks & Self-Hosted Auth",
       "description_en": "Open-source OSINT tool that checks username availability across 400+ websites.",
-      "stars": 123447,
-      "stars_week_delta": 1072
+      "stars": 123798,
+      "stars_week_delta": 1423
     },
     {
       "name": "Holehe",
@@ -3525,8 +3525,8 @@
       ],
       "subcategory_en": "OSINT, Account Checks & Self-Hosted Auth",
       "description_en": "OSINT security-check CLI verifying which online services an email address is registered on.",
-      "stars": 16073,
-      "stars_week_delta": 98
+      "stars": 16102,
+      "stars_week_delta": 127
     },
     {
       "name": "authentik",
@@ -3542,8 +3542,8 @@
       ],
       "subcategory_en": "OSINT, Account Checks & Self-Hosted Auth",
       "description_en": "Self-hosted open-source identity provider supporting SSO, OAuth2, SAML, and LDAP.",
-      "stars": 26704,
-      "stars_week_delta": 63
+      "stars": 26732,
+      "stars_week_delta": 91
     },
     {
       "name": "Heretic",
@@ -3560,8 +3560,8 @@
       "wp_url": "https://godstale.mycafe24.com/?p=1155",
       "subcategory_en": "OSINT, Account Checks & Self-Hosted Auth",
       "description_en": "Research tool for adjusting refusal, sycophancy, and slop in open-weight models without retraining (AGPL-3.0; the repository is archived and read-only as of December 2026, so no further updates; use responsibly).",
-      "stars": 47916,
-      "stars_week_delta": 1174
+      "stars": 49491,
+      "stars_week_delta": 2749
     },
     {
       "name": "LoopForge",
@@ -3578,8 +3578,8 @@
         "Workspace",
         "Orchestration"
       ],
-      "stars": 6939,
-      "stars_week_delta": 282
+      "stars": 7008,
+      "stars_week_delta": 351
     },
     {
       "name": "AG-UI",
@@ -3596,8 +3596,8 @@
         "MCP",
         "A2A"
       ],
-      "stars": 23101,
-      "stars_week_delta": 264
+      "stars": 23683,
+      "stars_week_delta": 846
     },
     {
       "name": "Gortex",
@@ -3614,8 +3614,8 @@
         "Tree-sitter",
         "Go"
       ],
-      "stars": 2971,
-      "stars_week_delta": 69
+      "stars": 3011,
+      "stars_week_delta": 109
     },
     {
       "name": "fast-anything",
@@ -3632,8 +3632,8 @@
         "Migration",
         "CLI"
       ],
-      "stars": 7924,
-      "stars_week_delta": 672
+      "stars": 8140,
+      "stars_week_delta": 888
     },
     {
       "name": "rust-anything",
@@ -3650,8 +3650,8 @@
         "Verification",
         "Skill"
       ],
-      "stars": 17535,
-      "stars_week_delta": 1471
+      "stars": 17888,
+      "stars_week_delta": 1824
     },
     {
       "name": "AppStoreCompliance",
@@ -3668,8 +3668,8 @@
         "Compliance",
         "CI/CD"
       ],
-      "stars": 12053,
-      "stars_week_delta": 307
+      "stars": 12239,
+      "stars_week_delta": 493
     },
     {
       "name": "Univer",
@@ -3686,8 +3686,8 @@
         "Web Editor",
         "Office"
       ],
-      "stars": 32684,
-      "stars_week_delta": 52
+      "stars": 32723,
+      "stars_week_delta": 91
     },
     {
       "name": "Ghost Downloader 3",
@@ -3704,8 +3704,8 @@
         "Streaming",
         "Cross-Platform"
       ],
-      "stars": 25969,
-      "stars_week_delta": 557
+      "stars": 26080,
+      "stars_week_delta": 668
     },
     {
       "name": "ffmpeg-skill",
@@ -3722,8 +3722,8 @@
         "MCP",
         "Local"
       ],
-      "stars": 17825,
-      "stars_week_delta": 1929
+      "stars": 18388,
+      "stars_week_delta": 2492
     },
     {
       "name": "video-shotcraft",
@@ -3740,8 +3740,8 @@
         "Motion Graphics",
         "Skill"
       ],
-      "stars": 27925,
-      "stars_week_delta": 1464
+      "stars": 28277,
+      "stars_week_delta": 1816
     },
     {
       "name": "DriveBlox",
@@ -3774,8 +3774,8 @@
         "UI/UX",
         "Frontend"
       ],
-      "stars": 142703,
-      "stars_week_delta": 3716
+      "stars": 143817,
+      "stars_week_delta": 4830
     },
     {
       "name": "Gemini 4 Live & Live Translate",
@@ -3904,8 +3904,8 @@
         "From Scratch",
         "Education"
       ],
-      "stars": 77479,
-      "stars_week_delta": 934
+      "stars": 77669,
+      "stars_week_delta": 1124
     },
     {
       "name": "ggml",
@@ -3922,8 +3922,8 @@
         "Quantization",
         "Tensor"
       ],
-      "stars": 16414,
-      "stars_week_delta": -31
+      "stars": 16425,
+      "stars_week_delta": -20
     },
     {
       "name": "Magpie (yetone/magpie)",
@@ -3940,8 +3940,8 @@
         "Fallback",
         "CLI"
       ],
-      "stars": 50391,
-      "stars_week_delta": 2541
+      "stars": 51043,
+      "stars_week_delta": 3193
     },
     {
       "name": "SubQ Savant",
@@ -3974,8 +3974,8 @@
         "Template"
       ],
       "wp_url": "https://godstale.mycafe24.com/ai-era-software-architecture-8-terms/",
-      "stars": 2738,
-      "stars_week_delta": 22
+      "stars": 2750,
+      "stars_week_delta": 34
     },
     {
       "name": "FlashAttention",
@@ -3993,8 +3993,8 @@
         "Inference"
       ],
       "wp_url": "https://godstale.mycafe24.com/llm-attention-mechanisms-evolution/",
-      "stars": 25456,
-      "stars_week_delta": 39
+      "stars": 25466,
+      "stars_week_delta": 49
     },
     {
       "name": "DeepSeek-V3",
@@ -4012,8 +4012,8 @@
         "Open Weights"
       ],
       "wp_url": "https://godstale.mycafe24.com/llm-attention-mechanisms-evolution/",
-      "stars": 105044,
-      "stars_week_delta": 28
+      "stars": 105052,
+      "stars_week_delta": 36
     },
     {
       "name": "AI Job Search",
@@ -4031,8 +4031,8 @@
         "CV"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/",
-      "stars": 76578,
-      "stars_week_delta": 1052
+      "stars": 76765,
+      "stars_week_delta": 1239
     },
     {
       "name": "Orca",
@@ -4050,8 +4050,8 @@
         "IDE"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/",
-      "stars": 195722,
-      "stars_week_delta": 20825
+      "stars": 201976,
+      "stars_week_delta": 27079
     },
     {
       "name": "OpenCode",
@@ -4068,8 +4068,8 @@
         "Open Source"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/",
-      "stars": 234397,
-      "stars_week_delta": 1965
+      "stars": 235078,
+      "stars_week_delta": 2646
     },
     {
       "name": "Headroom",
@@ -4086,8 +4086,8 @@
         "MCP"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/",
-      "stars": 82307,
-      "stars_week_delta": 407
+      "stars": 82431,
+      "stars_week_delta": 531
     },
     {
       "name": "Sculta (구 Forma)",
@@ -4106,8 +4106,8 @@
         "WebAssembly"
       ],
       "wp_url": "https://godstale.mycafe24.com/forma-rust-headless-3d-modeling-engine-ai-agents/",
-      "stars": 32775,
-      "stars_week_delta": 14719,
+      "stars": 35259,
+      "stars_week_delta": 17203,
       "name_en": "Sculta (formerly Forma)"
     },
     {
@@ -4126,8 +4126,8 @@
         "Three.js"
       ],
       "wp_url": "https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/",
-      "stars": 7244,
-      "stars_week_delta": 560
+      "stars": 7392,
+      "stars_week_delta": 708
     },
     {
       "name": "OpenDesign",
@@ -4145,8 +4145,8 @@
         "Local-first"
       ],
       "wp_url": "https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/",
-      "stars": 112784,
-      "stars_week_delta": 863
+      "stars": 113034,
+      "stars_week_delta": 1113
     },
     {
       "name": "Vercel Skills CLI",
@@ -4163,8 +4163,8 @@
         "npx"
       ],
       "wp_url": "https://godstale.mycafe24.com/opengame-super-game-agent-claude-code-studio/",
-      "stars": 44250,
-      "stars_week_delta": 1041
+      "stars": 44572,
+      "stars_week_delta": 1363
     },
     {
       "name": "Qwen4-35B-A3B",
@@ -4267,8 +4267,8 @@
       "wp_url": "https://godstale.mycafe24.com/openui-thesysdev-generative-ui-openui-lang-guide/",
       "subcategory_en": "Terminals, IDEs & Dev Utilities",
       "description_en": "MIT open-source generative UI framework (site: openui.com) that renders LLM responses as native UI in React, Vue, Svelte, mobile, and messengers (Slack, Discord, etc.) via OpenUI Lang, a token-saving streaming language.",
-      "stars": 24506,
-      "stars_week_delta": 1867
+      "stars": 24745,
+      "stars_week_delta": 2106
     },
     {
       "name": "OpenUI Agent Skill",
@@ -4305,8 +4305,8 @@
       "wp_url": "https://godstale.mycafe24.com/ai-news-dec-2nd-pqc-cryptography-formal-papers-medgemma2-flux31-juice1/",
       "subcategory_en": "Academic Paper & Scientific Research Pipelines",
       "description_en": "Research repository (Apache 2.0) that auto-formalizes about 27,940 math and computer-science papers in Lean 4, released with the shared PaperLib library.",
-      "stars": 1670,
-      "stars_week_delta": 136
+      "stars": 1681,
+      "stars_week_delta": 147
     },
     {
       "name": "MedGemma 2",
@@ -4408,8 +4408,8 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/",
-      "stars": 23970,
-      "stars_week_delta": 887,
+      "stars": 24094,
+      "stars_week_delta": 1011,
       "subcategory_en": "Multi-Agent Orchestration & Harnesses"
     },
     {
@@ -4427,8 +4427,8 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/",
-      "stars": 16680,
-      "stars_week_delta": 83,
+      "stars": 16688,
+      "stars_week_delta": 91,
       "subcategory_en": "Multi-Agent Orchestration & Harnesses"
     },
     {
@@ -4446,8 +4446,8 @@
         "Context"
       ],
       "wp_url": "https://godstale.mycafe24.com/claude-code-autocompact-400k-threshold-update-guide/",
-      "stars": 159705,
-      "stars_week_delta": 738,
+      "stars": 160030,
+      "stars_week_delta": 1063,
       "subcategory_en": "Terminals, IDEs & Dev Utilities"
     },
     {
@@ -4465,8 +4465,8 @@
         "Apache-2.0"
       ],
       "wp_url": "https://godstale.mycafe24.com/google-gemini-nano-banana-3-release-and-anneal-rust-lean4/",
-      "stars": 4734,
-      "stars_week_delta": 470,
+      "stars": 4803,
+      "stars_week_delta": 539,
       "subcategory_en": "Systems, Compilers & Core Libraries"
     },
     {
@@ -4484,8 +4484,8 @@
         "MCP"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/",
-      "stars": 83091,
-      "stars_week_delta": 343,
+      "stars": 83165,
+      "stars_week_delta": 417,
       "subcategory_en": "Documents, Office & Personal Productivity"
     },
     {
@@ -4503,8 +4503,8 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/",
-      "stars": 24557,
-      "stars_week_delta": 746,
+      "stars": 24781,
+      "stars_week_delta": 970,
       "subcategory_en": "Video Production, Editing & Motion Graphics"
     },
     {
@@ -4539,8 +4539,8 @@
         "Game Assets"
       ],
       "wp_url": "https://godstale.mycafe24.com/solo-game-dev-free-open-source-tools-plinkfx-pixelfx-realesrgan-guide/",
-      "stars": 38253,
-      "stars_week_delta": 166,
+      "stars": 38318,
+      "stars_week_delta": 231,
       "subcategory_en": "Image, 3D, CAD & Web Graphics"
     },
     {
@@ -4558,8 +4558,8 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/solo-game-dev-free-open-source-tools-plinkfx-pixelfx-realesrgan-guide/",
-      "stars": 173,
-      "stars_week_delta": 10,
+      "stars": 176,
+      "stars_week_delta": 13,
       "subcategory_en": "Free Assets & Playable Prototyping"
     },
     {
@@ -4577,8 +4577,8 @@
         "Apache-2.0"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/",
-      "stars": 25982,
-      "stars_week_delta": 543,
+      "stars": 26098,
+      "stars_week_delta": 659,
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines"
     },
     {
@@ -4596,8 +4596,8 @@
         "Apache-2.0"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/",
-      "stars": 22649,
-      "stars_week_delta": 5452,
+      "stars": 23864,
+      "stars_week_delta": 6667,
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines"
     },
     {
@@ -4615,8 +4615,8 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/",
-      "stars": 8469,
-      "stars_week_delta": 2544,
+      "stars": 9167,
+      "stars_week_delta": 3242,
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines"
     },
     {
@@ -4633,8 +4633,8 @@
         "GPL-3.0"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/",
-      "stars": 14411,
-      "stars_week_delta": 990,
+      "stars": 14604,
+      "stars_week_delta": 1183,
       "subcategory_en": "Agent Sandboxes & OS Utilities"
     },
     {
@@ -4652,8 +4652,8 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/",
-      "stars": 34294,
-      "stars_week_delta": 578,
+      "stars": 34368,
+      "stars_week_delta": 652,
       "subcategory_en": "OSINT, Account Checks & Self-Hosted Auth"
     },
     {
@@ -4671,8 +4671,8 @@
         "Anthropic"
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/",
-      "stars": 2546,
-      "stars_week_delta": 127,
+      "stars": 2571,
+      "stars_week_delta": 152,
       "subcategory_en": "Academic Paper & Scientific Research Pipelines"
     },
     {
@@ -4708,8 +4708,8 @@
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-dec-2nd-qwen4-local-engines-icm-architect-opencli-decepticon/",
       "subcategory_en": "Coding Agent Skills",
-      "stars": 13524,
-      "stars_week_delta": 2362
+      "stars": 14513,
+      "stars_week_delta": 3351
     },
     {
       "name": "OpenCLI",
@@ -4727,8 +4727,8 @@
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-dec-2nd-qwen4-local-engines-icm-architect-opencli-decepticon/",
       "subcategory_en": "Browser, Desktop Automation & Testing",
-      "stars": 33617,
-      "stars_week_delta": 498
+      "stars": 33697,
+      "stars_week_delta": 578
     },
     {
       "name": "Laravel for Rust",
@@ -4746,8 +4746,8 @@
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-dec-2nd-qwen4-local-engines-icm-architect-opencli-decepticon/",
       "subcategory_en": "Backend, Database & Infra Dev Tools",
-      "stars": 3717,
-      "stars_week_delta": 536
+      "stars": 3801,
+      "stars_week_delta": 620
     },
     {
       "name": "UI Pattern Atlas",
@@ -4766,8 +4766,8 @@
       ],
       "wp_url": "https://godstale.mycafe24.com/ui-pattern-atlas-korean-ui-dictionary-ai-prompting-mcp-guide/",
       "subcategory_en": "UI/UX Design Skills & Anti-Slop",
-      "stars": 338,
-      "stars_week_delta": 19
+      "stars": 340,
+      "stars_week_delta": 21
     },
     {
       "name": "Project Maya",
@@ -4786,8 +4786,8 @@
       ],
       "wp_url": "https://godstale.mycafe24.com/local-ai-inference-engines-comparison-2026-guide/",
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
-      "stars": 4250,
-      "stars_week_delta": 383
+      "stars": 4356,
+      "stars_week_delta": 489
     },
     {
       "name": "DwarfStar (ds4)",
@@ -4806,8 +4806,8 @@
       ],
       "wp_url": "https://godstale.mycafe24.com/local-ai-inference-engines-comparison-2026-guide/",
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
-      "stars": 24765,
-      "stars_week_delta": 186
+      "stars": 25187,
+      "stars_week_delta": 608
     },
     {
       "name": "TensorFold",
@@ -4825,8 +4825,8 @@
       ],
       "wp_url": "https://godstale.mycafe24.com/local-ai-inference-engines-comparison-2026-guide/",
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
-      "stars": 2793,
-      "stars_week_delta": 87
+      "stars": 2828,
+      "stars_week_delta": 122
     },
     {
       "name": "Decepticon",
@@ -4844,8 +4844,8 @@
       ],
       "wp_url": "https://godstale.mycafe24.com/github-trending-dec-2nd-qwen4-local-engines-icm-architect-opencli-decepticon/",
       "subcategory_en": "Security Audits, Vulnerability Checks & Skill Scanners",
-      "stars": 20292,
-      "stars_week_delta": 9414
+      "stars": 21874,
+      "stars_week_delta": 10996
     },
     {
       "name": "LangBot",
@@ -4863,7 +4863,7 @@
         "Apache-2.0"
       ],
       "wp_url": "https://godstale.mycafe24.com/ai-cybersecurity-perplexity-attack-decepticon-github-trending-dec-2nd/",
-      "stars": 25983,
+      "stars": 26535,
       "stars_week_delta": null
     },
     {
@@ -4899,7 +4899,7 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/ai-game-asset-skills-pixelcore-agent-sprite-forge-guide/",
-      "stars": 3246,
+      "stars": 3384,
       "stars_week_delta": null
     },
     {
@@ -4918,7 +4918,7 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/asd-ste100-karpathy-concise-ai-prompting-skill-guide/",
-      "stars": 7580,
+      "stars": 7611,
       "stars_week_delta": null
     },
     {
@@ -4937,7 +4937,7 @@
         "Apache-2.0"
       ],
       "wp_url": "https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/",
-      "stars": 105,
+      "stars": 106,
       "stars_week_delta": null
     },
     {
@@ -4973,7 +4973,7 @@
         "Apache-2.0"
       ],
       "wp_url": "https://godstale.mycafe24.com/qwen4-35b-a3b-gsq-rco-3-25bit-16gb-vram-local-guide/",
-      "stars": 187,
+      "stars": 190,
       "stars_week_delta": null
     },
     {
@@ -4992,7 +4992,7 @@
         "Apache-2.0"
       ],
       "wp_url": "https://godstale.mycafe24.com/qwen4-35b-a3b-gsq-rco-3-25bit-16gb-vram-local-guide/",
-      "stars": 106,
+      "stars": 117,
       "stars_week_delta": null
     },
     {
@@ -5011,8 +5011,8 @@
         "RAG"
       ],
       "wp_url": "https://godstale.mycafe24.com/?p=1198",
-      "stars": 22769,
-      "stars_week_delta": 394
+      "stars": 22809,
+      "stars_week_delta": 434
     },
     {
       "name": "Gestalt",
@@ -5047,7 +5047,7 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/?p=1199",
-      "stars": 43160,
+      "stars": 43432,
       "stars_week_delta": null
     },
     {
@@ -5083,7 +5083,7 @@
         "Inference"
       ],
       "wp_url": "https://godstale.mycafe24.com/?p=1201",
-      "stars": 576,
+      "stars": 579,
       "stars_week_delta": null
     },
     {
@@ -5119,7 +5119,7 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/",
-      "stars": 56,
+      "stars": 62,
       "stars_week_delta": null,
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines"
     },
@@ -5139,7 +5139,7 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/",
-      "stars": 27,
+      "stars": 30,
       "stars_week_delta": null,
       "subcategory_en": "Local LLM Inference & Fine-Tuning Engines"
     },
@@ -5158,7 +5158,7 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/",
-      "stars": 335,
+      "stars": 337,
       "stars_week_delta": null,
       "subcategory_en": "Terminals, IDEs & Dev Utilities"
     },
@@ -5177,7 +5177,7 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/",
-      "stars": 566,
+      "stars": 569,
       "stars_week_delta": null,
       "subcategory_en": "Terminals, IDEs & Dev Utilities"
     },
@@ -5196,7 +5196,7 @@
         "CC0"
       ],
       "wp_url": "https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/",
-      "stars": 1159,
+      "stars": 1163,
       "stars_week_delta": null,
       "subcategory_en": "MCP, APIs & Reference Collections"
     },
@@ -5215,7 +5215,7 @@
         "MIT"
       ],
       "wp_url": "https://godstale.mycafe24.com/claude-code-codex-domain-skills-game-anything-pocket-city-text-to-cad-guide/",
-      "stars": 8476,
+      "stars": 8854,
       "stars_week_delta": null,
       "subcategory_en": "AI Tutors, Classrooms & Learning Skills"
     },
@@ -5268,7 +5268,7 @@
         "Apache-2.0"
       ],
       "wp_url": "https://godstale.mycafe24.com/minimax-h3-open-video-model-freevideo-local-news/",
-      "stars": 6418,
+      "stars": 6511,
       "stars_week_delta": null,
       "subcategory_en": "Video Production, Editing & Motion Graphics"
     },
@@ -5288,7 +5288,220 @@
       ],
       "wp_url": "https://godstale.mycafe24.com/?p=1207",
       "subcategory_en": "Agent Sandboxes & OS Utilities",
-      "stars": 92493,
+      "stars": 92514,
+      "stars_week_delta": null
+    },
+    {
+      "name": "Daytona",
+      "description": "AI 에이전트가 만든 코드를 실행하는 격리 샌드박스 클라우드 서비스 (Linux·Windows·macOS 지원, 초 단위 과금). 오픈소스 저장소 daytonaio/daytona는 2026년 6월 이후 유지보수가 중단됨.",
+      "description_en": "Cloud service with isolated sandboxes for running AI-generated code (Linux, Windows, macOS; per-second billing). The open-source repo daytonaio/daytona has been unmaintained since June 2026.",
+      "url": "https://www.daytona.io",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "에이전트 샌드박스 & OS 유틸리티",
+      "type": "Tool/CLI",
+      "tags": [
+        "Sandbox",
+        "Cloud",
+        "Isolation"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/",
+      "subcategory_en": "Agent Sandboxes & OS Utilities"
+    },
+    {
+      "name": "E2B",
+      "description": "AI 에이전트용 보안 클라우드 샌드박스(microVM)를 제공하는 오픈소스 인프라 (Apache-2.0, 사이트 e2b.dev).",
+      "description_en": "Open-source infrastructure that gives AI agents secure cloud sandboxes (microVMs) (Apache-2.0; site: e2b.dev).",
+      "url": "https://github.com/e2b-dev/E2B",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "에이전트 샌드박스 & OS 유틸리티",
+      "type": "Tool/CLI",
+      "tags": [
+        "Sandbox",
+        "Cloud",
+        "Apache-2.0"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/",
+      "subcategory_en": "Agent Sandboxes & OS Utilities",
+      "stars": 15323,
+      "stars_week_delta": null
+    },
+    {
+      "name": "Modal",
+      "description": "GPU 추론과 격리된 에이전트 샌드박스 실행 환경을 함께 제공하는 서버리스 클라우드 플랫폼 (가입 필요, 유료).",
+      "description_en": "Serverless cloud platform that offers GPU inference together with isolated sandboxes for agents (sign-up required, paid).",
+      "url": "https://modal.com",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "에이전트 샌드박스 & OS 유틸리티",
+      "type": "Tool/CLI",
+      "tags": [
+        "Sandbox",
+        "Serverless",
+        "GPU"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/",
+      "subcategory_en": "Agent Sandboxes & OS Utilities"
+    },
+    {
+      "name": "Cloudflare Containers & Sandbox SDK",
+      "description": "격리된 Linux 컨테이너에서 에이전트 코드를 실행하는 Cloudflare의 샌드박스 (대기 시간의 CPU 비용을 제외하는 활성 CPU 과금, 네트워크 단계 시크릿 주입 지원).",
+      "description_en": "Cloudflare sandboxes that run agent code in isolated Linux containers (active-CPU billing that excludes idle wait time, and secret injection at the network layer).",
+      "url": "https://developers.cloudflare.com/containers/",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "에이전트 샌드박스 & OS 유틸리티",
+      "type": "Tool/CLI",
+      "tags": [
+        "Sandbox",
+        "Cloudflare",
+        "Containers"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/",
+      "subcategory_en": "Agent Sandboxes & OS Utilities"
+    },
+    {
+      "name": "Vercel Sandbox",
+      "description": "Firecracker microVM 기반으로 코드를 격리 실행하는 Vercel의 샌드박스 서비스 (서울 리전 지원).",
+      "description_en": "Vercel's sandbox service that runs code in isolation on Firecracker microVMs (Seoul region supported).",
+      "url": "https://vercel.com/docs/vercel-sandbox",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "에이전트 샌드박스 & OS 유틸리티",
+      "type": "Tool/CLI",
+      "tags": [
+        "Sandbox",
+        "Vercel",
+        "Firecracker"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/",
+      "subcategory_en": "Agent Sandboxes & OS Utilities"
+    },
+    {
+      "name": "Amazon Bedrock AgentCore",
+      "description": "Firecracker microVM 격리, 스냅샷 복원, 유휴 시 0 스케일링, MCP 게이트웨이를 제공하는 AWS 관리형 에이전트 런타임.",
+      "description_en": "AWS managed agent runtime with Firecracker microVM isolation, snapshot restore, scale-to-zero when idle, and an MCP gateway.",
+      "url": "https://aws.amazon.com/bedrock/agentcore/",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "에이전트 샌드박스 & OS 유틸리티",
+      "type": "Framework/Harness",
+      "tags": [
+        "AWS",
+        "Agent Runtime",
+        "MCP",
+        "Sandbox"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/",
+      "subcategory_en": "Agent Sandboxes & OS Utilities"
+    },
+    {
+      "name": "MFlashKV",
+      "description": "GPU·NPU 가속기 커널이 CPU를 거치지 않고 NVMe SSD의 4 KiB KV 캐시 블록을 직접 읽고 쓰게 하는 MiniMax의 오픈소스 엔진 (MIT, 쓰기 예제는 SSD 내용을 덮어쓰므로 전용 SSD에서만 실행).",
+      "description_en": "MiniMax's open-source engine that lets GPU/NPU accelerator kernels read and write 4 KiB KV-cache blocks on NVMe SSDs directly, bypassing the CPU (MIT; the write example overwrites SSD contents, so use a dedicated SSD).",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "로컬 LLM 추론 & 파인튜닝 엔진",
+      "type": "Tool/CLI",
+      "tags": [
+        "KV Cache",
+        "SSD Offloading",
+        "CUDA",
+        "MIT"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/minimax-mflashkv-ssd-kv-cache-offloading-guide/",
+      "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
+      "stars": 3397,
+      "stars_week_delta": null
+    },
+    {
+      "name": "MiniMax M4",
+      "description": "총 2.74T 파라미터(토큰당 활성 66B), 100만 토큰 컨텍스트의 멀티모달 MoE 오픈웨이트 모델. 기술 보고서는 공개되었으나 가중치는 아직 미공개('곧 공개' 예고)이며, 희소 어텐션 MSA2와 MFlashKV SSD 오프로딩을 결합.",
+      "description_en": "Open-weight multimodal MoE model (2.74T total, 66B active parameters, 1M-token context) combining MSA2 sparse attention with MFlashKV SSD offloading. The technical report is out, but the weights are not released yet (announced as coming soon).",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "로컬 LLM 추론 & 파인튜닝 엔진",
+      "type": "Model",
+      "tags": [
+        "MiniMax",
+        "MoE",
+        "1M Context",
+        "Open Weights"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/minimax-mflashkv-ssd-kv-cache-offloading-guide/",
+      "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
+      "stars": 1353,
+      "stars_week_delta": null
+    },
+    {
+      "name": "Locally Uncensored",
+      "description": "로컬 LLM 채팅, 이미지·영상 생성, 코딩 에이전트를 하나의 데스크톱 앱에 통합한 오픈소스 로컬 AI 스튜디오 (AGPL-3.0, Windows·Linux, Docker 불필요).",
+      "description_en": "Open-source local AI studio that puts chat, image and video generation, and a coding agent in one desktop app (AGPL-3.0; Windows and Linux; no Docker needed).",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "category": "06-local-ai-and-infra",
+      "subcategory": "로컬 LLM 추론 & 파인튜닝 엔진",
+      "type": "App",
+      "tags": [
+        "Local LLM",
+        "Desktop",
+        "Image Generation",
+        "AGPL-3.0"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/github-trending-dec-3rd-week-2026-agent-tools-local-engines/",
+      "subcategory_en": "Local LLM Inference & Fine-Tuning Engines",
+      "stars": 10052,
+      "stars_week_delta": null
+    },
+    {
+      "name": "Flectar Mail",
+      "description": "Electron 없이 순수 Rust 엔진으로 HTML 메일을 렌더링해 유휴 메모리 약 20MB를 목표로 한 초경량 메일 앱 (AGPL-3.0, 베타, Windows·macOS·Linux·Android·iOS).",
+      "description_en": "Ultra-light mail app built on a pure Rust engine without Electron, aiming for about 20 MB of memory at idle (AGPL-3.0, beta; Windows, macOS, Linux, Android, iOS).",
+      "url": "https://github.com/flectar/mail",
+      "category": "02-productivity-and-business",
+      "subcategory": "문서 · 오피스 & 개인 생산성",
+      "type": "App",
+      "tags": [
+        "Email",
+        "Rust",
+        "Lightweight",
+        "AGPL-3.0"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/github-trending-dec-3rd-week-2026-agent-tools-local-engines/",
+      "subcategory_en": "Documents, Office & Personal Productivity",
+      "stars": 5247,
+      "stars_week_delta": null
+    },
+    {
+      "name": "ACE Music v1 Flash",
+      "description": "프롬프트와 가사로 곡 전체를 내 컴퓨터에서 재생보다 빠르게 스트리밍 생성하는 로컬 추론용 오픈웨이트 음악 모델 (Apache-2.0, macOS·Windows·Linux).",
+      "description_en": "Open-weight music model tuned for local inference that streams whole songs from a prompt and lyrics faster than they play on your own machine (Apache-2.0; macOS, Windows, Linux).",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "category": "03-media-and-creative",
+      "subcategory": "음성(TTS/STT) · 오디오 & 음악",
+      "type": "Model",
+      "tags": [
+        "Music",
+        "Local",
+        "Open Weights",
+        "Apache-2.0"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/weekly-ai-news-dec-3rd-gpt63-astra-claude-duet-meta-muse-asr-models/",
+      "subcategory_en": "Voice (TTS/STT), Audio & Music",
+      "stars": 7108,
+      "stars_week_delta": null
+    },
+    {
+      "name": "Vidu S3",
+      "description": "Shengshu Technology의 실시간 1080p 인터랙티브 아바타(Avatar)·영상 편집(Editing) 오픈소스 모델과 추론 코드 (Vidu S3 커뮤니티 모델 라이선스, 체크포인트는 별도 다운로드).",
+      "description_en": "Shengshu Technology's open-source real-time 1080p interactive Avatar and video Editing models with inference code (Vidu S3 Community Model License; checkpoints are downloaded separately).",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "category": "03-media-and-creative",
+      "subcategory": "영상 제작 · 편집 & 모션그래픽",
+      "type": "Model",
+      "tags": [
+        "Video",
+        "Avatar",
+        "Real-time",
+        "Open Source"
+      ],
+      "wp_url": "https://godstale.mycafe24.com/weekly-ai-news-dec-3rd-gpt63-astra-claude-duet-meta-muse-asr-models/",
+      "subcategory_en": "Video Production, Editing & Motion Graphics",
+      "stars": 2383,
       "stars_week_delta": null
     }
   ]

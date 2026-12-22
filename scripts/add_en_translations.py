@@ -11,6 +11,10 @@ DATA_FILE = ROOT / "data" / "tools.json"
 
 TRENDS_EN = [
     (
+        "Agent Cloud Sandboxes: Daytona, E2B, Modal, Cloudflare, Vercel & AWS Compete",
+        "Sandbox services that run agent-written code in isolated virtual computers keep reporting larger numbers. Daytona, E2B, and Modal have announced annualized revenue or valuations, while Cloudflare, Vercel, and AWS AgentCore compete on microVM isolation, snapshots, and billing that skips idle wait time. Compare start-up speed, isolation level, snapshot support, and idle billing, and note that annualized revenue is a run-rate figure and that Daytona has stopped maintaining its open-source repo.",
+    ),
+    (
         "Agent Workspace Apps: Orca, Paseo & T3 Code Run Many Coding Agents in One Place",
         "Workspace apps that run several coding agents such as Claude Code and Codex in one place, rather than being agents themselves, are drawing attention together. Orca reuses your existing subscriptions and adds role-based bot teams and a built-in browser, Paseo keeps a local daemon you direct remotely from mobile or web and uses Paseo Hub to route GitHub and Slack events, and T3 Code layers inline charts and guest-link collaboration on a chat UI. Competition is moving from the agent itself to the workspace that ties many agents together.",
     ),
@@ -21,10 +25,6 @@ TRENDS_EN = [
     (
         "Local Inference Engines Surge with Qwen4: Tuned per Hardware, Now Reaching RTX 30 and 40",
         "Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading. Amperite, a port of Basalt to RTX 30 (Ampere), and Basalt-Ada, a fork for RTX 40 (Ada), now widen the choice of an engine that fits your machine to consumer GPUs. All speed figures are the authors' own measurements.",
-    ),
-    (
-        "Open-Source Game Dev & Sprite Asset Pipelines",
-        "Beyond pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt, and plinkfx, pixelcore now builds pixel art and HTML games from WebGL2 code with no image-generation AI, so open-source pipelines for generating and cleaning 2D game sprites, VFX, and SFX with agents keep growing fast.",
     ),
 ]
 

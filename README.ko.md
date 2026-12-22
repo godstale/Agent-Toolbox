@@ -7,9 +7,9 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-296-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-308-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--22-orange?style=flat-square)
 
-> ⭐ GitHub 스타 수 기준일: `2026-12-19` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
+> ⭐ GitHub 스타 수 기준일: `2026-12-22` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -22,10 +22,10 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 ## 🔥 최신 AI 에이전트 트렌드 요약
 
+- **에이전트 전용 클라우드 샌드박스 경쟁: Daytona·E2B·Modal·Cloudflare·Vercel·AWS**: 에이전트가 만든 코드를 격리된 가상 컴퓨터에서 실행하는 샌드박스 서비스가 잇따라 규모를 공개하고 있습니다. Daytona·E2B·Modal은 연환산 매출과 기업가치를 발표했고, Cloudflare·Vercel·AWS AgentCore도 microVM 격리와 스냅샷, 대기 시간 과금 방식을 앞세워 경쟁합니다. 선택 기준은 기동 속도, 격리 수준, 스냅샷 지원, 유휴 시간 과금이며, 연환산 매출은 현재 속도를 환산한 수치이고 Daytona는 오픈소스 저장소 유지보수를 중단한 점을 확인해야 합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)
 - **코딩 에이전트를 한 화면에서 지휘하는 워크스페이스 앱: Orca·Paseo·T3 Code**: Claude Code·Codex 같은 에이전트를 직접 만들지 않고 한곳에서 여러 개 돌리는 워크스페이스 앱이 한꺼번에 주목받고 있습니다. Orca는 기존 구독을 그대로 쓰며 역할별 봇 팀과 내장 브라우저를, Paseo는 로컬 데몬을 두고 모바일·웹에서 원격 지휘하며 Paseo Hub로 GitHub·Slack 이벤트를 연결하고, T3 Code는 채팅 UI에 인라인 차트와 게스트 링크 협업을 얹었습니다. 에이전트 자체보다 여러 에이전트를 묶는 작업 환경에서 경쟁이 벌어지는 흐름입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)
 - **Claude Code 모드 생태계: 설치 전 권한 확인과 실무형 플러그인**: Claude Code의 함수 훅과 플러그인 구조 위에서 이미지 미리보기, 음성 요약, /timeline Git 스냅샷 되돌리기, 사용량 미터 같은 모드(Mods)가 빠르게 쌓이고 있습니다. better-claude와 claude-code-mods가 실무형 모드를 묶어 제공하고, awesome-claude-code-mods는 9,500개 이상의 모드를 설치 전 접근 권한 정보와 함께 색인합니다. 모드는 개인 개발자가 배포하는 경우가 많아 권한 안내를 확인한 뒤 설치하는 것이 안전합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)
 - **Qwen4와 함께 몰린 로컬 추론 엔진: 장비별 전문화, 이제 RTX 30·40까지**: Qwen4-35B-A3B 공개 직후 Magnitude·Basalt·Strata·oMLX 네 엔진이 GitHub 주간 트렌딩 Top 10에 함께 올랐습니다. Basalt는 NVIDIA Blackwell 전용, oMLX는 애플 실리콘 전용이고 Strata·Magnitude는 GPU·RAM·SSD 계층 오프로딩을 내세웁니다. 여기에 Basalt를 RTX 30(Ampere)으로 포팅한 Amperite와 RTX 40(Ada) 포크 Basalt-Ada가 나와, 범용 엔진 하나보다 내 장비에 맞는 엔진을 고르는 흐름이 소비자 GPU로 넓어지고 있습니다. 속도 수치는 모두 제작자 자체 측정입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/)
-- **게임 개발·스프라이트 제작 오픈소스 파이프라인**: pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt, plinkfx에 더해 이미지 생성 AI 없이 WebGL2 코드만으로 픽셀 아트와 HTML 게임을 만드는 pixelcore까지, 2D 게임용 스프라이트·VFX·효과음을 에이전트로 생성하고 정리하는 오픈소스 파이프라인이 빠르게 늘고 있습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/ai-game-asset-skills-pixelcore-agent-sprite-forge-guide/)
 
 ## 📖 클로드 코드 최신 사용법 & 변경사항 가이드
 
@@ -45,11 +45,11 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
 | 💻 **IT · 코딩 & 개발 워크플로우** | 89개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
-| ⚡ **생산성 · 협업 & 비즈니스** | 42개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
-| 🎨 **미디어 · 디자인 & 크리에이티브** | 70개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
+| ⚡ **생산성 · 협업 & 비즈니스** | 43개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
+| 🎨 **미디어 · 디자인 & 크리에이티브** | 72개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
 | 🎮 **게임 개발 & 에셋 제작** | 16개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
 | 📚 **교육 · 학습 & 연구** | 19개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
-| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 46개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
+| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 55개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
 | 🛡️ **보안 · 역공학 & OSINT** | 14개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
 
 ## 📋 전체 목록 한눈에 보기 (Quick Browse)
@@ -156,7 +156,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (42개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (43개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`02-productivity-and-business/README.ko.md`)](02-productivity-and-business/README.ko.md)
 
@@ -204,11 +204,12 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **LangBot** | Discord·Slack·LINE·Telegram·WeChat 등 메신저에 AI 에이전트와 워크플로·지식베이스·플러그인을 연결하는 오픈소스 봇 플랫폼 (Apache-2.0). | [링크](https://github.com/langbot-app/LangBot) |
 | **Claude Explore** | Anthropic이 엄선한 공개 아티팩트와 사내 공유 아티팩트를 둘러보고 '내 버전 만들기'로 복제해 대화로 수정할 수 있는 클로드 웹·데스크톱 베타 기능. | [링크](https://claude.ai/explore) |
 | **Knowledge Wiki (Anthropic Quickstart)** | 문서 묶음을 한 번 읽어 출처·충돌 정보를 남긴 마크다운 지식 위키로 만들어 두고 소형 모델이 읽기 전용으로 답하게 하는 Anthropic의 Managed Agents 참조 구현 노트북(MIT, 비용 절감 수치는 Anthropic 자체 벤치마크). | [링크](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) |
+| **Flectar Mail** | Electron 없이 순수 Rust 엔진으로 HTML 메일을 렌더링해 유휴 메모리 약 20MB를 목표로 한 초경량 메일 앱 (AGPL-3.0, 베타, Windows·macOS·Linux·Android·iOS). | [링크](https://github.com/flectar/mail) |
 
 </details>
 
 <details>
-<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (70개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (72개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`03-media-and-creative/README.ko.md`)](03-media-and-creative/README.ko.md)
 
@@ -284,6 +285,8 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Pocket City** | OpenStreetMap 지도 데이터와 AI 리서치로 원하는 동네·랜드마크를 계절·행사 전환이 가능한 오프라인 3D 손그림 미니 지도로 만드는 Claude Code·Codex·Cursor 스킬 (비상업 무료). | [링크](https://april-zhu.com/pocketcity/) |
 | **MiniMax H3** | 텍스트·이미지·영상·오디오 입력을 통합 처리하고 스테레오 오디오가 동기화된 영상을 생성하는 MiniMax의 33B 오픈웨이트 멀티모달 영상 모델 (별도 커뮤니티 라이선스). | [링크](https://huggingface.co/MiniMaxAI/MiniMax-H3) |
 | **FreeVideo** | Video DeltaNet과 int8 최적화로 RTX 30 시리즈 이상 8GB VRAM·16GB RAM PC에서 MiniMax H3 영상·이미지를 로컬 생성하게 해 주는 앱 (Apache-2.0). | [링크](https://github.com/FlashML-org/FreeVideo) |
+| **ACE Music v1 Flash** | 프롬프트와 가사로 곡 전체를 내 컴퓨터에서 재생보다 빠르게 스트리밍 생성하는 로컬 추론용 오픈웨이트 음악 모델 (Apache-2.0, macOS·Windows·Linux). | [링크](https://github.com/ACE-Music/ACE-Music-V1-Flash) |
+| **Vidu S3** | Shengshu Technology의 실시간 1080p 인터랙티브 아바타(Avatar)·영상 편집(Editing) 오픈소스 모델과 추론 코드 (Vidu S3 커뮤니티 모델 라이선스, 체크포인트는 별도 다운로드). | [링크](https://github.com/shengshu-ai/Vidu-S3) |
 
 </details>
 
@@ -343,7 +346,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 </details>
 
 <details>
-<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (46개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (55개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`06-local-ai-and-infra/README.ko.md`)](06-local-ai-and-infra/README.ko.md)
 
@@ -395,6 +398,15 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Amperite** | NVIDIA Blackwell 전용 Basalt 추론 엔진을 Ampere(sm_86, RTX 3060~3090 Ti·A2000~A6000)로 포팅해 .basalt 팩과 멀티 GPU 피어 모드를 지원하는 로컬 LLM 엔진 (MIT). | [링크](https://github.com/Artiik373/amperite) |
 | **Basalt-Ada** | jesdga95/basalt에 NVIDIA Ada Lovelace(RTX 40 시리즈) 지원을 추가한 커뮤니티 포크 로컬 LLM 엔진 (MIT). | [링크](https://github.com/ilfarpro/basalt-ada) |
 | **Bitcoin Core** | 비트코인 네트워크의 공식 레퍼런스 노드 구현체로, 풀 노드·지갑·RPC를 제공하는 C++ 오픈소스 (MIT, AI 프로젝트 아님 — 2026-12 CVE-2026-117348 보안 패치로 v30.5·v31.3·v32.1 업데이트 권고). | [링크](https://github.com/bitcoin/bitcoin) |
+| **Daytona** | AI 에이전트가 만든 코드를 실행하는 격리 샌드박스 클라우드 서비스 (Linux·Windows·macOS 지원, 초 단위 과금). 오픈소스 저장소 daytonaio/daytona는 2026년 6월 이후 유지보수가 중단됨. | [링크](https://www.daytona.io) |
+| **E2B** | AI 에이전트용 보안 클라우드 샌드박스(microVM)를 제공하는 오픈소스 인프라 (Apache-2.0, 사이트 e2b.dev). | [링크](https://github.com/e2b-dev/E2B) |
+| **Modal** | GPU 추론과 격리된 에이전트 샌드박스 실행 환경을 함께 제공하는 서버리스 클라우드 플랫폼 (가입 필요, 유료). | [링크](https://modal.com) |
+| **Cloudflare Containers & Sandbox SDK** | 격리된 Linux 컨테이너에서 에이전트 코드를 실행하는 Cloudflare의 샌드박스 (대기 시간의 CPU 비용을 제외하는 활성 CPU 과금, 네트워크 단계 시크릿 주입 지원). | [링크](https://developers.cloudflare.com/containers/) |
+| **Vercel Sandbox** | Firecracker microVM 기반으로 코드를 격리 실행하는 Vercel의 샌드박스 서비스 (서울 리전 지원). | [링크](https://vercel.com/docs/vercel-sandbox) |
+| **Amazon Bedrock AgentCore** | Firecracker microVM 격리, 스냅샷 복원, 유휴 시 0 스케일링, MCP 게이트웨이를 제공하는 AWS 관리형 에이전트 런타임. | [링크](https://aws.amazon.com/bedrock/agentcore/) |
+| **MFlashKV** | GPU·NPU 가속기 커널이 CPU를 거치지 않고 NVMe SSD의 4 KiB KV 캐시 블록을 직접 읽고 쓰게 하는 MiniMax의 오픈소스 엔진 (MIT, 쓰기 예제는 SSD 내용을 덮어쓰므로 전용 SSD에서만 실행). | [링크](https://github.com/MiniMax-AI/MFlashKV) |
+| **MiniMax M4** | 총 2.74T 파라미터(토큰당 활성 66B), 100만 토큰 컨텍스트의 멀티모달 MoE 오픈웨이트 모델. 기술 보고서는 공개되었으나 가중치는 아직 미공개('곧 공개' 예고)이며, 희소 어텐션 MSA2와 MFlashKV SSD 오프로딩을 결합. | [링크](https://github.com/MiniMax-AI/MiniMax-M4) |
+| **Locally Uncensored** | 로컬 LLM 채팅, 이미지·영상 생성, 코딩 에이전트를 하나의 데스크톱 앱에 통합한 오픈소스 로컬 AI 스튜디오 (AGPL-3.0, Windows·Linux, Docker 불필요). | [링크](https://github.com/PurpleDoubleD/locally-uncensored) |
 
 </details>
 

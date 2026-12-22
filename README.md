@@ -7,9 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-296-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--18-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-308-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--22-orange?style=flat-square)
 
-> ⭐ GitHub star counts as of `2026-12-19` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
+> ⭐ GitHub star counts as of `2026-12-22` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -22,10 +22,10 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 ## 🔥 Latest AI Agent Trends
 
+- **Agent Cloud Sandboxes: Daytona, E2B, Modal, Cloudflare, Vercel & AWS Compete**: Sandbox services that run agent-written code in isolated virtual computers keep reporting larger numbers. Daytona, E2B, and Modal have announced annualized revenue or valuations, while Cloudflare, Vercel, and AWS AgentCore compete on microVM isolation, snapshots, and billing that skips idle wait time. Compare start-up speed, isolation level, snapshot support, and idle billing, and note that annualized revenue is a run-rate figure and that Daytona has stopped maintaining its open-source repo. — [Deep Dive (KR)](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)
 - **Agent Workspace Apps: Orca, Paseo & T3 Code Run Many Coding Agents in One Place**: Workspace apps that run several coding agents such as Claude Code and Codex in one place, rather than being agents themselves, are drawing attention together. Orca reuses your existing subscriptions and adds role-based bot teams and a built-in browser, Paseo keeps a local daemon you direct remotely from mobile or web and uses Paseo Hub to route GitHub and Slack events, and T3 Code layers inline charts and guest-link collaboration on a chat UI. Competition is moving from the agent itself to the workspace that ties many agents together. — [Deep Dive (KR)](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)
 - **Claude Code Mods Ecosystem: Check Permissions Before You Install**: Mods built on Claude Code's function hooks and plugin structure, such as image preview, voice recap, /timeline Git-snapshot rollback, and usage meters, are piling up quickly. better-claude and claude-code-mods bundle practical mods, while awesome-claude-code-mods indexes 9,500+ mods together with what each one can access before you install it. Many mods come from individual developers, so check the access notes before installing. — [Deep Dive (KR)](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)
 - **Local Inference Engines Surge with Qwen4: Tuned per Hardware, Now Reaching RTX 30 and 40**: Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading. Amperite, a port of Basalt to RTX 30 (Ampere), and Basalt-Ada, a fork for RTX 40 (Ada), now widen the choice of an engine that fits your machine to consumer GPUs. All speed figures are the authors' own measurements. — [Deep Dive (KR)](https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/)
-- **Open-Source Game Dev & Sprite Asset Pipelines**: Beyond pixelfx, sprite-gen, PerfectPixel Studio, Agent Sprite Forge, Codixel, Pixelbolt, and plinkfx, pixelcore now builds pixel art and HTML games from WebGL2 code with no image-generation AI, so open-source pipelines for generating and cleaning 2D game sprites, VFX, and SFX with agents keep growing fast. — [Deep Dive (KR)](https://godstale.mycafe24.com/ai-game-asset-skills-pixelcore-agent-sprite-forge-guide/)
 
 ## 📖 Claude Code Usage Guides & Changelog Handbook
 
@@ -45,11 +45,11 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
 | 💻 **Coding & Dev Workflows** | 89 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
-| ⚡ **Productivity, Collaboration & Business** | 42 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
-| 🎨 **Media, Design & Creative** | 70 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
+| ⚡ **Productivity, Collaboration & Business** | 43 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
+| 🎨 **Media, Design & Creative** | 72 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
 | 🎮 **Game Dev & Assets** | 16 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
 | 📚 **Education, Learning & Research** | 19 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
-| 🖥️ **Local AI, Serving & Infrastructure** | 46 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
+| 🖥️ **Local AI, Serving & Infrastructure** | 55 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 14 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
 ## 📋 Quick Browse
@@ -156,7 +156,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>⚡ Productivity, Collaboration & Business (42)</strong> — click to expand</summary>
+<summary><strong>⚡ Productivity, Collaboration & Business (43)</strong> — click to expand</summary>
 
 👉 [Open full category page (`02-productivity-and-business/README.md`)](02-productivity-and-business/README.md)
 
@@ -204,11 +204,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **LangBot** | Open-source bot platform that connects AI agents, workflows, knowledge bases, and plugins to Discord, Slack, LINE, Telegram, WeChat, and other messengers (Apache-2.0). | [Link](https://github.com/langbot-app/LangBot) |
 | **Claude Explore** | Claude web and desktop beta feature for browsing curated public and org-shared artifacts, then cloning one with "Make your own" and editing it by chat. | [Link](https://claude.ai/explore) |
 | **Knowledge Wiki (Anthropic Quickstart)** | Anthropic's Managed Agents reference notebook (MIT) that reads a document set once into a markdown knowledge wiki keeping sources and conflicts, then lets a small model answer read-only (cost savings are Anthropic's own benchmark figures). | [Link](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) |
+| **Flectar Mail** | Ultra-light mail app built on a pure Rust engine without Electron, aiming for about 20 MB of memory at idle (AGPL-3.0, beta; Windows, macOS, Linux, Android, iOS). | [Link](https://github.com/flectar/mail) |
 
 </details>
 
 <details>
-<summary><strong>🎨 Media, Design & Creative (70)</strong> — click to expand</summary>
+<summary><strong>🎨 Media, Design & Creative (72)</strong> — click to expand</summary>
 
 👉 [Open full category page (`03-media-and-creative/README.md`)](03-media-and-creative/README.md)
 
@@ -284,6 +285,8 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Pocket City** | Claude Code, Codex, and Cursor skill that combines OpenStreetMap data with AI research to build any neighborhood or landmark into an offline, hand-drawn 3D mini map with season and event switching (free for non-commercial use). | [Link](https://april-zhu.com/pocketcity/) |
 | **MiniMax H3** | MiniMax's 33B open-weight multimodal video model that takes text, image, video, and audio inputs and generates video with synchronized stereo audio (separate community license). | [Link](https://huggingface.co/MiniMaxAI/MiniMax-H3) |
 | **FreeVideo** | Apache-2.0 app that runs MiniMax H3 video and image generation locally on RTX 30-series or newer PCs with 8GB VRAM and 16GB RAM, using Video DeltaNet and int8 optimizations. | [Link](https://github.com/FlashML-org/FreeVideo) |
+| **ACE Music v1 Flash** | Open-weight music model tuned for local inference that streams whole songs from a prompt and lyrics faster than they play on your own machine (Apache-2.0; macOS, Windows, Linux). | [Link](https://github.com/ACE-Music/ACE-Music-V1-Flash) |
+| **Vidu S3** | Shengshu Technology's open-source real-time 1080p interactive Avatar and video Editing models with inference code (Vidu S3 Community Model License; checkpoints are downloaded separately). | [Link](https://github.com/shengshu-ai/Vidu-S3) |
 
 </details>
 
@@ -343,7 +346,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>🖥️ Local AI, Serving & Infrastructure (46)</strong> — click to expand</summary>
+<summary><strong>🖥️ Local AI, Serving & Infrastructure (55)</strong> — click to expand</summary>
 
 👉 [Open full category page (`06-local-ai-and-infra/README.md`)](06-local-ai-and-infra/README.md)
 
@@ -395,6 +398,15 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Amperite** | MIT-licensed local LLM engine porting the Blackwell-only Basalt inference engine to NVIDIA Ampere (sm_86: RTX 3060-3090 Ti, A2000-A6000), with .basalt packs and a multi-GPU peer mode. | [Link](https://github.com/Artiik373/amperite) |
 | **Basalt-Ada** | MIT-licensed community fork of jesdga95/basalt that adds NVIDIA Ada Lovelace (RTX 40 series) support to the local LLM engine. | [Link](https://github.com/ilfarpro/basalt-ada) |
 | **Bitcoin Core** | Reference full-node, wallet, and RPC implementation of the Bitcoin network in C++ (MIT). Not an AI project; included because it trended weekly: CVE-2026-117348 was patched in v30.5, v31.3, and v32.1, so node operators should update. | [Link](https://github.com/bitcoin/bitcoin) |
+| **Daytona** | Cloud service with isolated sandboxes for running AI-generated code (Linux, Windows, macOS; per-second billing). The open-source repo daytonaio/daytona has been unmaintained since June 2026. | [Link](https://www.daytona.io) |
+| **E2B** | Open-source infrastructure that gives AI agents secure cloud sandboxes (microVMs) (Apache-2.0; site: e2b.dev). | [Link](https://github.com/e2b-dev/E2B) |
+| **Modal** | Serverless cloud platform that offers GPU inference together with isolated sandboxes for agents (sign-up required, paid). | [Link](https://modal.com) |
+| **Cloudflare Containers & Sandbox SDK** | Cloudflare sandboxes that run agent code in isolated Linux containers (active-CPU billing that excludes idle wait time, and secret injection at the network layer). | [Link](https://developers.cloudflare.com/containers/) |
+| **Vercel Sandbox** | Vercel's sandbox service that runs code in isolation on Firecracker microVMs (Seoul region supported). | [Link](https://vercel.com/docs/vercel-sandbox) |
+| **Amazon Bedrock AgentCore** | AWS managed agent runtime with Firecracker microVM isolation, snapshot restore, scale-to-zero when idle, and an MCP gateway. | [Link](https://aws.amazon.com/bedrock/agentcore/) |
+| **MFlashKV** | MiniMax's open-source engine that lets GPU/NPU accelerator kernels read and write 4 KiB KV-cache blocks on NVMe SSDs directly, bypassing the CPU (MIT; the write example overwrites SSD contents, so use a dedicated SSD). | [Link](https://github.com/MiniMax-AI/MFlashKV) |
+| **MiniMax M4** | Open-weight multimodal MoE model (2.74T total, 66B active parameters, 1M-token context) combining MSA2 sparse attention with MFlashKV SSD offloading. The technical report is out, but the weights are not released yet (announced as coming soon). | [Link](https://github.com/MiniMax-AI/MiniMax-M4) |
+| **Locally Uncensored** | Open-source local AI studio that puts chat, image and video generation, and a coding agent in one desktop app (AGPL-3.0; Windows and Linux; no Docker needed). | [Link](https://github.com/PurpleDoubleD/locally-uncensored) |
 
 </details>
 
