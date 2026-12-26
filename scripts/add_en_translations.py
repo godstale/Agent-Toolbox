@@ -11,6 +11,10 @@ DATA_FILE = ROOT / "data" / "tools.json"
 
 TRENDS_EN = [
     (
+        "A 35B MoE That Fits in 16GB VRAM: GSQ and RCO Low-Bit Quantization",
+        "ISTA DASLab compressed Qwen4-35B-A3B to an average of 3.25 bits (IQ3_XXS) in GGUF with GSQ and RCO and released it under Apache-2.0; the GPU-resident size is 14.03 GB. The model card's five-benchmark average is 100.2% of the BF16 original, which is within measurement error, and the large n-gram table is read from SSD. Reported tokens per second come from the video presenter's machine and vary by hardware; the GSQ and RCO code is released too.",
+    ),
+    (
         "Agent Cloud Sandboxes: Daytona, E2B, Modal, Cloudflare, Vercel & AWS Compete",
         "Sandbox services that run agent-written code in isolated virtual computers keep reporting larger numbers. Daytona, E2B, and Modal have announced annualized revenue or valuations, while Cloudflare, Vercel, and AWS AgentCore compete on microVM isolation, snapshots, and billing that skips idle wait time. Compare start-up speed, isolation level, snapshot support, and idle billing, and note that annualized revenue is a run-rate figure and that Daytona has stopped maintaining its open-source repo.",
     ),
@@ -21,10 +25,6 @@ TRENDS_EN = [
     (
         "Claude Code Mods Ecosystem: Check Permissions Before You Install",
         "Mods built on Claude Code's function hooks and plugin structure, such as image preview, voice recap, /timeline Git-snapshot rollback, and usage meters, are piling up quickly. better-claude and claude-code-mods bundle practical mods, while awesome-claude-code-mods indexes 9,500+ mods together with what each one can access before you install it. Many mods come from individual developers, so check the access notes before installing.",
-    ),
-    (
-        "Local Inference Engines Surge with Qwen4: Tuned per Hardware, Now Reaching RTX 30 and 40",
-        "Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading. Amperite, a port of Basalt to RTX 30 (Ampere), and Basalt-Ada, a fork for RTX 40 (Ada), now widen the choice of an engine that fits your machine to consumer GPUs. All speed figures are the authors' own measurements.",
     ),
 ]
 

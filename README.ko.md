@@ -7,9 +7,9 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-308-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--22-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-309-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--26-orange?style=flat-square)
 
-> ⭐ GitHub 스타 수 기준일: `2026-12-22` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
+> ⭐ GitHub 스타 수 기준일: `2026-12-26` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -22,10 +22,10 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 ## 🔥 최신 AI 에이전트 트렌드 요약
 
+- **16GB VRAM에 들어가는 35B MoE: GSQ·RCO 저비트 양자화**: ISTA DASLab이 GSQ와 RCO로 Qwen4-35B-A3B를 평균 3.25비트(IQ3_XXS) GGUF로 압축해 Apache-2.0으로 공개했고, GPU 상주 용량은 14.03GB입니다. 모델 카드의 5개 벤치마크 평균은 BF16 원본의 100.2%로 오차 범위 안이며, 대형 n-gram 테이블은 SSD에서 읽습니다. 초당 토큰 속도는 영상 진행자 환경의 수치라 하드웨어에 따라 달라지고, GSQ·RCO 코드도 함께 공개됐습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1222)
 - **에이전트 전용 클라우드 샌드박스 경쟁: Daytona·E2B·Modal·Cloudflare·Vercel·AWS**: 에이전트가 만든 코드를 격리된 가상 컴퓨터에서 실행하는 샌드박스 서비스가 잇따라 규모를 공개하고 있습니다. Daytona·E2B·Modal은 연환산 매출과 기업가치를 발표했고, Cloudflare·Vercel·AWS AgentCore도 microVM 격리와 스냅샷, 대기 시간 과금 방식을 앞세워 경쟁합니다. 선택 기준은 기동 속도, 격리 수준, 스냅샷 지원, 유휴 시간 과금이며, 연환산 매출은 현재 속도를 환산한 수치이고 Daytona는 오픈소스 저장소 유지보수를 중단한 점을 확인해야 합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)
 - **코딩 에이전트를 한 화면에서 지휘하는 워크스페이스 앱: Orca·Paseo·T3 Code**: Claude Code·Codex 같은 에이전트를 직접 만들지 않고 한곳에서 여러 개 돌리는 워크스페이스 앱이 한꺼번에 주목받고 있습니다. Orca는 기존 구독을 그대로 쓰며 역할별 봇 팀과 내장 브라우저를, Paseo는 로컬 데몬을 두고 모바일·웹에서 원격 지휘하며 Paseo Hub로 GitHub·Slack 이벤트를 연결하고, T3 Code는 채팅 UI에 인라인 차트와 게스트 링크 협업을 얹었습니다. 에이전트 자체보다 여러 에이전트를 묶는 작업 환경에서 경쟁이 벌어지는 흐름입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)
 - **Claude Code 모드 생태계: 설치 전 권한 확인과 실무형 플러그인**: Claude Code의 함수 훅과 플러그인 구조 위에서 이미지 미리보기, 음성 요약, /timeline Git 스냅샷 되돌리기, 사용량 미터 같은 모드(Mods)가 빠르게 쌓이고 있습니다. better-claude와 claude-code-mods가 실무형 모드를 묶어 제공하고, awesome-claude-code-mods는 9,500개 이상의 모드를 설치 전 접근 권한 정보와 함께 색인합니다. 모드는 개인 개발자가 배포하는 경우가 많아 권한 안내를 확인한 뒤 설치하는 것이 안전합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)
-- **Qwen4와 함께 몰린 로컬 추론 엔진: 장비별 전문화, 이제 RTX 30·40까지**: Qwen4-35B-A3B 공개 직후 Magnitude·Basalt·Strata·oMLX 네 엔진이 GitHub 주간 트렌딩 Top 10에 함께 올랐습니다. Basalt는 NVIDIA Blackwell 전용, oMLX는 애플 실리콘 전용이고 Strata·Magnitude는 GPU·RAM·SSD 계층 오프로딩을 내세웁니다. 여기에 Basalt를 RTX 30(Ampere)으로 포팅한 Amperite와 RTX 40(Ada) 포크 Basalt-Ada가 나와, 범용 엔진 하나보다 내 장비에 맞는 엔진을 고르는 흐름이 소비자 GPU로 넓어지고 있습니다. 속도 수치는 모두 제작자 자체 측정입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/)
 
 ## 📖 클로드 코드 최신 사용법 & 변경사항 가이드
 
@@ -44,7 +44,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
-| 💻 **IT · 코딩 & 개발 워크플로우** | 89개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
+| 💻 **IT · 코딩 & 개발 워크플로우** | 90개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
 | ⚡ **생산성 · 협업 & 비즈니스** | 43개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
 | 🎨 **미디어 · 디자인 & 크리에이티브** | 72개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
 | 🎮 **게임 개발 & 에셋 제작** | 16개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
@@ -57,7 +57,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 각 분야를 클릭해 펼쳐 보거나, 분야별 폴더의 `README.ko.md`에서 세부 분류별로 열람할 수 있습니다.
 
 <details>
-<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (89개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (90개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`01-coding-and-dev/README.ko.md`)](01-coding-and-dev/README.ko.md)
 
@@ -77,7 +77,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Google Cloud Skills (google/skills)** | 구글 클라우드(GCP) 서비스 활용법을 100개 이상의 에이전트 스킬로 정리한 공식 저장소. | [링크](https://github.com/google/skills) |
 | **android/skills** | CameraX, Jetpack Compose 등 안드로이드 앱 개발용 구글 공식 에이전트 스킬 모음. | [링크](https://github.com/android/skills) |
 | **affaan-m/ECC (Everything Claude Code)** | 계획·리뷰·보안 역할의 서브에이전트와 수백 개의 스킬·훅을 통합한 대규모 에이전트 하네스. | [링크](https://github.com/affaan-m/ECC) |
-| **Paseo** | Claude Code, Codex 등 여러 코딩 에이전트를 격리된 Git Worktree에서 동시에 돌리고 웹·모바일에서 제어·병합하는 워크스페이스. | [링크](https://github.com/getpaseo/paseo) |
+| **Paseo** | Claude Code, Codex 등 여러 코딩 에이전트를 격리된 Git Worktree에서 동시에 돌리고 웹·모바일에서 제어·병합하는 워크스페이스 (Apache-2.0, 서드파티 구성요소 별도). | [링크](https://github.com/getpaseo/paseo) |
 | **Worktrunk** | Git Worktree를 활용해 여러 코딩 AI에 각자 독립된 작업 폴더를 배정하고 완료 후 병합하는 CLI 도구. | [링크](https://github.com/max-sixty/worktrunk) |
 | **OpenRig** | 리드 에이전트와 워커 에이전트로 역할을 분담해 작업을 지휘하는 에이전트 오케스트레이션 도구. | [링크](https://github.com/mvschwarz/openrig) |
 | **ruflo** | Claude Code와 Codex 위에 올려 다중 에이전트 흐름을 조율하는 오케스트레이션 도구. | [링크](https://github.com/ruvnet/ruflo) |
@@ -86,7 +86,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **GSD (Get Sh*t Done)** | 스펙 기반 개발과 컨텍스트 윈도우 관리에 초점을 맞춘 AI 코딩 워크플로우 프레임워크. | [링크](https://github.com/gsd-build/get-shit-done) |
 | **Agency Agents** | 개발·기획·아키텍처 등 분야별 전문 에이전트 페르소나를 명령어나 데스크톱 앱으로 손쉽게 설치·관리하는 도구. | [링크](https://github.com/msitarzewski/agency-agents) |
 | **codex-plugin-cc** | Claude Code 세션 안에서 OpenAI Codex를 직접 호출해 코드 리뷰나 하위 작업을 위임하는 플러그인. | [링크](https://github.com/openai/codex-plugin-cc) |
-| **t3code** | 내 PC에 설치된 Claude Code, Codex, Cursor 등을 웹·데스크톱·휴대폰에서 원격 제어하는 UI. | [링크](https://github.com/pingdotgg/t3code) |
+| **t3code** | 채팅 중심 UI, Visual Replies, 승인 기반 Guest Links, T3 Connect 원격 접속을 제공하며 PC의 Claude Code·Codex·Cursor 등을 웹·데스크톱·휴대폰에서 관리하는 앱 (MIT, 상표권은 별도 제한). | [링크](https://github.com/pingdotgg/t3code) |
 | **OpenMausBot** | 메신저 스타일 화면에서 Claude, Codex 등 로컬 코딩 에이전트를 권한 제어와 함께 운영하는 오픈소스 데스크톱 앱. | [링크](https://github.com/milind-soni/OpenMausBot) |
 | **Nodeterm** | 여러 AI 에이전트 터미널을 무한 캔버스 위에 노드 형태로 띄워두고 상태를 한눈에 모니터링하는 앱. | [링크](https://github.com/eneskirca/nodeterm) |
 | **Hermes Agent** | Nous Research의 오픈소스 로컬 AI 에이전트 및 봇 모드 실행 프레임워크. | [링크](https://github.com/NousResearch/hermes-agent) |
@@ -152,6 +152,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **better-claude** | Claude Code에 /timeline Git 스냅샷 되돌리기, 음성 요약, 이미지 미리보기, 구독 사용량 미터 등을 더하는 소형 플러그인·모드 모음 (MIT). | [링크](https://github.com/midudev/better-claude) |
 | **claude-code-mods (hamzafer)** | 다음 단계 프롬프트 제안, 계정 사용량 표시줄, 보안 가드 등 Claude Code용 함수 훅 기반 모드와 테마 저장소 (MIT). | [링크](https://github.com/hamzafer/claude-code-mods) |
 | **awesome-claude-code-mods** | 9,500개 이상의 Claude Code 모드를 설치 전 접근 권한 정보와 함께 색인한 커뮤니티 디렉터리 (CC0-1.0). | [링크](https://github.com/karanb192/awesome-claude-code-mods) |
+| **Herdr** | Rust로 만든 경량 에이전트 네이티브 터미널 런타임·멀티플렉서로 Claude Code·Codex 등의 작업 상태(working/idle/blocked)를 추적하고 백그라운드에서 유지 (Apache-2.0). | [링크](https://github.com/herdrdev/herdr) |
 
 </details>
 
@@ -170,7 +171,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **claude-mem** | 세션이 종료되면 맥락이 사라지는 문제를 보완해 작업 내용을 요약 저장하고 다음 세션에 필요한 만큼 복원하는 도구. | [링크](https://github.com/thedotmack/claude-mem) |
 | **OpenViking** | AI 에이전트가 장기 맥락과 지식을 체계적으로 저장·조회할 수 있도록 설계된 컨텍스트 데이터베이스. | [링크](https://github.com/volcengine/OpenViking) |
 | **Hindsight** | 에이전트의 과거 작업 기록과 회고 내용을 축적해 이후 판단에 반영하는 기억 시스템. | [링크](https://github.com/vectorize-io/hindsight) |
-| **context-mode** | 코딩 에이전트의 컨텍스트 창이 불필요한 출력으로 빠르게 차는 현상을 줄여주는 보조 도구. | [링크](https://github.com/mksglu/context-mode) |
+| **context-mode** | 코딩 에이전트의 도구 출력을 로컬 샌드박스와 SQLite FTS5에 격리해 컨텍스트 창 사용량을 줄이는 MCP 플러그인 (Elastic License 2.0, 오픈소스 라이선스 아님). | [링크](https://github.com/mksglu/context-mode) |
 | **WeKnora** | 사내 문서를 넣으면 AI 에이전트가 상호 연결된 구조화 위키로 자동 정리해 주는 텐센트 오픈소스 지식 플랫폼. | [링크](https://github.com/Tencent/WeKnora) |
 | **Semantica** | AI가 대화와 문서의 맥락을 지식 그래프로 기억하고 답변의 출처 근거까지 추적하게 하는 메모리 인프라. | [링크](https://github.com/semantica-ai) |
 | **NVIDIA Auto-Ontology** | 사내 DB 스키마와 비즈니스 용어를 온톨로지로 컴파일해 자연어 질문을 정확한 SQL로 변환하는 오픈소스 프레임워크. | [링크](https://github.com/NVIDIA/auto-ontology) |

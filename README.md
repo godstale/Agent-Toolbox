@@ -7,9 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-308-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--22-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-309-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--26-orange?style=flat-square)
 
-> ⭐ GitHub star counts as of `2026-12-22` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
+> ⭐ GitHub star counts as of `2026-12-26` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -22,10 +22,10 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 ## 🔥 Latest AI Agent Trends
 
+- **A 35B MoE That Fits in 16GB VRAM: GSQ and RCO Low-Bit Quantization**: ISTA DASLab compressed Qwen4-35B-A3B to an average of 3.25 bits (IQ3_XXS) in GGUF with GSQ and RCO and released it under Apache-2.0; the GPU-resident size is 14.03 GB. The model card's five-benchmark average is 100.2% of the BF16 original, which is within measurement error, and the large n-gram table is read from SSD. Reported tokens per second come from the video presenter's machine and vary by hardware; the GSQ and RCO code is released too. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1222)
 - **Agent Cloud Sandboxes: Daytona, E2B, Modal, Cloudflare, Vercel & AWS Compete**: Sandbox services that run agent-written code in isolated virtual computers keep reporting larger numbers. Daytona, E2B, and Modal have announced annualized revenue or valuations, while Cloudflare, Vercel, and AWS AgentCore compete on microVM isolation, snapshots, and billing that skips idle wait time. Compare start-up speed, isolation level, snapshot support, and idle billing, and note that annualized revenue is a run-rate figure and that Daytona has stopped maintaining its open-source repo. — [Deep Dive (KR)](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)
 - **Agent Workspace Apps: Orca, Paseo & T3 Code Run Many Coding Agents in One Place**: Workspace apps that run several coding agents such as Claude Code and Codex in one place, rather than being agents themselves, are drawing attention together. Orca reuses your existing subscriptions and adds role-based bot teams and a built-in browser, Paseo keeps a local daemon you direct remotely from mobile or web and uses Paseo Hub to route GitHub and Slack events, and T3 Code layers inline charts and guest-link collaboration on a chat UI. Competition is moving from the agent itself to the workspace that ties many agents together. — [Deep Dive (KR)](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)
 - **Claude Code Mods Ecosystem: Check Permissions Before You Install**: Mods built on Claude Code's function hooks and plugin structure, such as image preview, voice recap, /timeline Git-snapshot rollback, and usage meters, are piling up quickly. better-claude and claude-code-mods bundle practical mods, while awesome-claude-code-mods indexes 9,500+ mods together with what each one can access before you install it. Many mods come from individual developers, so check the access notes before installing. — [Deep Dive (KR)](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)
-- **Local Inference Engines Surge with Qwen4: Tuned per Hardware, Now Reaching RTX 30 and 40**: Right after Qwen4-35B-A3B was released, four engines (Magnitude, Basalt, Strata, and oMLX) reached the GitHub weekly trending top 10 together. Basalt is NVIDIA Blackwell-only, oMLX is Apple Silicon-only, and Strata and Magnitude push GPU, RAM, and SSD tiered offloading. Amperite, a port of Basalt to RTX 30 (Ampere), and Basalt-Ada, a fork for RTX 40 (Ada), now widen the choice of an engine that fits your machine to consumer GPUs. All speed figures are the authors' own measurements. — [Deep Dive (KR)](https://godstale.mycafe24.com/qwen4-35b-a3b-rtx30-amperite-basalt-local-guide/)
 
 ## 📖 Claude Code Usage Guides & Changelog Handbook
 
@@ -44,7 +44,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 89 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| 💻 **Coding & Dev Workflows** | 90 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
 | ⚡ **Productivity, Collaboration & Business** | 43 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
 | 🎨 **Media, Design & Creative** | 72 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
 | 🎮 **Game Dev & Assets** | 16 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
@@ -57,7 +57,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (89)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (90)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -77,7 +77,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Google Cloud Skills (google/skills)** | Official Google repository packing 100+ agent skills for working with Google Cloud Platform (GCP) services. | [Link](https://github.com/google/skills) |
 | **android/skills** | Official Google agent skills for Android development including CameraX and Jetpack Compose. | [Link](https://github.com/android/skills) |
 | **affaan-m/ECC (Everything Claude Code)** | Large-scale agent harness bundling specialized sub-agents (planning, review, security), hooks, and hundreds of workflow skills. | [Link](https://github.com/affaan-m/ECC) |
-| **Paseo** | Multi-agent workspace running Claude Code, Codex, and other agents in parallel isolated Git worktrees with web and mobile control. | [Link](https://github.com/getpaseo/paseo) |
+| **Paseo** | Multi-agent workspace running Claude Code, Codex, and other agents in parallel isolated Git worktrees with web and mobile control (Apache-2.0; third-party components excluded). | [Link](https://github.com/getpaseo/paseo) |
 | **Worktrunk** | CLI tool that assigns separate Git worktree folders to parallel coding agents and merges results cleanly. | [Link](https://github.com/max-sixty/worktrunk) |
 | **OpenRig** | Agent orchestration framework separating responsibilities between lead and worker agents. | [Link](https://github.com/mvschwarz/openrig) |
 | **ruflo** | Multi-agent orchestration layer built on top of Claude Code and Codex. | [Link](https://github.com/ruvnet/ruflo) |
@@ -86,7 +86,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **GSD (Get Sh*t Done)** | Spec-driven AI development framework designed to keep context windows clean and focused. | [Link](https://github.com/gsd-build/get-shit-done) |
 | **Agency Agents** | Desktop app and CLI for browsing and installing specialized developer, architect, and domain agent personas. | [Link](https://github.com/msitarzewski/agency-agents) |
 | **codex-plugin-cc** | Plugin that lets you invoke OpenAI Codex directly from inside a Claude Code session for reviews or sub-tasks. | [Link](https://github.com/openai/codex-plugin-cc) |
-| **t3code** | Web, desktop, and mobile control interface for running your local Claude Code, Codex, or Cursor sessions remotely. | [Link](https://github.com/pingdotgg/t3code) |
+| **t3code** | App that manages Claude Code, Codex, Cursor, and other agents on your PC from web, desktop, and phone, with a chat-first UI, Visual Replies, approval-based Guest Links, and T3 Connect remote access (MIT; trademarks separately restricted). | [Link](https://github.com/pingdotgg/t3code) |
 | **OpenMausBot** | Open-source local desktop app managing Claude, Codex, and other CLI agents inside a messaging-style interface with permission controls. | [Link](https://github.com/milind-soni/OpenMausBot) |
 | **Nodeterm** | Infinite-canvas desktop app displaying multiple AI agent terminals as visual nodes for at-a-glance monitoring. | [Link](https://github.com/eneskirca/nodeterm) |
 | **Hermes Agent** | Open-source local AI agent and bot-mode execution framework by Nous Research. | [Link](https://github.com/NousResearch/hermes-agent) |
@@ -152,6 +152,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **better-claude** | MIT-licensed set of small Claude Code plugins and mods, including /timeline Git-snapshot rollback, voice recap, pasted-image preview, and a subscription usage meter. | [Link](https://github.com/midudev/better-claude) |
 | **claude-code-mods (hamzafer)** | MIT-licensed repo of function-hook based Claude Code mods and themes, such as next-step prompt suggestions, an account usage bar, and a security guard. | [Link](https://github.com/hamzafer/claude-code-mods) |
 | **awesome-claude-code-mods** | CC0-1.0 community directory indexing 9,500+ Claude Code mods together with what each one can access before you install it. | [Link](https://github.com/karanb192/awesome-claude-code-mods) |
+| **Herdr** | Lightweight agent-native terminal runtime and multiplexer written in Rust that tracks coding-agent state (working/idle/blocked) and keeps sessions running in the background (Apache-2.0). | [Link](https://github.com/herdrdev/herdr) |
 
 </details>
 
@@ -170,7 +171,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **claude-mem** | Summarizes session work and restores only relevant context in future sessions to mitigate context loss. | [Link](https://github.com/thedotmack/claude-mem) |
 | **OpenViking** | Dedicated context database designed for AI agents to store and retrieve long-term memory systematically. | [Link](https://github.com/volcengine/OpenViking) |
 | **Hindsight** | Memory system that records past agent sessions and reflections to inform future decisions. | [Link](https://github.com/vectorize-io/hindsight) |
-| **context-mode** | Utility that prevents coding agents from quickly exhausting their context window with verbose tool output. | [Link](https://github.com/mksglu/context-mode) |
+| **context-mode** | MCP plugin that keeps coding-agent tool output in a local sandbox and SQLite FTS5 index to cut context-window use (Elastic License 2.0, not an OSI open-source license). | [Link](https://github.com/mksglu/context-mode) |
 | **WeKnora** | Open-source Tencent platform that turns internal documents into an interlinked wiki maintained by agents. | [Link](https://github.com/Tencent/WeKnora) |
 | **Semantica** | Graph-based memory infrastructure allowing AI agents to recall context while tracking source provenance. | [Link](https://github.com/semantica-ai) |
 | **NVIDIA Auto-Ontology** | Open-source framework that compiles database schemas and business terms into an ontology for reliable natural-language Text-to-SQL. | [Link](https://github.com/NVIDIA/auto-ontology) |
