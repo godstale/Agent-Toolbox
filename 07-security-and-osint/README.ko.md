@@ -37,7 +37,7 @@
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **Sherlock** | 400개 이상의 웹사이트에서 특정 아이디(Username) 사용 여부를 조회하는 오픈소스 OSINT 도구. | `Tool/CLI` | 124.3k | [github.com/sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) |
+| **Sherlock** | 400개 이상의 웹사이트에서 특정 아이디(Username) 사용 여부를 조회하는 오픈소스 OSINT 도구. ([심층 가이드](https://godstale.mycafe24.com/?p=1239)) | `Tool/CLI` | 124.3k | [github.com/sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) |
 | **Holehe** | 이메일 주소 하나로 어떤 온라인 서비스에 가입되어 있는지 확인하는 개인 보안 점검용 OSINT 도구. | `Tool/CLI` | 16.1k | [github.com/megadose/holehe](https://github.com/megadose/holehe) |
 | **authentik** | SSO, OAuth2, SAML, LDAP를 지원하는 셀프호스팅 오픈소스 통합 인증(IdP) 서버. | `App` | 26.8k | [github.com/goauthentik/authentik](https://github.com/goauthentik/authentik) |
 | **Heretic** | 재학습 없이 오픈 웨이트 모델의 거절·아첨·AI 슬롭 성향을 조정하는 연구용 도구 (AGPL-3.0, 2026-12 기준 저장소가 아카이브되어 유지보수 중단, 윤리·안전 범위 내 사용). ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 49.9k | [github.com/p-e-w/heretic](https://github.com/p-e-w/heretic) |

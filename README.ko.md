@@ -7,7 +7,7 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-309-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--26-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-404-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--26-orange?style=flat-square)
 
 > ⭐ GitHub 스타 수 기준일: `2026-12-26` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
@@ -22,10 +22,10 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 ## 🔥 최신 AI 에이전트 트렌드 요약
 
+- **루프드 트랜스포머가 오픈웨이트로 번진다: Inkling 2 Mini·Sabi Noema 1.5·GLM-5.4**: 일부 중간 층을 여러 번 반복 통과시켜 파라미터를 늘리지 않고 연산 깊이를 키우는 루프드 트랜스포머가 오픈웨이트 모델에 잇따라 쓰입니다. Inkling 2 Mini는 24개 층 중 12개를 3회 반복해 48층 효과를 내고(Apache-2.0), Sabi Noema 1.5는 Qwen3.8-27B에 LoopRes(R=2)를 적용했으며, GLM-5.4는 78개 층 중 28개를 2회 반복해 106층 깊이를 만듭니다. 표준 추론 엔진은 반복 층을 건너뛰어 전용 패치가 필요한 경우가 있고 GLM-5.4는 약 780GB 크기에 자체 라이선스라는 점, 성능 수치는 개발사 자체 측정이라는 점을 확인해야 합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1242)
+- **컴퓨터 조작 에이전트 경쟁: Gemini(Mac)·Skydive 대 Freefall·DeskDive·NOCA**: 화면을 보고 마우스·키보드로 앱을 직접 다루는 컴퓨터 조작 에이전트가 상용과 오픈소스 양쪽에서 동시에 나왔습니다. Gemini는 Mac용 기능을 12월 15일 한국 포함 4개국 개인 계정에 무료로 풀었고(현재 영어 전용), OpenAI Skydive는 유료 요금제 전용입니다. 오픈소스 대안 Freefall(MIT)·DeskDive(Rust 단일 바이너리)·NVIDIA NOCA(3계층 격리, 초기 v0.0.2)는 설치 파일 서명이 없거나 실험 단계이므로, Freefall은 사칭 사이트에 주의해 공식 릴리스만 받고 NOCA는 격리된 가상머신에서만 실행해야 합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1235)
 - **16GB VRAM에 들어가는 35B MoE: GSQ·RCO 저비트 양자화**: ISTA DASLab이 GSQ와 RCO로 Qwen4-35B-A3B를 평균 3.25비트(IQ3_XXS) GGUF로 압축해 Apache-2.0으로 공개했고, GPU 상주 용량은 14.03GB입니다. 모델 카드의 5개 벤치마크 평균은 BF16 원본의 100.2%로 오차 범위 안이며, 대형 n-gram 테이블은 SSD에서 읽습니다. 초당 토큰 속도는 영상 진행자 환경의 수치라 하드웨어에 따라 달라지고, GSQ·RCO 코드도 함께 공개됐습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1222)
 - **에이전트 전용 클라우드 샌드박스 경쟁: Daytona·E2B·Modal·Cloudflare·Vercel·AWS**: 에이전트가 만든 코드를 격리된 가상 컴퓨터에서 실행하는 샌드박스 서비스가 잇따라 규모를 공개하고 있습니다. Daytona·E2B·Modal은 연환산 매출과 기업가치를 발표했고, Cloudflare·Vercel·AWS AgentCore도 microVM 격리와 스냅샷, 대기 시간 과금 방식을 앞세워 경쟁합니다. 선택 기준은 기동 속도, 격리 수준, 스냅샷 지원, 유휴 시간 과금이며, 연환산 매출은 현재 속도를 환산한 수치이고 Daytona는 오픈소스 저장소 유지보수를 중단한 점을 확인해야 합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)
-- **코딩 에이전트를 한 화면에서 지휘하는 워크스페이스 앱: Orca·Paseo·T3 Code**: Claude Code·Codex 같은 에이전트를 직접 만들지 않고 한곳에서 여러 개 돌리는 워크스페이스 앱이 한꺼번에 주목받고 있습니다. Orca는 기존 구독을 그대로 쓰며 역할별 봇 팀과 내장 브라우저를, Paseo는 로컬 데몬을 두고 모바일·웹에서 원격 지휘하며 Paseo Hub로 GitHub·Slack 이벤트를 연결하고, T3 Code는 채팅 UI에 인라인 차트와 게스트 링크 협업을 얹었습니다. 에이전트 자체보다 여러 에이전트를 묶는 작업 환경에서 경쟁이 벌어지는 흐름입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)
-- **Claude Code 모드 생태계: 설치 전 권한 확인과 실무형 플러그인**: Claude Code의 함수 훅과 플러그인 구조 위에서 이미지 미리보기, 음성 요약, /timeline Git 스냅샷 되돌리기, 사용량 미터 같은 모드(Mods)가 빠르게 쌓이고 있습니다. better-claude와 claude-code-mods가 실무형 모드를 묶어 제공하고, awesome-claude-code-mods는 9,500개 이상의 모드를 설치 전 접근 권한 정보와 함께 색인합니다. 모드는 개인 개발자가 배포하는 경우가 많아 권한 안내를 확인한 뒤 설치하는 것이 안전합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)
 
 ## 📖 클로드 코드 최신 사용법 & 변경사항 가이드
 
@@ -44,12 +44,12 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
-| 💻 **IT · 코딩 & 개발 워크플로우** | 90개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
-| ⚡ **생산성 · 협업 & 비즈니스** | 43개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
-| 🎨 **미디어 · 디자인 & 크리에이티브** | 72개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
-| 🎮 **게임 개발 & 에셋 제작** | 16개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
-| 📚 **교육 · 학습 & 연구** | 19개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
-| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 55개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
+| 💻 **IT · 코딩 & 개발 워크플로우** | 112개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
+| ⚡ **생산성 · 협업 & 비즈니스** | 46개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
+| 🎨 **미디어 · 디자인 & 크리에이티브** | 86개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
+| 🎮 **게임 개발 & 에셋 제작** | 48개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
+| 📚 **교육 · 학습 & 연구** | 22개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
+| 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 76개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
 | 🛡️ **보안 · 역공학 & OSINT** | 14개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
 
 ## 📋 전체 목록 한눈에 보기 (Quick Browse)
@@ -57,7 +57,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 각 분야를 클릭해 펼쳐 보거나, 분야별 폴더의 `README.ko.md`에서 세부 분류별로 열람할 수 있습니다.
 
 <details>
-<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (90개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (112개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`01-coding-and-dev/README.ko.md`)](01-coding-and-dev/README.ko.md)
 
@@ -67,7 +67,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Matt Pocock Skills (Grill-me 포함)** | 현업 엔지니어 맷 포콕의 AI 코딩 스킬 모음. 인터뷰 방식으로 기획을 검증하는 Grill-me와 세션 회고(/retro) 등을 제공. | [링크](https://github.com/mattpocock/skills) |
 | **addyosmani/agent-skills** | 애디 오스마니가 정리한 프로덕트 수준 에이전트 스킬 모음 (spec, plan, build, test, review, simplify, ship 단계 지원). | [링크](https://github.com/addyosmani/agent-skills) |
 | **pstack (Lauren Tan)** | 로렌 탄이 공개한 실전 코딩 에이전트 플러그인·스킬 묶음. 단계별 구현과 검증 루프를 구조화. | [링크](https://github.com/cursor/plugins/tree/main/pstack) |
-| **Andrej Karpathy Skills** | 안드레이 카파시의 조언을 바탕으로 AI가 과도하게 코드를 부풀리거나 주변 코드를 건드리지 않게 제어하는 코딩 효율화 스킬. | [링크](https://github.com/forrestchang/andrej-karpathy-skills) |
+| **Andrej Karpathy Skills** | 안드레이 카파시가 지적한 LLM 코딩 함정을 막기 위해 제3자가 단일 CLAUDE.md로 정리한 지침 (카파시 본인의 저장소가 아니며, 저장소에 LICENSE 파일 없음). | [링크](https://github.com/multica-ai/andrej-karpathy-skills) |
 | **Ponytail** | 토큰 절약과 불필요한 코드 작성을 줄이기 위한 간결한 시니어 개발자 스타일 코딩 스킬. | [링크](https://github.com/DietrichGebert/ponytail) |
 | **unclebob/ub-mode** | '클린 코드' 저자 로버트 C. 마틴(엉클 밥)의 개발 규율과 TDD 원칙을 에이전트에 적용하는 스킬. | [링크](https://github.com/unclebob/ub-mode) |
 | **GoogleChrome/modern-web-guidance-src** | 코딩 에이전트가 오래된 폴리필 대신 최신 HTML·CSS·네이티브 브라우저 API와 Baseline 기준을 쓰도록 돕는 구글 크롬 공식 스킬·CLI. | [링크](https://github.com/GoogleChrome/modern-web-guidance-src) |
@@ -83,7 +83,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **ruflo** | Claude Code와 Codex 위에 올려 다중 에이전트 흐름을 조율하는 오케스트레이션 도구. | [링크](https://github.com/ruvnet/ruflo) |
 | **DeepSeek Harness / DSH Desktop** | 모델·도구·스킬·작업 기록을 하나로 묶어 AI 에이전트를 실행하는 플러그인형 하네스 환경. | [링크](https://github.com/deepseek-ai/deepseek-harness) |
 | **Google Research Harness²** | 에이전트 실행 환경을 스스로 실험하고 개선하는 자가 개선 하네스 연구 저장소. | [링크](https://github.com/google-research/harness2) |
-| **GSD (Get Sh*t Done)** | 스펙 기반 개발과 컨텍스트 윈도우 관리에 초점을 맞춘 AI 코딩 워크플로우 프레임워크. | [링크](https://github.com/gsd-build/get-shit-done) |
+| **GSD (Get Sh*t Done)** | 스펙 기반 개발과 컨텍스트 윈도우 관리에 초점을 맞춘 AI 코딩 워크플로우 프레임워크. (저장소는 2026-05-31 이후 보관(archived) 상태.) | [링크](https://github.com/gsd-build/get-shit-done) |
 | **Agency Agents** | 개발·기획·아키텍처 등 분야별 전문 에이전트 페르소나를 명령어나 데스크톱 앱으로 손쉽게 설치·관리하는 도구. | [링크](https://github.com/msitarzewski/agency-agents) |
 | **codex-plugin-cc** | Claude Code 세션 안에서 OpenAI Codex를 직접 호출해 코드 리뷰나 하위 작업을 위임하는 플러그인. | [링크](https://github.com/openai/codex-plugin-cc) |
 | **t3code** | 채팅 중심 UI, Visual Replies, 승인 기반 Guest Links, T3 Connect 원격 접속을 제공하며 PC의 Claude Code·Codex·Cursor 등을 웹·데스크톱·휴대폰에서 관리하는 앱 (MIT, 상표권은 별도 제한). | [링크](https://github.com/pingdotgg/t3code) |
@@ -95,7 +95,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **code-review-graph** | 저장소를 의존성 그래프로 구성해 AI가 리뷰에 꼭 필요한 파일만 읽도록 돕는 도구. | [링크](https://github.com/tirth8205/code-review-graph) |
 | **open-code-review** | 알리바바 사내 코드 리뷰 경험을 바탕으로 규칙 매칭은 결정적으로, 맥락 판단은 LLM으로 분리한 코드 리뷰 도구. | [링크](https://github.com/alibaba/open-code-review) |
 | **plannotator** | 에이전트가 세운 작업 계획과 코드 변경 사항을 브라우저에서 댓글로 검토해 한 번에 피드백을 돌려보내고, 받은편지함(Inbox)으로 여러 에이전트의 질문·검토 요청을 모아 처리하는 도구. | [링크](https://github.com/backnotprop/plannotator) |
-| **Understand-Anything** | 대규모 코드베이스를 멀티 에이전트와 Tree-sitter로 탐색해 지식 그래프와 웹 대시보드로 시각화하는 플러그인. | [링크](https://github.com/Egonex-AI/Understand-Anything) |
+| **Understand-Anything** | 대규모 코드베이스를 멀티 에이전트와 Tree-sitter로 탐색해 지식 그래프와 웹 대시보드로 시각화하는 플러그인. | [링크](https://github.com/KnowifyLab/Understand-Anything) |
 | **Graphify** | 코드·문서·PDF를 로컬 Tree-sitter 기반 지식 그래프로 매핑해 에이전트 탐색 비용을 줄여주는 CLI 및 스킬. | [링크](https://github.com/Graphify-Labs/graphify) |
 | **Archify** | 코드베이스나 시스템 설명을 분석해 아키텍처 다이어그램으로 자동 변환하는 도구. | [링크](https://github.com/tt-a1i/archify) |
 | **NVIDIA SkillEvaluator** | AI 에이전트 스킬(SKILL.md)의 스키마·보안·실제 성능 향상 효과를 다단계로 검증하는 NVIDIA 오픈소스 평가 프레임워크. | [링크](https://github.com/NVIDIA/SkillEvaluator) |
@@ -104,11 +104,11 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **vercel-labs/agent-browser** | 에이전트가 셸 명령으로 웹 브라우저를 간결하게 탐색·조작할 수 있도록 만든 CLI 도구. | [링크](https://github.com/vercel-labs/agent-browser) |
 | **browser-use** | LLM 에이전트가 웹 브라우저의 클릭·입력·스크롤 작업을 자율적으로 수행하도록 연결하는 오픈소스 프레임워크. | [링크](https://github.com/browser-use/browser-use) |
 | **Playwright** | 마이크로소프트의 크로스 브라우저 자동화 및 E2E UI 테스트 오픈소스 프레임워크. | [링크](https://github.com/microsoft/playwright) |
-| **tester-army/e2e** | 기존 코드 테스트에 자연어 단계를 섞어 작성할 수 있는 E2E 테스트 프레임워크. | [링크](https://github.com/tester-army/e2e) |
+| **tester-army/e2e** | 기존 코드 테스트에 자연어 단계를 섞어 작성할 수 있는 E2E 테스트 프레임워크. | [링크](https://github.com/e2e-inc/e2e) |
 | **Google ARTEMIS** | 자연어 지시로 안드로이드 앱 UI를 자동 조작하고 테스트하는 구글의 UI 테스트 에이전트. | [링크](https://github.com/google/artemis) |
 | **CLI-Anything** | GUI 프로그램이나 일반 소프트웨어를 CLI 명령으로 감싸 에이전트가 실행할 수 있게 해주는 스킬·도구. | [링크](https://github.com/HKUDS/CLI-Anything) |
 | **JetBrains Thinkrail** | JetBrains 인큐베이터에서 공개한 가벼운 데스크톱 AI 코딩 도구 (오픈소스 코딩 에이전트 pi 내장). | [링크](https://github.com/JetBrains/thinkrail) |
-| **Open Interpreter** | 로컬 및 오픈 모델이 터미널에서 직접 코드를 실행해 작업을 처리하도록 돕는 오픈소스 코딩 에이전트. | [링크](https://github.com/OpenInterpreter/open-interpreter) |
+| **Open Interpreter** | 로컬 및 오픈 모델이 터미널에서 직접 코드를 실행해 작업을 처리하도록 돕는 오픈소스 코딩 에이전트. | [링크](https://github.com/openinterpreter/openinterpreter) |
 | **Ghostty** | GPU 가속과 네이티브 UI를 지원하는 빠르고 가벼운 macOS·Linux용 터미널 에뮬레이터. | [링크](https://github.com/ghostty-org/ghostty) |
 | **Expo Exact** | React 없이 선언형 뷰 언어로 웹·macOS·iOS·Linux 네이티브 앱을 만드는 AI 친화적 Rust 기반 크로스플랫폼 런타임. | [링크](https://github.com/expo/exact) |
 | **drawDB** | 설치 없이 브라우저에서 바로 데이터베이스 ERD를 설계하고 SQL을 생성하는 오픈소스 편집기. | [링크](https://github.com/drawdb-io/drawdb) |
@@ -119,7 +119,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Supabase CLI** | 데이터베이스 스키마 마이그레이션, Edge Functions, 인증을 터미널에서 직접 제어하는 공식 CLI. | [링크](https://github.com/supabase/cli) |
 | **Vercel CLI** | 프론트엔드·서버리스 배포와 환경 변수를 터미널과 에이전트 루프에서 직접 관리하는 공식 CLI. | [링크](https://github.com/vercel/vercel) |
 | **GitHub CLI (gh)** | 이슈, PR, Actions 워크플로우, 릴리스를 터미널에서 에이전트와 함께 제어하는 GitHub 공식 CLI. | [링크](https://cli.github.com/) |
-| **Google MCP Toolbox (genai-toolbox)** | 구글이 제공하는 데이터베이스·클라우드 연동용 오픈소스 MCP 서버 툴박스. | [링크](https://github.com/googleapis/genai-toolbox) |
+| **Google MCP Toolbox (genai-toolbox)** | 구글이 제공하는 데이터베이스·클라우드 연동용 오픈소스 MCP 서버 툴박스. | [링크](https://github.com/googleapis/mcp-toolbox) |
 | **awesome-mcp-servers** | 전 세계 개발자들이 만든 Model Context Protocol(MCP) 서버를 분야별로 정리한 대표 큐레이션 목록. | [링크](https://github.com/punkpeye/awesome-mcp-servers) |
 | **public-apis** | 개발자와 에이전트 프로젝트에 활용할 수 있는 무료 공개 API를 카테고리별로 모아둔 대표 북마크 저장소. | [링크](https://github.com/public-apis/public-apis) |
 | **claude-quickstarts** | Claude API와 에이전트 기반 프로젝트를 빠르게 시작할 수 있도록 Anthropic이 제공하는 공식 템플릿 모음. | [링크](https://github.com/anthropics/claude-quickstarts) |
@@ -153,11 +153,33 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **claude-code-mods (hamzafer)** | 다음 단계 프롬프트 제안, 계정 사용량 표시줄, 보안 가드 등 Claude Code용 함수 훅 기반 모드와 테마 저장소 (MIT). | [링크](https://github.com/hamzafer/claude-code-mods) |
 | **awesome-claude-code-mods** | 9,500개 이상의 Claude Code 모드를 설치 전 접근 권한 정보와 함께 색인한 커뮤니티 디렉터리 (CC0-1.0). | [링크](https://github.com/karanb192/awesome-claude-code-mods) |
 | **Herdr** | Rust로 만든 경량 에이전트 네이티브 터미널 런타임·멀티플렉서로 Claude Code·Codex 등의 작업 상태(working/idle/blocked)를 추적하고 백그라운드에서 유지 (Apache-2.0). | [링크](https://github.com/herdrdev/herdr) |
+| **OpenAI Plugins** | Figma·Notion·GitHub·Slack 등 60개 이상 외부 서비스를 연결하는 OpenAI 공식 Codex 플러그인 모음 (저장소에 라이선스 파일 없음). | [링크](https://github.com/openai/plugins) |
+| **claude-code-best-practice** | Claude Code 신규 버전에 맞춰 출처가 달린 실전 요령 80여 개를 지속 갱신하는 커뮤니티 참고 저장소 (MIT). | [링크](https://github.com/shanraisshan/claude-code-best-practice) |
+| **Context7** | AI 코딩 에이전트에 최신 라이브러리 공식 문서를 실시간으로 연결해 오래된 문법 오류를 줄이는 MCP 도구 (MIT). | [링크](https://github.com/upstash/context7) |
+| **Monid** | 에이전트용 도구와 소셜 데이터 조회를 한곳에서 연결하는 오픈소스 라우터로, 저장소는 'OpenRouter for agent tools'로 소개합니다 (MIT). | [링크](https://github.com/monid-ai/monid) |
+| **Gemini Skills** | 코딩 에이전트가 최신 Gemini API 규격을 따르도록 안내하는 Google 공식 스킬 모음 (Apache-2.0). | [링크](https://github.com/google-gemini/gemini-skills) |
+| **Anthropic Claude Plugins Official** | Anthropic이 직접 관리하는 공식 Claude Code 플러그인 디렉터리 (Apache-2.0). | [링크](https://github.com/anthropics/claude-plugins-official) |
+| **gstack** | Y Combinator 대표 게리 탄이 공개한 실브라우저 QA·코드 리뷰·위험 명령 차단 에이전트 스킬 모음 (MIT). | [링크](https://github.com/garrytan/gstack) |
+| **Caveman** | 코드와 숫자는 유지하고 불필요한 설명 문장을 줄여 에이전트 토큰 사용량을 절약하는 스킬 및 로컬 프록시 (Apache-2.0). | [링크](https://github.com/JuliusBrussee/caveman) |
+| **DeepSeek 3FS** | AI 학습·추론용 고성능 분산 파일 시스템으로 이레이저 코딩과 KVCache 전용 경로를 추가한 DeepSeek 저장소 (MIT). | [링크](https://github.com/deepseek-ai/3FS) |
+| **PR-Agent** | GitHub PR에 /review 댓글로 코드 문제점과 누락된 테스트를 자동 검토하는 오픈소스 리뷰 도구로, 저장소는 qodo-ai에서 The-PR-Agent로 이전되었습니다 (MIT). | [링크](https://github.com/The-PR-Agent/pr-agent) |
+| **Elephant-Goldfish Model** | 전체 맥락을 기억하는 설계 에이전트(코끼리)와 맥락 없이 새 시각으로 검토하는 리뷰 에이전트(금붕어)를 분리한 Google 오픈소스 플러그인 (Apache-2.0). | [링크](https://github.com/google/elephant-goldfish-model) |
+| **claw-code** | 사람 개입 없이 AI 에이전트들이 Rust로 개발·유지보수하는 실험적 터미널 코딩 도구로, 저장소가 스스로 '박물관 전시물' 성격을 내세워 실무 도입은 신중해야 합니다 (MIT). | [링크](https://github.com/ultraworkers/claw-code) |
+| **FreeHand** | Microsoft Research가 공개한 초경량 에이전트 하네스로 약 200단어 프롬프트, 단일 bash 도구, 자체 관리 컨텍스트와 비용·토큰 계기판을 갖췄습니다 (MIT). | [링크](https://github.com/microsoft/FreeHand) |
+| **DSH Go** | DeepSeek Harness·Claude Code·Codex·Antigravity를 모바일과 PC에서 실행·원격 제어하는 커뮤니티 클라이언트 (AGPL-3.0, 비공식). | [링크](https://github.com/ccch1mneyyy/dsh-Go) |
+| **Freefall** | 음성과 화면 기반으로 macOS 백그라운드 실행과 Windows·Linux 프리뷰를 지원하는 OpenAI Skydive 오픈소스 대안 (MIT). | [링크](https://github.com/walidboulanouar/freefall) |
+| **DeskDive** | 21 MiB 이하 Rust 단일 바이너리로 빠른 로컬 화면 캡처와 즉시 제어권 회수를 제공하는 컴퓨터 조작 에이전트 (Apache-2.0). | [링크](https://github.com/lymvista/DeskDive) |
+| **NVIDIA NOCA** | 호스트·OpenShell 샌드박스·대상 VM 3계층 격리와 외부 결정론적 검증으로 안전성을 높인 NVIDIA 컴퓨터 조작 에이전트 (Apache-2.0). | [링크](https://github.com/NVIDIA/NOCA) |
+| **Gemini Computer Use (Mac)** | macOS 15 이상 Apple Silicon Mac에서 별도 백그라운드 가상 화면으로 앱과 파일을 조작하는 Gemini 에이전트 기능 (2026-12-15 한국 포함 4개국 개인 계정에 무료, 현재 영어 전용). | [링크](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/) |
+| **OpenAI Skydive** | ChatGPT Pro·Business 등 유료 요금제 사용자가 실제 macOS 화면 위에서 실시간 커서·음성으로 작업을 맡기는 OpenAI 데스크톱 에이전트 (유료 전용). | [링크](https://openai.com/index/meet-skydive/) |
+| **RSCode** | 기존 VS Code 설정과 확장 호환을 목표로 Rust로 재구현한 오픈소스 코드 편집기 (Apache-2.0). | [링크](https://github.com/rokartur/rscode) |
+| **Agent Theater** | Claude Code의 로컬 작업 로그를 읽어 실시간 2D 픽셀아트 무대로 시각화하는 플러그인 (PolyForm Internal Use 1.0.0, 사내 사용 한정). | [링크](https://github.com/tarqmamdouh/agent-theater) |
+| **claude-image-view** | 터미널 Claude Code 입력창에 붙여 넣은 이미지를 [Image #1] 대신 썸네일로 미리 보여 주는 모드 (MIT). | [링크](https://github.com/jarrodwatts/claude-image-view) |
 
 </details>
 
 <details>
-<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (43개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (46개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`02-productivity-and-business/README.ko.md`)](02-productivity-and-business/README.ko.md)
 
@@ -170,7 +192,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **i-have-adhd** | AI 에이전트가 긴 서론에 핵심을 묻어버리지 않고 결론부터 명확하게 답하도록 유도하는 응답 스타일 스킬. | [링크](https://github.com/ayghri/i-have-adhd) |
 | **claude-mem** | 세션이 종료되면 맥락이 사라지는 문제를 보완해 작업 내용을 요약 저장하고 다음 세션에 필요한 만큼 복원하는 도구. | [링크](https://github.com/thedotmack/claude-mem) |
 | **OpenViking** | AI 에이전트가 장기 맥락과 지식을 체계적으로 저장·조회할 수 있도록 설계된 컨텍스트 데이터베이스. | [링크](https://github.com/volcengine/OpenViking) |
-| **Hindsight** | 에이전트의 과거 작업 기록과 회고 내용을 축적해 이후 판단에 반영하는 기억 시스템. | [링크](https://github.com/vectorize-io/hindsight) |
+| **Hindsight** | 에이전트의 과거 작업 기록과 회고 내용을 축적해 이후 판단에 반영하는 기억 시스템으로, Vectorize가 Hindsight AI로 사명을 바꾸면서 저장소가 hindsightai/hindsight로 이전되었습니다 (MIT). | [링크](https://github.com/hindsightai/hindsight) |
 | **context-mode** | 코딩 에이전트의 도구 출력을 로컬 샌드박스와 SQLite FTS5에 격리해 컨텍스트 창 사용량을 줄이는 MCP 플러그인 (Elastic License 2.0, 오픈소스 라이선스 아님). | [링크](https://github.com/mksglu/context-mode) |
 | **WeKnora** | 사내 문서를 넣으면 AI 에이전트가 상호 연결된 구조화 위키로 자동 정리해 주는 텐센트 오픈소스 지식 플랫폼. | [링크](https://github.com/Tencent/WeKnora) |
 | **Semantica** | AI가 대화와 문서의 맥락을 지식 그래프로 기억하고 답변의 출처 근거까지 추적하게 하는 메모리 인프라. | [링크](https://github.com/semantica-ai) |
@@ -179,7 +201,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Firecrawl** | 웹페이지를 LLM이 읽기 좋은 마크다운과 구조화 데이터로 변환하는 에이전트 특화 크롤링·검색 도구. | [링크](https://github.com/firecrawl/firecrawl) |
 | **Scrapling** | 웹페이지 구조가 바뀌어도 원하는 요소를 스스로 다시 찾아내는 적응형 파이썬 크롤러 (MCP 연동 지원, 사용 시 사이트 약관 준수 필요). | [링크](https://github.com/D4Vinci/Scrapling) |
 | **last30days-skill** | 최근 30일간의 레딧·X·유튜브·해커뉴스 여론과 논의를 모아 한 장의 리포트로 요약해 주는 리서치 스킬. | [링크](https://github.com/mvanhorn/last30days-skill) |
-| **NotebookLM Skill (NotebookLM-PI)** | Google NotebookLM 리서치 워크플로우를 Claude Code 터미널 환경에서 연동해 활용하는 스킬. | [링크](https://github.com/PleasePrompto/notebooklm-skill) |
+| **NotebookLM Skill (NotebookLM-PI)** | Google NotebookLM 리서치 워크플로우를 Claude Code 터미널 환경에서 연동해 활용하는 스킬. (저장소는 2026-09-10 이후 보관(archived) 상태.) | [링크](https://github.com/PleasePrompto/notebooklm-skill) |
 | **marketingskills** | 전환율 최적화(CRO), 카피라이팅, SEO 등 마케터 실무용 에이전트 스킬 50여 종 모음. | [링크](https://github.com/coreyhaines31/marketingskills) |
 | **claude-seo** | Claude Code용 SEO·GEO(생성형 검색 최적화) 점검 플러그인. 기술 감사, 스키마, 보안 노출 점검까지 지원. | [링크](https://github.com/AgriciDaniel/claude-seo) |
 | **open-seo** | 웹사이트의 검색엔진 최적화 상태를 자동 점검하는 오픈소스 SEO 감사 도구. | [링크](https://github.com/open-seo) |
@@ -206,11 +228,14 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Claude Explore** | Anthropic이 엄선한 공개 아티팩트와 사내 공유 아티팩트를 둘러보고 '내 버전 만들기'로 복제해 대화로 수정할 수 있는 클로드 웹·데스크톱 베타 기능. | [링크](https://claude.ai/explore) |
 | **Knowledge Wiki (Anthropic Quickstart)** | 문서 묶음을 한 번 읽어 출처·충돌 정보를 남긴 마크다운 지식 위키로 만들어 두고 소형 모델이 읽기 전용으로 답하게 하는 Anthropic의 Managed Agents 참조 구현 노트북(MIT, 비용 절감 수치는 Anthropic 자체 벤치마크). | [링크](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) |
 | **Flectar Mail** | Electron 없이 순수 Rust 엔진으로 HTML 메일을 렌더링해 유휴 메모리 약 20MB를 목표로 한 초경량 메일 앱 (AGPL-3.0, 베타, Windows·macOS·Linux·Android·iOS). | [링크](https://github.com/flectar/mail) |
+| **anarlog** | 회의방 봇 없이 로컬 오디오를 직접 녹음·전사·요약하는 Rust 기반 오픈소스 회의 노트 앱 (MIT). | [링크](https://github.com/fastrepl/anarlog) |
+| **Yogurt** | 별도 회의 봇 없이 내 컴퓨터 안에서 회의를 녹음·받아쓰기·요약하는 무료 로컬 AI 회의록 앱 (MIT). | [링크](https://github.com/FrigadeHQ/yogurt) |
+| **Rusty Teams** | Rust로 새로 만든 비공식 Microsoft Teams 경량 클라이언트로 한국어와 코딩 에이전트 초안 연동을 지원합니다 (MIT). | [링크](https://github.com/danieldaeschle/rusty-teams) |
 
 </details>
 
 <details>
-<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (72개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (86개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`03-media-and-creative/README.ko.md`)](03-media-and-creative/README.ko.md)
 
@@ -218,7 +243,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 |---|---|---|
 | **HyperFrames** | 에이전트가 작성한 HTML/CSS/GSAP 코드를 헤드리스 크롬으로 결정론적 영상으로 렌더링하는 코드형 비디오 엔진. | [링크](https://github.com/heygen-com/hyperframes) |
 | **Remotion** | React 코드로 모션그래픽과 영상을 프로그래밍 방식으로 제작·렌더링하는 대표 오픈소스 프레임워크. | [링크](https://www.remotion.dev/showcase) |
-| **OpenMontage** | 참고 릴스 분석부터 기획·편집까지 다중 에이전트 파이프라인으로 영상을 자동 제작하는 오픈소스 도구. | [링크](https://github.com/calesthio/OpenMontage) |
+| **OpenMontage** | 참고 릴스 분석부터 기획·편집까지 다중 에이전트 파이프라인으로 영상을 자동 제작하는 오픈소스 도구. | [링크](https://github.com/OpenMontageInc/OpenMontage) |
 | **MoneyPrinterTurbo** | 주제 한 줄만 입력하면 대본, 음성, 자막, 배경음악까지 결합된 숏폼 영상을 자동 생성하는 오픈소스 도구. | [링크](https://github.com/harry0703/MoneyPrinterTurbo) |
 | **video-use** | 타임스탬프 자막을 분석해 코딩 에이전트가 영상 컷 편집 목록을 작성하고 편집하게 돕는 도구. | [링크](https://github.com/browser-use/video-use) |
 | **claude-video** | 영상 파일에서 프레임 이미지와 자막을 추출해 Claude가 시각적으로 분석할 수 있게 돕는 도구. | [링크](https://github.com/bradautomates/claude-video) |
@@ -234,7 +259,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Voicebox** | 목소리 클로닝부터 음성 받아쓰기까지 지원하는 오픈소스 AI 보이스 스튜디오. | [링크](https://github.com/jamiepine/voicebox) |
 | **VoiceStudio** | 외부 서버 없이 로컬에서 음성을 생성하고 녹음·잘라내기·편집까지 지원하는 오픈소스 보이스 도구. | [링크](https://github.com/debpalash/VoiceStudio) |
 | **Chatterbox (Chatterbox-nano)** | 일반 노트북에서도 가볍게 구동할 수 있는 Resemble AI의 오픈소스 음성합성(TTS) 모델. | [링크](https://github.com/resemble-ai/chatterbox) |
-| **ACE-Step** | 허깅페이스와 깃허브에 공개된 오픈소스 AI 음악·작곡 생성 모델. | [링크](https://github.com/ace-step/ACE-Step) |
+| **ACE-Step** | 허깅페이스와 깃허브에 공개된 오픈소스 AI 음악·작곡 생성 모델. | [링크](https://github.com/ACE-Music/ACE-Step) |
 | **Suno** | 가사와 스타일 프롬프트만으로 보컬 포함 완성곡을 생성하는 대표 AI 작곡 서비스. | [링크](https://suno.com/) |
 | **Deepgram Nova-3 / ElevenLabs / Cartesia Sonic** | 초저지연 받아쓰기(Deepgram Nova-3), 한국어 자연어 합성(ElevenLabs v3), 실시간 음성(Cartesia Sonic) 등 상용 음성 API. | [링크](https://deepgram.com/) |
 | **ComfyUI** | 생성형 AI 모델과 연산을 노드(Node) 그래프로 연결해 이미지·비디오·3D·오디오 워크플로를 구축하는 대표 오픈소스 GUI 엔진. | [링크](https://github.com/Comfy-Org/ComfyUI) |
@@ -288,11 +313,25 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **FreeVideo** | Video DeltaNet과 int8 최적화로 RTX 30 시리즈 이상 8GB VRAM·16GB RAM PC에서 MiniMax H3 영상·이미지를 로컬 생성하게 해 주는 앱 (Apache-2.0). | [링크](https://github.com/FlashML-org/FreeVideo) |
 | **ACE Music v1 Flash** | 프롬프트와 가사로 곡 전체를 내 컴퓨터에서 재생보다 빠르게 스트리밍 생성하는 로컬 추론용 오픈웨이트 음악 모델 (Apache-2.0, macOS·Windows·Linux). | [링크](https://github.com/ACE-Music/ACE-Music-V1-Flash) |
 | **Vidu S3** | Shengshu Technology의 실시간 1080p 인터랙티브 아바타(Avatar)·영상 편집(Editing) 오픈소스 모델과 추론 코드 (Vidu S3 커뮤니티 모델 라이선스, 체크포인트는 별도 다운로드). | [링크](https://github.com/shengshu-ai/Vidu-S3) |
+| **Cinetic** | 코딩 에이전트가 대본·타이밍·모션·음악 컷편집을 거쳐 수정 가능한 코드로 제품 소개 영상을 만드는 스킬 (MIT). | [링크](https://github.com/Leonxlnx/cinetic) |
+| **Claude Animated Shorts** | Three.js와 Remotion으로 3D 배경 속 2D 캐릭터 애니메이션 쇼츠를 만드는 Claude 스킬 (MIT). | [링크](https://github.com/mromidev/claude-animated-shorts) |
+| **Popost** | 10개 이상 SNS 링크의 영상·카드뉴스 구도를 분석해 편집 가능한 HTML 캔버스 코드로 리메이크하는 에이전트 도구 (자체 Popost License). | [링크](https://github.com/PopostAI/popost) |
+| **MiniMax-H3 (Comfy-Org)** | ComfyUI 로컬 워크플로에서 MiniMax H3를 실행할 수 있도록 Comfy-Org가 패키징한 모델 배포 저장소 (라이선스는 모델 카드 확인). | [링크](https://huggingface.co/Comfy-Org/MiniMax-H3) |
+| **MiniMax-H3-GGUF (Unsloth)** | 12GB급 소비자용 GPU에서도 메모리 오프로딩으로 MiniMax H3를 시험 실행할 수 있게 변환한 Unsloth GGUF 양자화 모델. | [링크](https://huggingface.co/unsloth/MiniMax-H3-GGUF) |
+| **Google DeepMind Lyria 4** | 곡 구조를 먼저 설계하고 48kHz 최대 5분 완곡 생성·구간 재작성·스템 교체·장르 전환을 지원하는 Google DeepMind 음악 생성 모델. | [링크](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) |
+| **Meta Muse Realtime Voice** | 70개 이상 언어(한국어 집중 검증 포함)와 200개 이상 음성을 지원하고 대화 중 백그라운드 에이전트에 작업을 위임하는 Meta 실시간 음성 모델. | [링크](https://research.meta.ai/blog/muse-realtime-voice) |
+| **Claude Quick Write & Voice Mode** | 데스크톱 앱 커서 위치에 음성으로 바로 입력하는 Quick Write, 한국어 포함 최대 50개 언어 음성 모드, 모바일 실시간 통역 베타를 묶은 Claude 음성 기능. | [링크](https://claude.com/resources/articles/talk-instead-of-type) |
+| **ACE-Step 1.5** | Mac·AMD·Intel·CUDA 로컬 PC에서 게임 배경음과 음악을 무료로 생성하는 오픈소스 음악 모델 (MIT). | [링크](https://github.com/ACE-Music/ACE-Step-1.5) |
+| **librosa** | 오디오 파일의 박자·템포·음향 특징을 수치로 추출해 영상 컷 편집 타이밍을 맞추는 데 쓰는 Python 오디오 분석 라이브러리 (ISC). | [링크](https://github.com/librosa/librosa) |
+| **MCP for Blender** | LLM이 Blender를 직접 제어해 모델링·재질·조명·카메라 애니메이션을 만들게 연결하는 커뮤니티 MCP로, 옛 이름 blender-mcp에서 바뀌었습니다 (비공식, GPL-3.0). | [링크](https://github.com/ahujasid/mcp-for-blender) |
+| **Google GNM** | 상업 이용이 가능한 Apache-2.0 오픈소스 3D 파라메트릭 인체 모델(GNM Head·Body 프리뷰)과 단안 표정 추론 스택 (Generative aNthropometric Model). | [링크](https://github.com/google/GNM) |
+| **React Three Rapier** | React Three Fiber 3D 장면에 충돌·중력·마찰 등 실제 물리 시뮬레이션을 적용하는 Rapier 엔진 래퍼 (MIT). | [링크](https://github.com/pmndrs/react-three-rapier) |
+| **MengTo Skills** | 디자이너 MengTo가 공개한 앱·게임·웹 VFX·UI용 에이전트 스킬 모음 (MIT). | [링크](https://github.com/MengTo/Skills) |
 
 </details>
 
 <details>
-<summary><strong>🎮 게임 개발 & 에셋 제작 (16개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎮 게임 개발 & 에셋 제작 (48개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`04-game-dev/README.ko.md`)](04-game-dev/README.ko.md)
 
@@ -314,11 +353,43 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **OpenGame** | Claude Code, Codex, Cursor 등 22종 로컬 AI 코딩 에이전트에 웹 게임 템플릿, 자동 플레이테스트, 예고편 렌더링 MCP 도구를 연결하는 오픈소스 게임 스튜디오 (Apache-2.0, 0.0.1 초기 단계). | [링크](https://github.com/nexu-io/opengame) |
 | **plinkfx** | 303종 게임 효과음(각 4개 변형, LUFS 음량 정규화)을 코드 파라미터로 정의하고 3.1kB 웹 플레이어·WAV/OGG CLI·30ms 중복 방지를 제공하는 오픈소스(소리 CC0 1.0, 코드 MIT). | [링크](https://github.com/maximilianfeix/plinkfx) |
 | **pixelcore** | 이미지·영상 생성 AI 없이 WebGL2 엔진과 코드만으로 조명·그림자가 계산된 픽셀 아트, 루프 애니메이션, 플레이 가능한 HTML 게임을 만드는 에이전트 스킬 (MIT). | [링크](https://github.com/xikhar/pixelcore) |
+| **Unity MCP** | AI 에이전트가 Unity Editor의 에셋·씬·스크립트·VFX 파티클을 직접 제어하게 연결하는 오픈소스 MCP 브리지 (MIT). | [링크](https://github.com/CoplayDev/unity-mcp) |
+| **Godot AI** | Godot 4.7 이상 에디터와 AI 코딩 에이전트를 연결해 씬·HUD·코드를 제어하는 무료 MCP 서버·애드온 (MIT). | [링크](https://github.com/hi-godot/godot-ai) |
+| **Unity Agent Plugin & Skills** | Unity Technologies가 공식 제공하는 코딩 에이전트용 Unity 워크플로 스킬과 에디터 제어 플러그인 (Unity Companion License, Unity 의존 프로젝트용). | [링크](https://github.com/Unity-Technologies/skills) |
+| **blender-skills** | 블록아웃부터 리깅·애니메이션·엔진 내보내기까지 94개 전문 Blender 워크플로 스킬을 제공하는 MCP 기반 모음 (MIT). | [링크](https://github.com/arjun988/blender-skills) |
+| **threejs-skills** | Three.js 최신 API 기준으로 셰이더·포스트프로세싱·성능 코드를 정확히 작성하도록 돕는 13개 에이전트 스킬 모음 (MIT). | [링크](https://github.com/CloudAI-X/threejs-skills) |
+| **threejs-game-skills** | 브라우저 3D 게임의 게임플레이·그래픽·UI·QA를 단계별로 제작하는 Three.js 에이전트 스킬 모음 (MIT). | [링크](https://github.com/majidmanzarpour/threejs-game-skills) |
+| **claude-gamedev-kit** | 자연어 한 문장으로 게임 사양 작성·설계·빌드 사이클을 분업 처리하는 Claude Code 게임 개발 킷 (MIT). | [링크](https://github.com/dudwns0921/claude-gamedev-kit) |
+| **GameFactory-3A** | 기획부터 이미지·3D·모션·오디오·코드까지 UE5·Unity·Godot·Three.js 연동을 지원하는 3A 게임 생성 프레임워크 (Apache-2.0). | [링크](https://github.com/OpenDCAI/GameFactory-3A) |
+| **video-to-game** | 10~15초 게임 플레이 영상을 분석해 fal.ai 에셋과 Three.js 코드로 플레이 가능한 웹 게임으로 바꾸는 스킬 (MIT, fal 유료 키 필요). | [링크](https://github.com/lovisdotio/video-to-game) |
+| **Just Add Z** | 사진 1장에서 3D 캐릭터 생성·리깅·Mixamo 동작 적용·스킬 이펙트를 Claude 채팅으로 처리하는 워크스페이스 (MIT). | [링크](https://github.com/lurkar/just-add-z) |
+| **raea** | Rust와 Bevy 기반으로 React/TypeScript 코드를 로컬 GPU에서 3D 게임·영상으로 렌더링하는 엔진 (FSL-1.1, 이후 Apache-2.0 전환). | [링크](https://github.com/shinyobjectz/raea) |
+| **Motion2MixamoRig** | 일반 영상 속 사람의 움직임을 추출해 Adobe Mixamo 리깅 3D 캐릭터에 리타게팅하는 오픈소스 파이프라인 (Apache-2.0). | [링크](https://github.com/MaxLiu22/Motion2MixamoRig) |
+| **2dimg2motion** | 정적 2D 캐릭터 이미지를 스타일이 일관된 투명 배경 애니메이션 시퀀스와 스프라이트 시트로 바꾸는 에이전트 스킬 (MIT). | [링크](https://github.com/WU-HAOTIAN34/2dimg2motion) |
+| **PixelOE** | 대비 인식 윤곽 보강(Contrast-Aware Outline Expansion) 방식으로 일러스트를 디테일이 살아 있는 도트풍 이미지로 변환하는 오픈소스 (Apache-2.0). | [링크](https://github.com/KohakuBlueleaf/PixelOE) |
+| **pixel-asset-gen** | AI 모델이나 API 키 없이 순수 Python 수학 알고리즘으로 캐릭터·적·지형·이펙트 도트 스프라이트와 Godot 애니메이션을 일괄 생성하는 도구 (MIT). | [링크](https://github.com/MozeeB/pixel-asset-gen) |
+| **texel-studio** | 디퓨전 대신 AI 에이전트가 붓 도구로 한 칸씩 직접 칠하고 스스로 검수하며 로컬 Ollama 연동을 지원하는 픽셀 아트 스튜디오 (자체 Texel Studio License). | [링크](https://github.com/EYamanS/texel-studio) |
+| **aseprite-mcp (diivi)** | Claude Code 등 AI 에이전트가 Aseprite API를 Lua 스크립트로 제어해 캔버스·레이어·애니메이션을 편집하는 MCP 서버 (MIT). | [링크](https://github.com/diivi/aseprite-mcp) |
+| **aseprite-mcp (MalloyTheDev)** | 165개 도구로 Aseprite를 헤드리스 제어하고 프레임 비교·팔레트 준수·루프 검증까지 수행하는 MCP 서버 (MIT). | [링크](https://github.com/MalloyTheDev/aseprite-mcp) |
+| **Pixelorama** | 레이어·애니메이션 타임라인·어니언 스키닝·타일맵·3D 레이어를 지원하는 무료 오픈소스 도트 편집기 (MIT). | [링크](https://github.com/Orama-Interactive/Pixelorama) |
+| **nb3-pixel-character-craft** | CC0 2-Bone IK 8방향 등각·4방향 탑다운·횡스크롤 마네킹과 격자 추출기로 픽셀 캐릭터 시트를 만드는 에이전트 스킬 (코드와 에셋 이중 라이선스). | [링크](https://github.com/cayden970207/nb3-pixel-character-craft) |
+| **SpriteCast** | 3D 마네킹 86종 동작과 CC0 이펙트 253종을 바탕으로 정확한 카메라 각도의 8방향 도트 스프라이트를 뽑는 Claude Code 플러그인 (MIT). | [링크](https://github.com/Sunghwan0112/spritecast) |
+| **Picxel** | Codex 세션의 이미지 도구와 로컬 격자 알고리즘으로 참고 그림을 32·64·128px 투명 PNG 도트 에셋으로 변환하는 스킬 (GPL-3.0). | [링크](https://github.com/See-Sol-Lab/Picxel) |
+| **pixel-cat** | 네트워크 호출 없이 로컬에서 이미지·GIF·영상·스프라이트 시트를 픽셀 아트로 변환하는 오프라인 에이전트 도구 (MIT). | [링크](https://github.com/pyros-projects/pixel-cat) |
+| **gorest-2d-animation-spritesheet-generator** | 12·16프레임 스프라이트 시트를 배경 위에 올려 걷기 장면을 실시간으로 미리 보고 Codex로 편집하는 로컬 워크스페이스 (코드 MIT). | [링크](https://github.com/NO6KIKO/gorest-2d-animation-spritesheet-generator) |
+| **MonoPix** | 흐릿한 AI 픽셀 그림을 설치 없이 브라우저(mono-pix.com)에서 정확한 픽셀 격자로 보정하는 무료 오픈소스 (MIT). | [링크](https://github.com/handsupmin/mono-pix) |
+| **Eteru ThreeJS VFX** | 브라우저에서 4,800여 종 이상 절차적 3D VFX를 미리 보고 로컬 MCP 24개 도구로 편집해 5대 엔진용 아틀라스·3D 모듈로 내보내는 도구 (Apache-2.0). | [링크](https://github.com/SunneV/Eteru-ThreeJS-VFX) |
+| **TsubuNova** | API 키나 무거운 엔진 없이 오프라인 브라우저에서 파티클·셰이더를 조합해 Unreal·Unity·Godot·PNG 시트로 내보내는 3D VFX 에디터 (MIT). | [링크](https://github.com/HarukiExplorer/TsubuNova) |
+| **UE-VFX-Skill** | 참고 영상이나 시안을 바탕으로 Unreal Engine 5 나이아가라(Niagara) 이펙트를 설계·수정하는 Claude Code·Codex 스킬 (MIT, 문서는 중국어 중심). | [링크](https://github.com/DaxingVFX/UE-VFX-Skill) |
+| **three.quarks** | 웹 에디터(quarks.art)와 WebGL/WebGPU 배치 렌더러를 지원하는 Three.js용 범용 파티클·VFX 엔진 (MIT). | [링크](https://github.com/Alchemist0823/three.quarks) |
+| **GODOT-VFX-LIBRARY** | Godot 4 액션 게임용 파티클 35종 이상, 셰이더 17종 이상, 화면 흔들림·프리즈 프레임 매니저를 담은 라이브러리 (MIT). | [링크](https://github.com/haowg/GODOT-VFX-LIBRARY) |
+| **PixelForge AI** | 244종 pixelfx 절차적 도트 VFX와 로컬 MCP 브러시, Unity·Godot 4·Phaser·Aseprite 내보내기를 결합한 스튜디오 (AGPL-3.0). | [링크](https://github.com/Suturobery/pixelforge-ai) |
+| **VFXKit Lite** | Godot 4 전용 검기·타격·번개 3종 스킬 이펙트를 모던·툰·PSX 3가지 화풍으로 제공하는 무료 샘플 이펙트 팩 (itch.io). | [링크](https://guardianhatch.itch.io/vfxkit-lite) |
 
 </details>
 
 <details>
-<summary><strong>📚 교육 · 학습 & 연구 (19개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>📚 교육 · 학습 & 연구 (22개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`05-education-and-research/README.ko.md`)](05-education-and-research/README.ko.md)
 
@@ -343,11 +414,14 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Anthropic Formal Math** | Anthropic이 Claude가 작성한 수학·계산이론 예비 논문과 Lean 4 형식 검증 코드를 공개하는 연구 저장소(Apache-2.0). | [링크](https://github.com/anthropics/formal-math) |
 | **asd-ste100-skill** | 항공우주 간이 기술 영어 표준(ASD-STE100) 규칙으로 모호하고 장황한 영문 기술 문서·에이전트 지시문을 정보 손실 없이 재작성하는 Claude Code 스킬 (MIT). | [링크](https://github.com/danyuchn/asd-ste100-skill) |
 | **Game-Anything** | 배우고 싶은 개념을 인터랙티브 브라우저 게임으로 생성하고 자동 품질 검증(ga verify)까지 수행하는 HKUDS의 에이전트 스킬·하네스 (MIT). | [링크](https://github.com/HKUDS/Game-Anything) |
+| **OpenAI Math Repository** | OpenAI가 공개한 수학 연구 논문과 증명 시도 아카이브 (Apache-2.0). | [링크](https://github.com/openai/math) |
+| **Rattle** | Anthropic이 공개한 Rust 유사 의존 타입 언어·AnTT 증명 보조기·x86-64 형식 모델 연구 프리뷰 (Apache-2.0, README에 유지보수 중단·보안 미감사 명시, 실무 사용 금지). | [링크](https://github.com/anthropics/rattle) |
+| **lm_understand-logs** | MIT CSAIL의 Weight-Space Programming 연구('LLMs can natively read & write neural network weights') 전체 실험 로그와 재현 코드 저장소 (데이터·코드 등 3종 라이선스 혼합, 로그는 CC BY 4.0). | [링크](https://github.com/RikiyaT/lm_understand-logs) |
 
 </details>
 
 <details>
-<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (55개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🖥️ 로컬 AI · 모델 서빙 & 인프라 (76개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`06-local-ai-and-infra/README.ko.md`)](06-local-ai-and-infra/README.ko.md)
 
@@ -368,7 +442,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Docling (IBM)** | 표 구조와 스캔 문서 인식 정확도가 뛰어난 IBM 오픈소스 문서 파싱 라이브러리. | [링크](https://github.com/docling-project/docling) |
 | **PaddleOCR (PaddleOCR-VL)** | 스캔본, 표, 순서도, 사진 속 숫자 인식에 강점을 가진 오픈소스 다국어 OCR 엔진. | [링크](https://github.com/PaddlePaddle/PaddleOCR) |
 | **MinerU 2.5** | 복잡한 학술 논문과 PDF 문서를 수식·표 포함 마크다운으로 깔끔하게 추출하는 오픈소스 문서 OCR 도구. | [링크](https://github.com/opendatalab/MinerU) |
-| **NVIDIA OpenShell** | AI 에이전트의 파일·프로세스·네트워크 접근과 자격 증명을 정책 기반으로 격리하는 NVIDIA 오픈소스 샌드박스. | [링크](https://github.com/NVIDIA/OpenShell) |
+| **NVIDIA OpenShell** | AI 에이전트의 파일·프로세스·네트워크 접근과 자격 증명을 정책 기반으로 격리하는 NVIDIA 오픈소스 샌드박스. | [링크](https://github.com/ai-openshell/openshell) |
 | **CubeSandbox** | AI 에이전트가 실행하는 코드를 안전하게 격리하는 텐센트 클라우드 기반 초경량 샌드박스. | [링크](https://github.com/TencentCloud/CubeSandbox) |
 | **Flue** | 에이전트 실행 환경을 가볍게 격리해 안전한 자동화 작업을 지원하는 오픈소스 샌드박스. | [링크](https://github.com/withastro/flue) |
 | **Omarchy v4.0** | Basecamp(Omacom 재단)가 개발자 환경에 맞춰 구성한 Arch 기반 리눅스 배포판. | [링크](https://github.com/omacom/omarchy) |
@@ -408,6 +482,27 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **MFlashKV** | GPU·NPU 가속기 커널이 CPU를 거치지 않고 NVMe SSD의 4 KiB KV 캐시 블록을 직접 읽고 쓰게 하는 MiniMax의 오픈소스 엔진 (MIT, 쓰기 예제는 SSD 내용을 덮어쓰므로 전용 SSD에서만 실행). | [링크](https://github.com/MiniMax-AI/MFlashKV) |
 | **MiniMax M4** | 총 2.74T 파라미터(토큰당 활성 66B), 100만 토큰 컨텍스트의 멀티모달 MoE 오픈웨이트 모델. 기술 보고서는 공개되었으나 가중치는 아직 미공개('곧 공개' 예고)이며, 희소 어텐션 MSA2와 MFlashKV SSD 오프로딩을 결합. | [링크](https://github.com/MiniMax-AI/MiniMax-M4) |
 | **Locally Uncensored** | 로컬 LLM 채팅, 이미지·영상 생성, 코딩 에이전트를 하나의 데스크톱 앱에 통합한 오픈소스 로컬 AI 스튜디오 (AGPL-3.0, Windows·Linux, Docker 불필요). | [링크](https://github.com/PurpleDoubleD/locally-uncensored) |
+| **Gemini Helium** | Google DeepMind가 2026-12-18 정식 출시한 고효율 모델로 1M 컨텍스트, API 입력 $1.50·출력 $7.50(100만 토큰당)이며 xhigh 설정에서는 출력 토큰이 많아집니다. | [링크](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |
+| **OpenAI GPT-6.3 Astra** | 2026-12-11 출시된 OpenAI 플래그십 멀티모달·추론 모델로 네이티브 오디오·비디오와 24시간 지속 추론을 지원하며 API는 100만 토큰당 $8/$40입니다. | [링크](https://openai.com/index/introducing-gpt-6-3-astra/) |
+| **Gemini Decision 2** | 긴 텍스트 생성을 생략하고 판정 확률·신뢰도 점수만 반환해 대량 문서 판정을 빠르게 처리하는 Gemini 전용 모델 (출력 토큰 $0). | [링크](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) |
+| **Thinking Machines Inkling 2 Mini** | Thinking Machines Lab이 Apache-2.0으로 공개한 26.4B(활성 3.4B~5.4B) 루프드 트랜스포머 로컬 멀티모달 모델. | [링크](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **Sabi Noema 1.5** | Qwen3.8-27B에 LoopRes(R=2)를 적용한 Apache-2.0 코딩·에이전트 모델 (16GB GGUF 제공, 전용 루프 추론 패치 필요). | [링크](https://huggingface.co/sabicap/sabi-noema-1.5) |
+| **Z.ai GLM-5.4** | 78개 층 중 중간 28개 층을 2회 반복해 106층 깊이를 구현한 754B(활성 약 32B) 멀티모달 MoE 오픈웨이트 모델 (자체 라이선스). | [링크](https://huggingface.co/zai-org/GLM-5.4) |
+| **Mistral NemoChonk Nano 95B-A7B Preview** | NVIDIA와 공동 학습한 1M 컨텍스트 멀티모달 MoE 프리뷰 모델군의 Nano(95B, 활성 7B)로 단일 GPU 구동을 겨냥하며 Flash(422B)도 함께 소개됐습니다 (Mistral 5 Ecosystem Open-Weight License). | [링크](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **Tencent Hy4.1 Flash** | 220B(활성 약 12B) 1M 컨텍스트 멀티모달 MoE 모델로 OSWorld 2.1 74.9%를 기록했습니다 (Tencent Hy License). | [링크](https://huggingface.co/tencent/Hy4.1-flash) |
+| **Muse Glimmer 1.5 30B** | Meta Superintelligence Labs가 Apache-2.0으로 공개한 30B Dense 멀티모달·1M 컨텍스트 로컬 에이전트·코딩 모델. | [링크](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| **muse-inference** | Meta가 Muse 모델군(Glimmer 1.5 등)을 Apple Silicon·NVIDIA CUDA·AMD ROCm에서 바로 실행하도록 함께 공개한 Apache-2.0 로컬 추론 런타임. | [링크](https://github.com/meta-models/muse-inference) |
+| **Qwen4-35B-A3B Multilingual-Fix LoRA** | 별도 학습 없이 최종 출력층에 Ridge 회귀 기반 언어 감지기 37개를 적용해 Qwen4-35B-A3B의 한자·외국어 혼입을 줄이는 17.67MiB 커뮤니티 LoRA (Apache-2.0). | [링크](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) |
+| **Splash** | Apple Silicon(M3 이상, macOS 26.4 이상) 전용으로 커스텀 Metal 커널·DFlash 2 추측 디코딩·SSD 메모리 스트리밍을 결합한 로컬 추론 엔진 (Apache-2.0). | [링크](https://github.com/incoai/splash) |
+| **MemT-1.0** | 트랜스포머 층 옆에 고정 크기 Native Memory Block과 MoS(Mixture-of-Storage)를 붙여 대화 길이와 무관한 기억 상태를 유지하는 공식 코드 (PolyForm Noncommercial 1.0.0, 비상업 한정). | [링크](https://github.com/MemTensor/MemT-1.0) |
+| **MemT-1.0-Nano** | Qwen3.6 백본 기반 MemT-1.0 소형 모델 가중치 (약 70GB, Apache-2.0). | [링크](https://huggingface.co/MemTensor/MemT-1.0-Nano) |
+| **MemT-1.0-Flash** | DeepSeek-V4-Flash 백본 기반 MemT-1.0 중형 모델 가중치 (MIT). | [링크](https://huggingface.co/MemTensor/MemT-1.0-Flash) |
+| **MemT-1.0-Pro** | NVIDIA와 협업해 Nemotron 3 Ultra 백본으로 제작한 MemT-1.0 대형 모델 가중치 (자체 라이선스). | [링크](https://huggingface.co/MemTensor/MemT-1.0-Pro) |
+| **Cloudflare Sandbox SDK** | Cloudflare Workers와 Durable Objects 위에서 Firecracker microVM 기반 격리 코드 실행 환경을 띄우는 공식 SDK (Apache-2.0). | [링크](https://github.com/cloudflare/sandbox-sdk) |
+| **Argus** | 30일 리소스 이력과 파일 점유 추적을 지원하는 Rust·GPUI 기반 Windows 작업 관리자 (AGPL-3.0). | [링크](https://github.com/Ray-lea/Argus) |
+| **Arke** | Rust와 GPUI로 만든 고속 Windows 파일 탐색기 (Linux 베타 지원, AGPL-3.0). | [링크](https://github.com/Koimsurai/Arke) |
+| **TailRemote** | 0.5MB 네이티브 호스트로 Tailscale·LAN 환경에서 브라우저 원격 데스크톱을 제공하는 도구 (AGPL-3.0). | [링크](https://github.com/LewisOrton/tailremote) |
+| **iDroid** | 루팅이나 에뮬레이션 없이 안드로이드 일반 앱에서 iOS 등을 네이티브 실행하는 실험 프로젝트 (GPL-3.0, 실험 단계). | [링크](https://github.com/tiann/iDroid) |
 
 </details>
 

@@ -6,14 +6,14 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=06-local-ai-and-infra) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A06-local-ai-and-infra)
 
-**55 tools** listed · Last updated: `2026-12-26` · ⭐ GitHub stars as of `2026-12-26`
+**76 tools** listed · Last updated: `2026-12-26` · ⭐ GitHub stars as of `2026-12-26`
 
 ## Subcategories
 
-- [Local LLM Inference & Fine-Tuning Engines](#local-llm-inference-fine-tuning-engines) (31)
-- [LLM Gateways & Ultra-Light Edge Models](#llm-gateways-ultra-light-edge-models) (5)
+- [Local LLM Inference & Fine-Tuning Engines](#local-llm-inference-fine-tuning-engines) (44)
+- [LLM Gateways & Ultra-Light Edge Models](#llm-gateways-ultra-light-edge-models) (8)
 - [Document Parsing & OCR](#document-parsing-ocr) (4)
-- [Agent Sandboxes & OS Utilities](#agent-sandboxes-os-utilities) (15)
+- [Agent Sandboxes & OS Utilities](#agent-sandboxes-os-utilities) (20)
 
 ## Local LLM Inference & Fine-Tuning Engines
 
@@ -50,16 +50,32 @@
 | **MFlashKV** | MiniMax's open-source engine that lets GPU/NPU accelerator kernels read and write 4 KiB KV-cache blocks on NVMe SSDs directly, bypassing the CPU (MIT; the write example overwrites SSD contents, so use a dedicated SSD). ([Deep Dive (KR)](https://godstale.mycafe24.com/minimax-mflashkv-ssd-kv-cache-offloading-guide/)) | `Tool/CLI` | 3.5k | [github.com/MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) |
 | **MiniMax M4** | Open-weight multimodal MoE model (2.74T total, 66B active parameters, 1M-token context) combining MSA2 sparse attention with MFlashKV SSD offloading. The technical report is out, but the weights are not released yet (announced as coming soon). ([Deep Dive (KR)](https://godstale.mycafe24.com/minimax-mflashkv-ssd-kv-cache-offloading-guide/)) | `Model` | 1.4k | [github.com/MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) |
 | **Locally Uncensored** | Open-source local AI studio that puts chat, image and video generation, and a coding agent in one desktop app (AGPL-3.0; Windows and Linux; no Docker needed). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-dec-3rd-week-2026-agent-tools-local-engines/)) | `App` | 10.4k | [github.com/PurpleDoubleD/locally-uncens...](https://github.com/PurpleDoubleD/locally-uncensored) |
+| **Thinking Machines Inkling 2 Mini** | Looped-transformer local multimodal model of 26.4B parameters (3.4B-5.4B active) released by Thinking Machines Lab under Apache-2.0. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1242)) | `Model` | - | [huggingface.co/thinkingmachines/Inkling...](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **Sabi Noema 1.5** | Apache-2.0 coding and agent model that applies LoopRes (R=2) to Qwen3.8-27B (16 GB GGUF provided; needs a dedicated loop-inference patch). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1242)) | `Model` | - | [huggingface.co/sabicap/sabi-noema-1.5](https://huggingface.co/sabicap/sabi-noema-1.5) |
+| **Z.ai GLM-5.4** | 754B-parameter (about 32B active) multimodal MoE open-weight model that repeats 28 of its 78 middle layers twice for an effective 106-layer depth (custom license). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1242)) | `Model` | - | [huggingface.co/zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) |
+| **Mistral NemoChonk Nano 95B-A7B Preview** | Nano (95B, 7B active) of a 1M-context multimodal MoE preview family trained with NVIDIA, aimed at single-GPU use; a larger Flash (422B) model was announced alongside (Mistral 5 Ecosystem Open-Weight License). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1242)) | `Model` | - | [huggingface.co/mistralai/NemoChonk-Nano...](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **Tencent Hy4.1 Flash** | 220B-parameter (about 12B active) 1M-context multimodal MoE model that scored 74.9% on OSWorld 2.1 (Tencent Hy License). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1242)) | `Model` | - | [huggingface.co/tencent/Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash) |
+| **Muse Glimmer 1.5 30B** | 30B dense multimodal model with 1M context for local agent and coding use, released by Meta Superintelligence Labs under Apache-2.0. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1245)) | `Model` | - | [huggingface.co/meta-models/Muse-Glimmer...](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| **muse-inference** | Apache-2.0 local inference runtime released by Meta to run the Muse model family (Glimmer 1.5 and others) on Apple Silicon, NVIDIA CUDA, and AMD ROCm. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1245)) | `Tool/CLI` | 759 | [github.com/meta-models/muse-inference](https://github.com/meta-models/muse-inference) |
+| **Qwen4-35B-A3B Multilingual-Fix LoRA** | 17.67 MiB community LoRA that applies 37 ridge-regression language detectors to the final output layer, with no extra training, to cut stray Chinese and foreign characters in Qwen4-35B-A3B (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1244)) | `Model` | - | [huggingface.co/LPFchan/Qwen4-35B-A3B-Mu...](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) |
+| **Splash** | Local inference engine for Apple Silicon (M3 or newer, macOS 26.4+) that combines custom Metal kernels, DFlash 2 speculative decoding, and SSD memory streaming (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1244)) | `Tool/CLI` | 5k | [github.com/incoai/splash](https://github.com/incoai/splash) |
+| **MemT-1.0** | Official code that attaches a fixed-size Native Memory Block and Mixture-of-Storage (MoS) beside transformer layers to keep a memory state independent of conversation length (PolyForm Noncommercial 1.0.0, non-commercial only). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1246)) | `Framework/Harness` | 681 | [github.com/MemTensor/MemT-1.0](https://github.com/MemTensor/MemT-1.0) |
+| **MemT-1.0-Nano** | MemT-1.0 small-model weights built on a Qwen3.6 backbone (about 70 GB, Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1246)) | `Model` | - | [huggingface.co/MemTensor/MemT-1.0-Nano](https://huggingface.co/MemTensor/MemT-1.0-Nano) |
+| **MemT-1.0-Flash** | MemT-1.0 mid-size model weights built on a DeepSeek-V4-Flash backbone (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1246)) | `Model` | - | [huggingface.co/MemTensor/MemT-1.0-Flash](https://huggingface.co/MemTensor/MemT-1.0-Flash) |
+| **MemT-1.0-Pro** | MemT-1.0 large-model weights built with NVIDIA on a Nemotron 3 Ultra backbone (custom license). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1246)) | `Model` | - | [huggingface.co/MemTensor/MemT-1.0-Pro](https://huggingface.co/MemTensor/MemT-1.0-Pro) |
 
 ## LLM Gateways & Ultra-Light Edge Models
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **OmniRoute** | MIT-licensed open-source LLM gateway routing hundreds of models behind a single unified API endpoint. | `Tool/CLI` | 96.5k | [github.com/cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) |
+| **OmniRoute** | MIT-licensed open-source LLM gateway routing hundreds of models behind a single unified API endpoint. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1226)) | `Tool/CLI` | 96.5k | [github.com/cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) |
 | **freellmapi** | Community directory cataloging 34 free-tier LLM providers and 600+ endpoints for personal experimentation. | `Resource/Guide` | 69.1k | [github.com/tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) |
 | **Cactus Compute (Needle & Mirage)** | Ultra-light edge AI suite featuring a 14MB tool-calling model (Needle) and a 22MB single-pass vision/OCR model (Mirage). | `Model` | 15.6k | [github.com/cactus-compute/cactus](https://github.com/cactus-compute/cactus) |
 | **Magpie (yetone/magpie)** | Open-source local gateway pooling multiple AI coding subscriptions (Claude, ChatGPT, Copilot, etc.) with automatic quota fallback. | `Tool/CLI` | 52.4k | [github.com/yetone/magpie](https://github.com/yetone/magpie) |
 | **SubQ Savant** | Ultra-long-context AI model capable of reading and reasoning over up to 4 million tokens in a single pass. | `Model` | - | [subq.ai/introducing-subq-savant](https://subq.ai/introducing-subq-savant) |
+| **Gemini Helium** | Efficient Google DeepMind model released 2026-12-18 with a 1M context and API pricing of $1.50 input / $7.50 output per million tokens; the xhigh setting produces many output tokens. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1241)) | `Model` | - | [blog.google/innovation-and-ai/models-an...](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |
+| **OpenAI GPT-6.3 Astra** | OpenAI flagship multimodal reasoning model released 2026-12-11 with native audio and video and 24-hour sustained reasoning; API pricing is $8 / $40 per million tokens. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1243)) | `Model` | - | [openai.com/index/introducing-gpt-6-3-astra](https://openai.com/index/introducing-gpt-6-3-astra/) |
+| **Gemini Decision 2** | Gemini model that skips long text generation and returns only decision probabilities and confidence scores for fast bulk document judgments (output tokens $0). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1241)) | `Model` | - | [blog.google/innovation-and-ai/models-an...](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) |
 
 ## Document Parsing & OCR
 
@@ -74,7 +90,7 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **NVIDIA OpenShell** | Open-source policy-based sandbox from NVIDIA isolating agent file, process, network, and credential access. | `Tool/CLI` | 22.8k | [github.com/NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) |
+| **NVIDIA OpenShell** | Open-source policy-based sandbox from NVIDIA isolating agent file, process, network, and credential access. | `Tool/CLI` | 22.8k | [github.com/ai-openshell/openshell](https://github.com/ai-openshell/openshell) |
 | **CubeSandbox** | Ultra-lightweight sandbox from Tencent Cloud for safely isolating AI agent code execution. | `Tool/CLI` | 13.7k | [github.com/TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) |
 | **Flue** | Lightweight open-source sandbox environment for safe automated agent execution. | `Tool/CLI` | 8.8k | [github.com/withastro/flue](https://github.com/withastro/flue) |
 | **Omarchy v4.0** | Developer-focused Arch Linux distribution maintained by Basecamp's Omacom foundation. | `App` | 49.1k | [github.com/omacom/omarchy](https://github.com/omacom/omarchy) |
@@ -89,6 +105,11 @@
 | **Cloudflare Containers & Sandbox SDK** | Cloudflare sandboxes that run agent code in isolated Linux containers (active-CPU billing that excludes idle wait time, and secret injection at the network layer). ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)) | `Tool/CLI` | - | [developers.cloudflare.com/containers](https://developers.cloudflare.com/containers/) |
 | **Vercel Sandbox** | Vercel's sandbox service that runs code in isolation on Firecracker microVMs (Seoul region supported). ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)) | `Tool/CLI` | - | [vercel.com/docs/vercel-sandbox](https://vercel.com/docs/vercel-sandbox) |
 | **Amazon Bedrock AgentCore** | AWS managed agent runtime with Firecracker microVM isolation, snapshot restore, scale-to-zero when idle, and an MCP gateway. ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)) | `Framework/Harness` | - | [aws.amazon.com/bedrock/agentcore](https://aws.amazon.com/bedrock/agentcore/) |
+| **Cloudflare Sandbox SDK** | Official SDK that starts isolated, Firecracker microVM-based code-execution environments on Cloudflare Workers and Durable Objects (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1230)) | `Library` | 1.2k | [github.com/cloudflare/sandbox-sdk](https://github.com/cloudflare/sandbox-sdk) |
+| **Argus** | Rust and GPUI-based Windows task manager with 30-day resource history and file-lock tracking (AGPL-3.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1237)) | `App` | 37.7k | [github.com/Ray-lea/Argus](https://github.com/Ray-lea/Argus) |
+| **Arke** | Fast Windows file explorer built with Rust and GPUI (Linux beta available, AGPL-3.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1238)) | `App` | 27.3k | [github.com/Koimsurai/Arke](https://github.com/Koimsurai/Arke) |
+| **TailRemote** | Tool that offers browser-based remote desktop over Tailscale or LAN through a 0.5 MB native host (AGPL-3.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1238)) | `Tool/CLI` | 16.9k | [github.com/LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) |
+| **iDroid** | Experimental project that runs iOS and other software natively from a regular Android app, without rooting or emulation (GPL-3.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1238)) | `Tool/CLI` | 21.2k | [github.com/tiann/iDroid](https://github.com/tiann/iDroid) |
 
 ---
 

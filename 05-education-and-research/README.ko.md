@@ -6,13 +6,13 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=05-education-and-research) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A05-education-and-research)
 
-총 **19개** 항목 수록 · 최종 업데이트: `2026-12-26` · ⭐ GitHub 스타 기준일: `2026-12-26`
+총 **22개** 항목 수록 · 최종 업데이트: `2026-12-26` · ⭐ GitHub 스타 기준일: `2026-12-26`
 
 ## 세부 분류 목차
 
 - [오픈 커리큘럼 & 학습 프로젝트](#오픈-커리큘럼-학습-프로젝트) (6)
 - [AI 튜터 · 교실 & 학습 보조 스킬](#ai-튜터-교실-학습-보조-스킬) (4)
-- [학술 논문 & 과학 연구 파이프라인](#학술-논문-과학-연구-파이프라인) (7)
+- [학술 논문 & 과학 연구 파이프라인](#학술-논문-과학-연구-파이프라인) (10)
 - [프롬프트 참고 자료](#프롬프트-참고-자료) (2)
 
 ## 오픈 커리큘럼 & 학습 프로젝트
@@ -46,6 +46,9 @@
 | **MedGemma 2** | Gemma 4 기반으로 EHR 도구 호출(SQL/FHIR)과 근거 인용을 지원하는 구글의 오픈웨이트 의료 AI 모델(26B MoE 및 엣지용 E4B). ([심층 가이드](https://godstale.mycafe24.com/ai-news-dec-2nd-pqc-cryptography-formal-papers-medgemma2-flux31-juice1/)) | `Model` | - | [blog.google/innovation-and-ai/technolog...](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) |
 | **CellGemma** | 5억 6,400만 개 이상 세포 상태를 학습해 약물·유전자 편집에 대한 세포 반응을 예측하는 Google DeepMind의 오픈 생물학 파운데이션 모델. ([심층 가이드](https://godstale.mycafe24.com/ai-news-dec-2nd-pqc-cryptography-formal-papers-medgemma2-flux31-juice1/)) | `Model` | - | [blog.google/innovation-and-ai/models-an...](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) |
 | **Anthropic Formal Math** | Anthropic이 Claude가 작성한 수학·계산이론 예비 논문과 Lean 4 형식 검증 코드를 공개하는 연구 저장소(Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `Resource/Guide` | 2.6k | [github.com/anthropics/formal-math](https://github.com/anthropics/formal-math) |
+| **OpenAI Math Repository** | OpenAI가 공개한 수학 연구 논문과 증명 시도 아카이브 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/?p=1243)) | `Resource/Guide` | 22.1k | [github.com/openai/math](https://github.com/openai/math) |
+| **Rattle** | Anthropic이 공개한 Rust 유사 의존 타입 언어·AnTT 증명 보조기·x86-64 형식 모델 연구 프리뷰 (Apache-2.0, README에 유지보수 중단·보안 미감사 명시, 실무 사용 금지). ([심층 가이드](https://godstale.mycafe24.com/?p=1235)) | `Tool/CLI` | 33.3k | [github.com/anthropics/rattle](https://github.com/anthropics/rattle) |
+| **lm_understand-logs** | MIT CSAIL의 Weight-Space Programming 연구('LLMs can natively read & write neural network weights') 전체 실험 로그와 재현 코드 저장소 (데이터·코드 등 3종 라이선스 혼합, 로그는 CC BY 4.0). ([심층 가이드](https://godstale.mycafe24.com/?p=1249)) | `Resource/Guide` | 1.4k | [github.com/RikiyaT/lm_understand-logs](https://github.com/RikiyaT/lm_understand-logs) |
 
 ## 프롬프트 참고 자료
 

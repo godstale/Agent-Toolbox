@@ -6,14 +6,14 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=06-local-ai-and-infra) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A06-local-ai-and-infra)
 
-총 **55개** 항목 수록 · 최종 업데이트: `2026-12-26` · ⭐ GitHub 스타 기준일: `2026-12-26`
+총 **76개** 항목 수록 · 최종 업데이트: `2026-12-26` · ⭐ GitHub 스타 기준일: `2026-12-26`
 
 ## 세부 분류 목차
 
-- [로컬 LLM 추론 & 파인튜닝 엔진](#로컬-llm-추론-파인튜닝-엔진) (31)
-- [LLM 게이트웨이 & 초경량 모델](#llm-게이트웨이-초경량-모델) (5)
+- [로컬 LLM 추론 & 파인튜닝 엔진](#로컬-llm-추론-파인튜닝-엔진) (44)
+- [LLM 게이트웨이 & 초경량 모델](#llm-게이트웨이-초경량-모델) (8)
 - [문서 파싱 & OCR](#문서-파싱-ocr) (4)
-- [에이전트 샌드박스 & OS 유틸리티](#에이전트-샌드박스-os-유틸리티) (15)
+- [에이전트 샌드박스 & OS 유틸리티](#에이전트-샌드박스-os-유틸리티) (20)
 
 ## 로컬 LLM 추론 & 파인튜닝 엔진
 
@@ -50,16 +50,32 @@
 | **MFlashKV** | GPU·NPU 가속기 커널이 CPU를 거치지 않고 NVMe SSD의 4 KiB KV 캐시 블록을 직접 읽고 쓰게 하는 MiniMax의 오픈소스 엔진 (MIT, 쓰기 예제는 SSD 내용을 덮어쓰므로 전용 SSD에서만 실행). ([심층 가이드](https://godstale.mycafe24.com/minimax-mflashkv-ssd-kv-cache-offloading-guide/)) | `Tool/CLI` | 3.5k | [github.com/MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) |
 | **MiniMax M4** | 총 2.74T 파라미터(토큰당 활성 66B), 100만 토큰 컨텍스트의 멀티모달 MoE 오픈웨이트 모델. 기술 보고서는 공개되었으나 가중치는 아직 미공개('곧 공개' 예고)이며, 희소 어텐션 MSA2와 MFlashKV SSD 오프로딩을 결합. ([심층 가이드](https://godstale.mycafe24.com/minimax-mflashkv-ssd-kv-cache-offloading-guide/)) | `Model` | 1.4k | [github.com/MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) |
 | **Locally Uncensored** | 로컬 LLM 채팅, 이미지·영상 생성, 코딩 에이전트를 하나의 데스크톱 앱에 통합한 오픈소스 로컬 AI 스튜디오 (AGPL-3.0, Windows·Linux, Docker 불필요). ([심층 가이드](https://godstale.mycafe24.com/github-trending-dec-3rd-week-2026-agent-tools-local-engines/)) | `App` | 10.4k | [github.com/PurpleDoubleD/locally-uncens...](https://github.com/PurpleDoubleD/locally-uncensored) |
+| **Thinking Machines Inkling 2 Mini** | Thinking Machines Lab이 Apache-2.0으로 공개한 26.4B(활성 3.4B~5.4B) 루프드 트랜스포머 로컬 멀티모달 모델. ([심층 가이드](https://godstale.mycafe24.com/?p=1242)) | `Model` | - | [huggingface.co/thinkingmachines/Inkling...](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **Sabi Noema 1.5** | Qwen3.8-27B에 LoopRes(R=2)를 적용한 Apache-2.0 코딩·에이전트 모델 (16GB GGUF 제공, 전용 루프 추론 패치 필요). ([심층 가이드](https://godstale.mycafe24.com/?p=1242)) | `Model` | - | [huggingface.co/sabicap/sabi-noema-1.5](https://huggingface.co/sabicap/sabi-noema-1.5) |
+| **Z.ai GLM-5.4** | 78개 층 중 중간 28개 층을 2회 반복해 106층 깊이를 구현한 754B(활성 약 32B) 멀티모달 MoE 오픈웨이트 모델 (자체 라이선스). ([심층 가이드](https://godstale.mycafe24.com/?p=1242)) | `Model` | - | [huggingface.co/zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) |
+| **Mistral NemoChonk Nano 95B-A7B Preview** | NVIDIA와 공동 학습한 1M 컨텍스트 멀티모달 MoE 프리뷰 모델군의 Nano(95B, 활성 7B)로 단일 GPU 구동을 겨냥하며 Flash(422B)도 함께 소개됐습니다 (Mistral 5 Ecosystem Open-Weight License). ([심층 가이드](https://godstale.mycafe24.com/?p=1242)) | `Model` | - | [huggingface.co/mistralai/NemoChonk-Nano...](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **Tencent Hy4.1 Flash** | 220B(활성 약 12B) 1M 컨텍스트 멀티모달 MoE 모델로 OSWorld 2.1 74.9%를 기록했습니다 (Tencent Hy License). ([심층 가이드](https://godstale.mycafe24.com/?p=1242)) | `Model` | - | [huggingface.co/tencent/Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash) |
+| **Muse Glimmer 1.5 30B** | Meta Superintelligence Labs가 Apache-2.0으로 공개한 30B Dense 멀티모달·1M 컨텍스트 로컬 에이전트·코딩 모델. ([심층 가이드](https://godstale.mycafe24.com/?p=1245)) | `Model` | - | [huggingface.co/meta-models/Muse-Glimmer...](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| **muse-inference** | Meta가 Muse 모델군(Glimmer 1.5 등)을 Apple Silicon·NVIDIA CUDA·AMD ROCm에서 바로 실행하도록 함께 공개한 Apache-2.0 로컬 추론 런타임. ([심층 가이드](https://godstale.mycafe24.com/?p=1245)) | `Tool/CLI` | 759 | [github.com/meta-models/muse-inference](https://github.com/meta-models/muse-inference) |
+| **Qwen4-35B-A3B Multilingual-Fix LoRA** | 별도 학습 없이 최종 출력층에 Ridge 회귀 기반 언어 감지기 37개를 적용해 Qwen4-35B-A3B의 한자·외국어 혼입을 줄이는 17.67MiB 커뮤니티 LoRA (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/?p=1244)) | `Model` | - | [huggingface.co/LPFchan/Qwen4-35B-A3B-Mu...](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) |
+| **Splash** | Apple Silicon(M3 이상, macOS 26.4 이상) 전용으로 커스텀 Metal 커널·DFlash 2 추측 디코딩·SSD 메모리 스트리밍을 결합한 로컬 추론 엔진 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/?p=1244)) | `Tool/CLI` | 5k | [github.com/incoai/splash](https://github.com/incoai/splash) |
+| **MemT-1.0** | 트랜스포머 층 옆에 고정 크기 Native Memory Block과 MoS(Mixture-of-Storage)를 붙여 대화 길이와 무관한 기억 상태를 유지하는 공식 코드 (PolyForm Noncommercial 1.0.0, 비상업 한정). ([심층 가이드](https://godstale.mycafe24.com/?p=1246)) | `Framework/Harness` | 681 | [github.com/MemTensor/MemT-1.0](https://github.com/MemTensor/MemT-1.0) |
+| **MemT-1.0-Nano** | Qwen3.6 백본 기반 MemT-1.0 소형 모델 가중치 (약 70GB, Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/?p=1246)) | `Model` | - | [huggingface.co/MemTensor/MemT-1.0-Nano](https://huggingface.co/MemTensor/MemT-1.0-Nano) |
+| **MemT-1.0-Flash** | DeepSeek-V4-Flash 백본 기반 MemT-1.0 중형 모델 가중치 (MIT). ([심층 가이드](https://godstale.mycafe24.com/?p=1246)) | `Model` | - | [huggingface.co/MemTensor/MemT-1.0-Flash](https://huggingface.co/MemTensor/MemT-1.0-Flash) |
+| **MemT-1.0-Pro** | NVIDIA와 협업해 Nemotron 3 Ultra 백본으로 제작한 MemT-1.0 대형 모델 가중치 (자체 라이선스). ([심층 가이드](https://godstale.mycafe24.com/?p=1246)) | `Model` | - | [huggingface.co/MemTensor/MemT-1.0-Pro](https://huggingface.co/MemTensor/MemT-1.0-Pro) |
 
 ## LLM 게이트웨이 & 초경량 모델
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **OmniRoute** | 수백 개의 LLM 모델을 하나의 통합 API 엔드포인트로 라우팅하는 MIT 라이선스 오픈소스 게이트웨이. | `Tool/CLI` | 96.5k | [github.com/cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) |
+| **OmniRoute** | 수백 개의 LLM 모델을 하나의 통합 API 엔드포인트로 라우팅하는 MIT 라이선스 오픈소스 게이트웨이. ([심층 가이드](https://godstale.mycafe24.com/?p=1226)) | `Tool/CLI` | 96.5k | [github.com/cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) |
 | **freellmapi** | 무료 티어를 제공하는 34개 제공사와 600여 개 모델 엔드포인트를 개인 실험용으로 정리한 저장소. | `Resource/Guide` | 69.1k | [github.com/tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) |
 | **Cactus Compute (Needle & Mirage)** | 스마트폰·웨어러블·브라우저에서 도는 14MB 도구호출 모델(Needle)과 22MB 비전·OCR 모델(Mirage) 초경량 에지 AI 스위트. | `Model` | 15.6k | [github.com/cactus-compute/cactus](https://github.com/cactus-compute/cactus) |
 | **Magpie (yetone/magpie)** | Claude, ChatGPT, Copilot 등 여러 AI 코딩 구독을 로컬 게이트웨이 하나로 묶어 한도 소진 시 자동 전환·이어쓰기를 지원하는 도구. | `Tool/CLI` | 52.4k | [github.com/yetone/magpie](https://github.com/yetone/magpie) |
 | **SubQ Savant** | 최대 400만 토큰의 초장문 컨텍스트를 한 번에 읽고 처리하는 장문 특화 AI 모델. | `Model` | - | [subq.ai/introducing-subq-savant](https://subq.ai/introducing-subq-savant) |
+| **Gemini Helium** | Google DeepMind가 2026-12-18 정식 출시한 고효율 모델로 1M 컨텍스트, API 입력 $1.50·출력 $7.50(100만 토큰당)이며 xhigh 설정에서는 출력 토큰이 많아집니다. ([심층 가이드](https://godstale.mycafe24.com/?p=1241)) | `Model` | - | [blog.google/innovation-and-ai/models-an...](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |
+| **OpenAI GPT-6.3 Astra** | 2026-12-11 출시된 OpenAI 플래그십 멀티모달·추론 모델로 네이티브 오디오·비디오와 24시간 지속 추론을 지원하며 API는 100만 토큰당 $8/$40입니다. ([심층 가이드](https://godstale.mycafe24.com/?p=1243)) | `Model` | - | [openai.com/index/introducing-gpt-6-3-astra](https://openai.com/index/introducing-gpt-6-3-astra/) |
+| **Gemini Decision 2** | 긴 텍스트 생성을 생략하고 판정 확률·신뢰도 점수만 반환해 대량 문서 판정을 빠르게 처리하는 Gemini 전용 모델 (출력 토큰 $0). ([심층 가이드](https://godstale.mycafe24.com/?p=1241)) | `Model` | - | [blog.google/innovation-and-ai/models-an...](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) |
 
 ## 문서 파싱 & OCR
 
@@ -74,7 +90,7 @@
 
 | 이름 (Name) | 설명 (Description) | 유형 | ⭐ 스타 | 바로가기 (URL) |
 |---|---|---|---:|---|
-| **NVIDIA OpenShell** | AI 에이전트의 파일·프로세스·네트워크 접근과 자격 증명을 정책 기반으로 격리하는 NVIDIA 오픈소스 샌드박스. | `Tool/CLI` | 22.8k | [github.com/NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) |
+| **NVIDIA OpenShell** | AI 에이전트의 파일·프로세스·네트워크 접근과 자격 증명을 정책 기반으로 격리하는 NVIDIA 오픈소스 샌드박스. | `Tool/CLI` | 22.8k | [github.com/ai-openshell/openshell](https://github.com/ai-openshell/openshell) |
 | **CubeSandbox** | AI 에이전트가 실행하는 코드를 안전하게 격리하는 텐센트 클라우드 기반 초경량 샌드박스. | `Tool/CLI` | 13.7k | [github.com/TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) |
 | **Flue** | 에이전트 실행 환경을 가볍게 격리해 안전한 자동화 작업을 지원하는 오픈소스 샌드박스. | `Tool/CLI` | 8.8k | [github.com/withastro/flue](https://github.com/withastro/flue) |
 | **Omarchy v4.0** | Basecamp(Omacom 재단)가 개발자 환경에 맞춰 구성한 Arch 기반 리눅스 배포판. | `App` | 49.1k | [github.com/omacom/omarchy](https://github.com/omacom/omarchy) |
@@ -89,6 +105,11 @@
 | **Cloudflare Containers & Sandbox SDK** | 격리된 Linux 컨테이너에서 에이전트 코드를 실행하는 Cloudflare의 샌드박스 (대기 시간의 CPU 비용을 제외하는 활성 CPU 과금, 네트워크 단계 시크릿 주입 지원). ([심층 가이드](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)) | `Tool/CLI` | - | [developers.cloudflare.com/containers](https://developers.cloudflare.com/containers/) |
 | **Vercel Sandbox** | Firecracker microVM 기반으로 코드를 격리 실행하는 Vercel의 샌드박스 서비스 (서울 리전 지원). ([심층 가이드](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)) | `Tool/CLI` | - | [vercel.com/docs/vercel-sandbox](https://vercel.com/docs/vercel-sandbox) |
 | **Amazon Bedrock AgentCore** | Firecracker microVM 격리, 스냅샷 복원, 유휴 시 0 스케일링, MCP 게이트웨이를 제공하는 AWS 관리형 에이전트 런타임. ([심층 가이드](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)) | `Framework/Harness` | - | [aws.amazon.com/bedrock/agentcore](https://aws.amazon.com/bedrock/agentcore/) |
+| **Cloudflare Sandbox SDK** | Cloudflare Workers와 Durable Objects 위에서 Firecracker microVM 기반 격리 코드 실행 환경을 띄우는 공식 SDK (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/?p=1230)) | `Library` | 1.2k | [github.com/cloudflare/sandbox-sdk](https://github.com/cloudflare/sandbox-sdk) |
+| **Argus** | 30일 리소스 이력과 파일 점유 추적을 지원하는 Rust·GPUI 기반 Windows 작업 관리자 (AGPL-3.0). ([심층 가이드](https://godstale.mycafe24.com/?p=1237)) | `App` | 37.7k | [github.com/Ray-lea/Argus](https://github.com/Ray-lea/Argus) |
+| **Arke** | Rust와 GPUI로 만든 고속 Windows 파일 탐색기 (Linux 베타 지원, AGPL-3.0). ([심층 가이드](https://godstale.mycafe24.com/?p=1238)) | `App` | 27.3k | [github.com/Koimsurai/Arke](https://github.com/Koimsurai/Arke) |
+| **TailRemote** | 0.5MB 네이티브 호스트로 Tailscale·LAN 환경에서 브라우저 원격 데스크톱을 제공하는 도구 (AGPL-3.0). ([심층 가이드](https://godstale.mycafe24.com/?p=1238)) | `Tool/CLI` | 16.9k | [github.com/LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) |
+| **iDroid** | 루팅이나 에뮬레이션 없이 안드로이드 일반 앱에서 iOS 등을 네이티브 실행하는 실험 프로젝트 (GPL-3.0, 실험 단계). ([심층 가이드](https://godstale.mycafe24.com/?p=1238)) | `Tool/CLI` | 21.2k | [github.com/tiann/iDroid](https://github.com/tiann/iDroid) |
 
 ---
 

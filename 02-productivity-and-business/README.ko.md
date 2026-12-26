@@ -6,16 +6,16 @@
 
 [🏠 메인으로 돌아가기](../README.ko.md) · [🔍 웹에서 실시간 검색하기](https://godstale.github.io/Agent-Toolbox/?lang=ko&cat=02-productivity-and-business) · [📂 GitHub 내 검색](https://github.com/godstale/Agent-Toolbox/search?q=path%3A02-productivity-and-business)
 
-총 **43개** 항목 수록 · 최종 업데이트: `2026-12-26` · ⭐ GitHub 스타 기준일: `2026-12-26`
+총 **46개** 항목 수록 · 최종 업데이트: `2026-12-26` · ⭐ GitHub 스타 기준일: `2026-12-26`
 
 ## 세부 분류 목차
 
-- [문서 · 오피스 & 개인 생산성](#문서-오피스-개인-생산성) (10)
+- [문서 · 오피스 & 개인 생산성](#문서-오피스-개인-생산성) (12)
 - [에이전트 메모리 · 위키 & 컨텍스트](#에이전트-메모리-위키-컨텍스트) (9)
 - [웹 수집 · 리서치 & 자동화](#웹-수집-리서치-자동화) (5)
 - [마케팅 · SEO · 직무별 비즈니스](#마케팅-seo-직무별-비즈니스) (4)
 - [금융 · 가계부 & 데이터 분석](#금융-가계부-데이터-분석) (6)
-- [협업 · 일상 & 스마트홈](#협업-일상-스마트홈) (9)
+- [협업 · 일상 & 스마트홈](#협업-일상-스마트홈) (10)
 
 ## 문서 · 오피스 & 개인 생산성
 
@@ -31,6 +31,8 @@
 | **AFFiNE** | 문서 정리와 화이트보드를 하나로 통합하고 로컬 우선 저장·MCP 문서 연동을 지원하는 오픈소스 지식 관리 앱(코어 MIT, 서버 일부 별도 라이선스). ([심층 가이드](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `App` | 83.3k | [github.com/toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) |
 | **Claude Explore** | Anthropic이 엄선한 공개 아티팩트와 사내 공유 아티팩트를 둘러보고 '내 버전 만들기'로 복제해 대화로 수정할 수 있는 클로드 웹·데스크톱 베타 기능. ([심층 가이드](https://godstale.mycafe24.com/claude-explore-artifacts-remix-feature-guide/)) | `App` | - | [claude.ai/explore](https://claude.ai/explore) |
 | **Flectar Mail** | Electron 없이 순수 Rust 엔진으로 HTML 메일을 렌더링해 유휴 메모리 약 20MB를 목표로 한 초경량 메일 앱 (AGPL-3.0, 베타, Windows·macOS·Linux·Android·iOS). ([심층 가이드](https://godstale.mycafe24.com/github-trending-dec-3rd-week-2026-agent-tools-local-engines/)) | `App` | 5.5k | [github.com/flectar/mail](https://github.com/flectar/mail) |
+| **anarlog** | 회의방 봇 없이 로컬 오디오를 직접 녹음·전사·요약하는 Rust 기반 오픈소스 회의 노트 앱 (MIT). ([심층 가이드](https://godstale.mycafe24.com/?p=1237)) | `App` | 14.5k | [github.com/fastrepl/anarlog](https://github.com/fastrepl/anarlog) |
+| **Yogurt** | 별도 회의 봇 없이 내 컴퓨터 안에서 회의를 녹음·받아쓰기·요약하는 무료 로컬 AI 회의록 앱 (MIT). ([심층 가이드](https://godstale.mycafe24.com/?p=1239)) | `App` | 5.4k | [github.com/FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) |
 
 ## 에이전트 메모리 · 위키 & 컨텍스트
 
@@ -38,7 +40,7 @@
 |---|---|---|---:|---|
 | **claude-mem** | 세션이 종료되면 맥락이 사라지는 문제를 보완해 작업 내용을 요약 저장하고 다음 세션에 필요한 만큼 복원하는 도구. ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 124.2k | [github.com/thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) |
 | **OpenViking** | AI 에이전트가 장기 맥락과 지식을 체계적으로 저장·조회할 수 있도록 설계된 컨텍스트 데이터베이스. ([심층 가이드](https://godstale.mycafe24.com/?p=848)) | `Framework/Harness` | 44.1k | [github.com/volcengine/OpenViking](https://github.com/volcengine/OpenViking) |
-| **Hindsight** | 에이전트의 과거 작업 기록과 회고 내용을 축적해 이후 판단에 반영하는 기억 시스템. | `Framework/Harness` | 76.5k | [github.com/vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) |
+| **Hindsight** | 에이전트의 과거 작업 기록과 회고 내용을 축적해 이후 판단에 반영하는 기억 시스템으로, Vectorize가 Hindsight AI로 사명을 바꾸면서 저장소가 hindsightai/hindsight로 이전되었습니다 (MIT). ([심층 가이드](https://godstale.mycafe24.com/?p=1232)) | `Framework/Harness` | 76.5k | [github.com/hindsightai/hindsight](https://github.com/hindsightai/hindsight) |
 | **context-mode** | 코딩 에이전트의 도구 출력을 로컬 샌드박스와 SQLite FTS5에 격리해 컨텍스트 창 사용량을 줄이는 MCP 플러그인 (Elastic License 2.0, 오픈소스 라이선스 아님). ([심층 가이드](https://godstale.mycafe24.com/?p=1212)) | `Tool/CLI` | 44.5k | [github.com/mksglu/context-mode](https://github.com/mksglu/context-mode) |
 | **WeKnora** | 사내 문서를 넣으면 AI 에이전트가 상호 연결된 구조화 위키로 자동 정리해 주는 텐센트 오픈소스 지식 플랫폼. | `App` | 40k | [github.com/Tencent/WeKnora](https://github.com/Tencent/WeKnora) |
 | **Semantica** | AI가 대화와 문서의 맥락을 지식 그래프로 기억하고 답변의 출처 근거까지 추적하게 하는 메모리 인프라. | `Framework/Harness` | - | [github.com/semantica-ai](https://github.com/semantica-ai) |
@@ -54,7 +56,7 @@
 | **Firecrawl** | 웹페이지를 LLM이 읽기 좋은 마크다운과 구조화 데이터로 변환하는 에이전트 특화 크롤링·검색 도구. | `Tool/CLI` | 224.1k | [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) |
 | **Scrapling** | 웹페이지 구조가 바뀌어도 원하는 요소를 스스로 다시 찾아내는 적응형 파이썬 크롤러 (MCP 연동 지원, 사용 시 사이트 약관 준수 필요). ([심층 가이드](https://godstale.mycafe24.com/?p=1155)) | `Library` | 110.6k | [github.com/D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) |
 | **last30days-skill** | 최근 30일간의 레딧·X·유튜브·해커뉴스 여론과 논의를 모아 한 장의 리포트로 요약해 주는 리서치 스킬. | `Skill` | 87.7k | [github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
-| **NotebookLM Skill (NotebookLM-PI)** | Google NotebookLM 리서치 워크플로우를 Claude Code 터미널 환경에서 연동해 활용하는 스킬. | `Skill` | 7.8k | [github.com/PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) |
+| **NotebookLM Skill (NotebookLM-PI)** | Google NotebookLM 리서치 워크플로우를 Claude Code 터미널 환경에서 연동해 활용하는 스킬. (저장소는 2026-09-10 이후 보관(archived) 상태.) | `Skill` | 7.8k | [github.com/PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) |
 
 ## 마케팅 · SEO · 직무별 비즈니스
 
@@ -85,10 +87,11 @@
 | **Macro Workspace** | 메일, 채팅, 문서, 할 일, 에이전트를 한 작업공간에 모으고 공유 AI 메모리로 연결하는 협업 앱. ([심층 가이드](https://godstale.mycafe24.com/?p=1153)) | `App` | - | [github.com/macro-org](https://github.com/macro-org) |
 | **ha-mcp (Home Assistant MCP)** | 스마트홈 플랫폼 Home Assistant를 Claude·ChatGPT에 연결해 자연어로 기기 제어와 자동화를 구성하는 MCP 서버. | `MCP` | 8.6k | [github.com/homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) |
 | **AIRI** | 실시간 음성 대화와 Minecraft 플레이까지 지원하는 셀프호스팅 오픈소스 AI 컴패니언. | `App` | 52.6k | [github.com/moeru-ai/airi](https://github.com/moeru-ai/airi) |
-| **WorldMonitor** | 65개 이상의 실시간 글로벌 API 데이터를 3D 지구본 위에 시각화하는 오픈소스 대시보드 (AGPL). | `App` | 96.2k | [github.com/koala73/worldmonitor](https://github.com/koala73/worldmonitor) |
+| **WorldMonitor** | 65개 이상의 실시간 글로벌 API 데이터를 3D 지구본 위에 시각화하는 오픈소스 대시보드 (AGPL). ([심층 가이드](https://godstale.mycafe24.com/?p=1232)) | `App` | 96.2k | [github.com/koala73/worldmonitor](https://github.com/koala73/worldmonitor) |
 | **God's Eye View** | 실제 항공·선박·위성·교통 데이터를 3D 지구본에 올려 브라우저에서 관측하는 시각화 도구. | `App` | 70.2k | [github.com/bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) |
 | **AI Job Search** | Claude Code와 LaTeX 기반으로 채용 공고 평가, 맞춤형 이력서·커버레터 작성, 면접 준비를 자동화하는 로컬 구직 프레임워크 (MIT). ([심층 가이드](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Tool/CLI` | 77.1k | [github.com/ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) |
 | **LangBot** | Discord·Slack·LINE·Telegram·WeChat 등 메신저에 AI 에이전트와 워크플로·지식베이스·플러그인을 연결하는 오픈소스 봇 플랫폼 (Apache-2.0). ([심층 가이드](https://godstale.mycafe24.com/ai-cybersecurity-perplexity-attack-decepticon-github-trending-dec-2nd/)) | `Framework/Harness` | 27.2k | [github.com/langbot-app/LangBot](https://github.com/langbot-app/LangBot) |
+| **Rusty Teams** | Rust로 새로 만든 비공식 Microsoft Teams 경량 클라이언트로 한국어와 코딩 에이전트 초안 연동을 지원합니다 (MIT). ([심층 가이드](https://godstale.mycafe24.com/?p=1237)) | `App` | 3.9k | [github.com/danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) |
 
 ---
 

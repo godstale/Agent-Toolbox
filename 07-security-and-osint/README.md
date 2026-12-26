@@ -37,7 +37,7 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **Sherlock** | Open-source OSINT tool that checks username availability across 400+ websites. | `Tool/CLI` | 124.3k | [github.com/sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) |
+| **Sherlock** | Open-source OSINT tool that checks username availability across 400+ websites. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1239)) | `Tool/CLI` | 124.3k | [github.com/sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) |
 | **Holehe** | OSINT security-check CLI verifying which online services an email address is registered on. | `Tool/CLI` | 16.1k | [github.com/megadose/holehe](https://github.com/megadose/holehe) |
 | **authentik** | Self-hosted open-source identity provider supporting SSO, OAuth2, SAML, and LDAP. | `App` | 26.8k | [github.com/goauthentik/authentik](https://github.com/goauthentik/authentik) |
 | **Heretic** | Research tool for adjusting refusal, sycophancy, and slop in open-weight models without retraining (AGPL-3.0; the repository is archived and read-only as of December 2026, so no further updates; use responsibly). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 49.9k | [github.com/p-e-w/heretic](https://github.com/p-e-w/heretic) |

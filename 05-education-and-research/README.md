@@ -6,13 +6,13 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=05-education-and-research) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A05-education-and-research)
 
-**19 tools** listed · Last updated: `2026-12-26` · ⭐ GitHub stars as of `2026-12-26`
+**22 tools** listed · Last updated: `2026-12-26` · ⭐ GitHub stars as of `2026-12-26`
 
 ## Subcategories
 
 - [Open Curricula & Hands-On Projects](#open-curricula-hands-on-projects) (6)
 - [AI Tutors, Classrooms & Learning Skills](#ai-tutors-classrooms-learning-skills) (4)
-- [Academic Paper & Scientific Research Pipelines](#academic-paper-scientific-research-pipelines) (7)
+- [Academic Paper & Scientific Research Pipelines](#academic-paper-scientific-research-pipelines) (10)
 - [Prompt References](#prompt-references) (2)
 
 ## Open Curricula & Hands-On Projects
@@ -46,6 +46,9 @@
 | **MedGemma 2** | Google's open-weight healthcare AI model built on Gemma 4 (26B MoE and edge E4B) with EHR tool calling (SQL/FHIR) and evidence citations. ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-news-dec-2nd-pqc-cryptography-formal-papers-medgemma2-flux31-juice1/)) | `Model` | - | [blog.google/innovation-and-ai/technolog...](https://blog.google/innovation-and-ai/technology/health/medgemma-2/) |
 | **CellGemma** | Google DeepMind's open biology foundation model trained on 564M+ cell states to predict cell responses to drugs and gene edits. ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-news-dec-2nd-pqc-cryptography-formal-papers-medgemma2-flux31-juice1/)) | `Model` | - | [blog.google/innovation-and-ai/models-an...](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) |
 | **Anthropic Formal Math** | Anthropic research repository (Apache-2.0) publishing preliminary Claude-written math and theory papers with Lean 4 proofs; machine checking confirms proof consistency with the formal statement, not peer review. ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `Resource/Guide` | 2.6k | [github.com/anthropics/formal-math](https://github.com/anthropics/formal-math) |
+| **OpenAI Math Repository** | OpenAI archive of mathematics research papers and proof attempts (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1243)) | `Resource/Guide` | 22.1k | [github.com/openai/math](https://github.com/openai/math) |
+| **Rattle** | Anthropic research preview of a Rust-like dependently typed language, the AnTT proof assistant, and an x86-64 formal model (Apache-2.0; README states it is unmaintained and not security-audited, so do not use in production). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1235)) | `Tool/CLI` | 33.3k | [github.com/anthropics/rattle](https://github.com/anthropics/rattle) |
+| **lm_understand-logs** | Repo with the full experiment logs and reproduction code for MIT CSAIL's Weight-Space Programming study ('LLMs can natively read & write neural network weights'); three licenses are mixed, logs are CC BY 4.0. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1249)) | `Resource/Guide` | 1.4k | [github.com/RikiyaT/lm_understand-logs](https://github.com/RikiyaT/lm_understand-logs) |
 
 ## Prompt References
 

@@ -7,7 +7,7 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-309-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--26-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-404-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--26-orange?style=flat-square)
 
 > ⭐ GitHub star counts as of `2026-12-26` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
@@ -22,10 +22,10 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 ## 🔥 Latest AI Agent Trends
 
+- **Looped Transformers Reach Open Weights: Inkling 2 Mini, Sabi Noema 1.5 & GLM-5.4**: Looped transformers, which pass some middle layers through the model several times to add compute depth without adding parameters, are now showing up in open-weight models. Inkling 2 Mini repeats 12 of its 24 layers three times for a 48-layer effect (Apache-2.0), Sabi Noema 1.5 applies LoopRes (R=2) to Qwen3.8-27B, and GLM-5.4 repeats 28 of its 78 layers twice for a 106-layer depth. Standard inference engines can skip the repeated pass and need a patch, GLM-5.4 is about 780 GB under a custom license, and the benchmark figures are the developers' own measurements. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1242)
+- **Computer-Use Agent Race: Gemini (Mac) & Skydive vs Freefall, DeskDive & NOCA**: Computer-use agents that look at the screen and operate apps with mouse and keyboard are arriving at once from commercial and open-source sides. Google made its Mac feature free for personal accounts in four countries including Korea on December 15 (English only for now), while OpenAI Skydive is limited to paid plans. The open-source alternatives Freefall (MIT), DeskDive (single Rust binary), and NVIDIA NOCA (three-layer isolation, early v0.0.2) have unsigned installers or are experimental, so download Freefall only from official releases to avoid impostor sites and run NOCA only inside an isolated virtual machine. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1235)
 - **A 35B MoE That Fits in 16GB VRAM: GSQ and RCO Low-Bit Quantization**: ISTA DASLab compressed Qwen4-35B-A3B to an average of 3.25 bits (IQ3_XXS) in GGUF with GSQ and RCO and released it under Apache-2.0; the GPU-resident size is 14.03 GB. The model card's five-benchmark average is 100.2% of the BF16 original, which is within measurement error, and the large n-gram table is read from SSD. Reported tokens per second come from the video presenter's machine and vary by hardware; the GSQ and RCO code is released too. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1222)
 - **Agent Cloud Sandboxes: Daytona, E2B, Modal, Cloudflare, Vercel & AWS Compete**: Sandbox services that run agent-written code in isolated virtual computers keep reporting larger numbers. Daytona, E2B, and Modal have announced annualized revenue or valuations, while Cloudflare, Vercel, and AWS AgentCore compete on microVM isolation, snapshots, and billing that skips idle wait time. Compare start-up speed, isolation level, snapshot support, and idle billing, and note that annualized revenue is a run-rate figure and that Daytona has stopped maintaining its open-source repo. — [Deep Dive (KR)](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)
-- **Agent Workspace Apps: Orca, Paseo & T3 Code Run Many Coding Agents in One Place**: Workspace apps that run several coding agents such as Claude Code and Codex in one place, rather than being agents themselves, are drawing attention together. Orca reuses your existing subscriptions and adds role-based bot teams and a built-in browser, Paseo keeps a local daemon you direct remotely from mobile or web and uses Paseo Hub to route GitHub and Slack events, and T3 Code layers inline charts and guest-link collaboration on a chat UI. Competition is moving from the agent itself to the workspace that ties many agents together. — [Deep Dive (KR)](https://godstale.mycafe24.com/coding-agent-workspace-comparison-orca-paseo-t3-code-guide/)
-- **Claude Code Mods Ecosystem: Check Permissions Before You Install**: Mods built on Claude Code's function hooks and plugin structure, such as image preview, voice recap, /timeline Git-snapshot rollback, and usage meters, are piling up quickly. better-claude and claude-code-mods bundle practical mods, while awesome-claude-code-mods indexes 9,500+ mods together with what each one can access before you install it. Many mods come from individual developers, so check the access notes before installing. — [Deep Dive (KR)](https://godstale.mycafe24.com/claude-code-useful-mods-top5-guide/)
 
 ## 📖 Claude Code Usage Guides & Changelog Handbook
 
@@ -44,12 +44,12 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 90 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
-| ⚡ **Productivity, Collaboration & Business** | 43 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
-| 🎨 **Media, Design & Creative** | 72 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
-| 🎮 **Game Dev & Assets** | 16 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
-| 📚 **Education, Learning & Research** | 19 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
-| 🖥️ **Local AI, Serving & Infrastructure** | 55 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
+| 💻 **Coding & Dev Workflows** | 112 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| ⚡ **Productivity, Collaboration & Business** | 46 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
+| 🎨 **Media, Design & Creative** | 86 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
+| 🎮 **Game Dev & Assets** | 48 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
+| 📚 **Education, Learning & Research** | 22 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
+| 🖥️ **Local AI, Serving & Infrastructure** | 76 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 14 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
 ## 📋 Quick Browse
@@ -57,7 +57,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (90)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (112)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -67,7 +67,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Matt Pocock Skills (incl. Grill-me)** | Practical AI coding skills by Matt Pocock, including interview-style design critique (Grill-me) and session retrospectives (/retro). | [Link](https://github.com/mattpocock/skills) |
 | **addyosmani/agent-skills** | Production-grade coding agent skills by Addy Osmani covering spec, plan, build, test, review, simplify, and ship stages. | [Link](https://github.com/addyosmani/agent-skills) |
 | **pstack (Lauren Tan)** | Practical coding agent plugin and skill suite by Lauren Tan for structured implementation and verification loops. | [Link](https://github.com/cursor/plugins/tree/main/pstack) |
-| **Andrej Karpathy Skills** | Coding efficiency skills inspired by Andrej Karpathy to prevent code bloat and unnecessary edits to surrounding files. | [Link](https://github.com/forrestchang/andrej-karpathy-skills) |
+| **Andrej Karpathy Skills** | Guidelines a third party distilled into a single CLAUDE.md from Andrej Karpathy's observations on LLM coding pitfalls (not by Karpathy himself; the repo has no LICENSE file). | [Link](https://github.com/multica-ai/andrej-karpathy-skills) |
 | **Ponytail** | Concise senior-developer style coding skill focused on saving tokens and avoiding over-engineered code. | [Link](https://github.com/DietrichGebert/ponytail) |
 | **unclebob/ub-mode** | Agent skill applying Robert C. Martin's (Uncle Bob) Clean Code discipline and TDD workflow. | [Link](https://github.com/unclebob/ub-mode) |
 | **GoogleChrome/modern-web-guidance-src** | Official Google Chrome skill and CLI guiding coding agents to use modern HTML, CSS, native browser APIs, and Baseline standards. | [Link](https://github.com/GoogleChrome/modern-web-guidance-src) |
@@ -83,7 +83,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **ruflo** | Multi-agent orchestration layer built on top of Claude Code and Codex. | [Link](https://github.com/ruvnet/ruflo) |
 | **DeepSeek Harness / DSH Desktop** | Plugin-based execution harness unifying models, tools, skills, and run histories for AI agents. | [Link](https://github.com/deepseek-ai/deepseek-harness) |
 | **Google Research Harness²** | Research repository exploring self-improving agent execution harnesses through automated experimentation. | [Link](https://github.com/google-research/harness2) |
-| **GSD (Get Sh*t Done)** | Spec-driven AI development framework designed to keep context windows clean and focused. | [Link](https://github.com/gsd-build/get-shit-done) |
+| **GSD (Get Sh*t Done)** | Spec-driven AI development framework designed to keep context windows clean and focused. (The repo has been archived since 2026-05-31.) | [Link](https://github.com/gsd-build/get-shit-done) |
 | **Agency Agents** | Desktop app and CLI for browsing and installing specialized developer, architect, and domain agent personas. | [Link](https://github.com/msitarzewski/agency-agents) |
 | **codex-plugin-cc** | Plugin that lets you invoke OpenAI Codex directly from inside a Claude Code session for reviews or sub-tasks. | [Link](https://github.com/openai/codex-plugin-cc) |
 | **t3code** | App that manages Claude Code, Codex, Cursor, and other agents on your PC from web, desktop, and phone, with a chat-first UI, Visual Replies, approval-based Guest Links, and T3 Connect remote access (MIT; trademarks separately restricted). | [Link](https://github.com/pingdotgg/t3code) |
@@ -95,7 +95,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **code-review-graph** | Builds a repository dependency graph so AI reviewers only read the files relevant to a change. | [Link](https://github.com/tirth8205/code-review-graph) |
 | **open-code-review** | Code review tool from Alibaba separating deterministic rule matching from LLM-based contextual judgment. | [Link](https://github.com/alibaba/open-code-review) |
 | **plannotator** | Browser UI for reviewing agent plans and diffs with inline comments in one pass, featuring a unified Inbox collecting questions and review requests from multiple agents. | [Link](https://github.com/backnotprop/plannotator) |
-| **Understand-Anything** | Multi-agent plugin combining Tree-sitter analysis and interactive web dashboards to map large codebases. | [Link](https://github.com/Egonex-AI/Understand-Anything) |
+| **Understand-Anything** | Multi-agent plugin combining Tree-sitter analysis and interactive web dashboards to map large codebases. | [Link](https://github.com/KnowifyLab/Understand-Anything) |
 | **Graphify** | Lightweight CLI and skill converting code, docs, and PDFs into a queryable local Tree-sitter knowledge graph. | [Link](https://github.com/Graphify-Labs/graphify) |
 | **Archify** | Converts codebases or system descriptions into clear architecture diagrams automatically. | [Link](https://github.com/tt-a1i/archify) |
 | **NVIDIA SkillEvaluator** | Multi-tier open-source framework from NVIDIA to validate agent skills (SKILL.md) for schema, security, and behavioral lift. | [Link](https://github.com/NVIDIA/SkillEvaluator) |
@@ -104,11 +104,11 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **vercel-labs/agent-browser** | Minimal CLI enabling AI agents to navigate and interact with web browsers through shell commands. | [Link](https://github.com/vercel-labs/agent-browser) |
 | **browser-use** | Open-source Python framework enabling LLM agents to autonomously click, type, and navigate web pages. | [Link](https://github.com/browser-use/browser-use) |
 | **Playwright** | Microsoft's open-source cross-browser automation and end-to-end UI testing framework. | [Link](https://github.com/microsoft/playwright) |
-| **tester-army/e2e** | End-to-end testing framework that lets you mix natural-language test steps with standard code assertions. | [Link](https://github.com/tester-army/e2e) |
+| **tester-army/e2e** | End-to-end testing framework that lets you mix natural-language test steps with standard code assertions. | [Link](https://github.com/e2e-inc/e2e) |
 | **Google ARTEMIS** | Google's UI testing agent that automatically drives and tests Android apps from natural-language instructions. | [Link](https://github.com/google/artemis) |
 | **CLI-Anything** | Skill and wrapper toolkit that exposes GUI programs and general software as agent-friendly CLI commands. | [Link](https://github.com/HKUDS/CLI-Anything) |
 | **JetBrains Thinkrail** | Lightweight desktop AI coding tool from JetBrains Incubator with the open-source pi coding agent built in. | [Link](https://github.com/JetBrains/thinkrail) |
-| **Open Interpreter** | Open-source terminal coding agent that lets local and open-weight models write and execute code directly. | [Link](https://github.com/OpenInterpreter/open-interpreter) |
+| **Open Interpreter** | Open-source terminal coding agent that lets local and open-weight models write and execute code directly. | [Link](https://github.com/openinterpreter/openinterpreter) |
 | **Ghostty** | Fast, lightweight, GPU-accelerated native terminal emulator for macOS and Linux. | [Link](https://github.com/ghostty-org/ghostty) |
 | **Expo Exact** | AI-friendly, Rust-backed cross-platform runtime by Expo for building web, macOS, iOS, and Linux apps without React. | [Link](https://github.com/expo/exact) |
 | **drawDB** | Browser-based open-source database ERD editor and SQL generator requiring zero setup. | [Link](https://github.com/drawdb-io/drawdb) |
@@ -119,7 +119,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Supabase CLI** | Official command-line tool for managing Supabase database migrations, Edge Functions, and local stacks. | [Link](https://github.com/supabase/cli) |
 | **Vercel CLI** | Official CLI for controlling deployments, previews, and environment variables directly from agent loops. | [Link](https://github.com/vercel/vercel) |
 | **GitHub CLI (gh)** | Official GitHub CLI for managing issues, pull requests, Actions workflows, and releases from the terminal. | [Link](https://cli.github.com/) |
-| **Google MCP Toolbox (genai-toolbox)** | Open-source MCP server toolbox by Google for connecting AI agents to databases and cloud services. | [Link](https://github.com/googleapis/genai-toolbox) |
+| **Google MCP Toolbox (genai-toolbox)** | Open-source MCP server toolbox by Google for connecting AI agents to databases and cloud services. | [Link](https://github.com/googleapis/mcp-toolbox) |
 | **awesome-mcp-servers** | Curated community directory of Model Context Protocol (MCP) servers organized by use case. | [Link](https://github.com/punkpeye/awesome-mcp-servers) |
 | **public-apis** | Essential developer bookmark listing free public APIs across dozens of categories. | [Link](https://github.com/public-apis/public-apis) |
 | **claude-quickstarts** | Official starter templates from Anthropic for rapidly building Claude API and agent projects. | [Link](https://github.com/anthropics/claude-quickstarts) |
@@ -153,11 +153,33 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **claude-code-mods (hamzafer)** | MIT-licensed repo of function-hook based Claude Code mods and themes, such as next-step prompt suggestions, an account usage bar, and a security guard. | [Link](https://github.com/hamzafer/claude-code-mods) |
 | **awesome-claude-code-mods** | CC0-1.0 community directory indexing 9,500+ Claude Code mods together with what each one can access before you install it. | [Link](https://github.com/karanb192/awesome-claude-code-mods) |
 | **Herdr** | Lightweight agent-native terminal runtime and multiplexer written in Rust that tracks coding-agent state (working/idle/blocked) and keeps sessions running in the background (Apache-2.0). | [Link](https://github.com/herdrdev/herdr) |
+| **OpenAI Plugins** | Official OpenAI collection of Codex plugins connecting 60+ external services such as Figma, Notion, GitHub, and Slack (no license file in the repo). | [Link](https://github.com/openai/plugins) |
+| **claude-code-best-practice** | Community reference repo that keeps 80+ sourced Claude Code tips up to date with new releases (MIT). | [Link](https://github.com/shanraisshan/claude-code-best-practice) |
+| **Context7** | MCP tool that feeds current official library docs to coding agents in real time to reduce outdated-syntax mistakes (MIT). | [Link](https://github.com/upstash/context7) |
+| **Monid** | Open-source router that connects agent tools and social-data lookups in one place; the repo describes it as 'OpenRouter for agent tools' (MIT). | [Link](https://github.com/monid-ai/monid) |
+| **Gemini Skills** | Official Google skills that guide coding agents to follow the current Gemini API conventions (Apache-2.0). | [Link](https://github.com/google-gemini/gemini-skills) |
+| **Anthropic Claude Plugins Official** | Official Claude Code plugin directory maintained by Anthropic (Apache-2.0). | [Link](https://github.com/anthropics/claude-plugins-official) |
+| **gstack** | Agent skill set released by Y Combinator CEO Garry Tan, covering real-browser QA, code review, and blocking of risky commands (MIT). | [Link](https://github.com/garrytan/gstack) |
+| **Caveman** | Skill and local proxy that keep code and numbers but trim filler prose to cut agent token usage (Apache-2.0). | [Link](https://github.com/JuliusBrussee/caveman) |
+| **DeepSeek 3FS** | DeepSeek's high-performance distributed file system for AI training and inference, with added erasure coding and a dedicated KVCache path (MIT). | [Link](https://github.com/deepseek-ai/3FS) |
+| **PR-Agent** | Open-source review tool that flags code issues and missing tests from a /review comment on a GitHub PR; the repo moved from qodo-ai to The-PR-Agent (MIT). | [Link](https://github.com/The-PR-Agent/pr-agent) |
+| **Elephant-Goldfish Model** | Google open-source plugin that separates a context-rich design agent (elephant) from a fresh-eyed review agent with no context (goldfish) (Apache-2.0). | [Link](https://github.com/google/elephant-goldfish-model) |
+| **claw-code** | Experimental Rust terminal coding tool developed and maintained by AI agents without human intervention; the project presents itself as a museum piece, so adopt with care (MIT). | [Link](https://github.com/ultraworkers/claw-code) |
+| **FreeHand** | Minimal agent harness from Microsoft Research with a roughly 200-word prompt, a single bash tool, self-managed context, and cost/token gauges (MIT). | [Link](https://github.com/microsoft/FreeHand) |
+| **DSH Go** | Community client (unofficial) for running and remotely controlling DeepSeek Harness, Claude Code, Codex, and Antigravity from mobile and desktop (AGPL-3.0). | [Link](https://github.com/ccch1mneyyy/dsh-Go) |
+| **Freefall** | Open-source alternative to OpenAI Skydive that works from voice and screen, runs in the background on macOS, and offers a Windows/Linux preview (MIT). | [Link](https://github.com/walidboulanouar/freefall) |
+| **DeskDive** | Computer-use agent shipped as a single Rust binary under 21 MiB, with fast local screen capture and instant control takeback (Apache-2.0). | [Link](https://github.com/lymvista/DeskDive) |
+| **NVIDIA NOCA** | NVIDIA computer-use agent that adds safety through three isolation layers (host, OpenShell sandbox, target VM) and external deterministic verification (Apache-2.0). | [Link](https://github.com/NVIDIA/NOCA) |
+| **Gemini Computer Use (Mac)** | Gemini agent feature that operates apps and files in a separate background virtual screen on Apple Silicon Macs with macOS 15+ (free for personal accounts in four countries including Korea from 2026-12-15; English only for now). | [Link](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/) |
+| **OpenAI Skydive** | OpenAI desktop agent for paid ChatGPT plans (Pro, Business) that works on the real macOS screen with a live cursor and voice (paid plans only). | [Link](https://openai.com/index/meet-skydive/) |
+| **RSCode** | Open-source code editor reimplemented in Rust, aiming to stay compatible with existing VS Code settings and extensions (Apache-2.0). | [Link](https://github.com/rokartur/rscode) |
+| **Agent Theater** | Plugin that reads Claude Code's local work logs and shows them as a live 2D pixel-art stage (PolyForm Internal Use 1.0.0, internal use only). | [Link](https://github.com/tarqmamdouh/agent-theater) |
+| **claude-image-view** | Mod that shows pasted images as thumbnails in the terminal Claude Code input instead of an [Image #1] placeholder (MIT). | [Link](https://github.com/jarrodwatts/claude-image-view) |
 
 </details>
 
 <details>
-<summary><strong>⚡ Productivity, Collaboration & Business (43)</strong> — click to expand</summary>
+<summary><strong>⚡ Productivity, Collaboration & Business (46)</strong> — click to expand</summary>
 
 👉 [Open full category page (`02-productivity-and-business/README.md`)](02-productivity-and-business/README.md)
 
@@ -170,7 +192,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **i-have-adhd** | Response-style skill that forces AI agents to lead with the conclusion instead of burying answers under long preambles. | [Link](https://github.com/ayghri/i-have-adhd) |
 | **claude-mem** | Summarizes session work and restores only relevant context in future sessions to mitigate context loss. | [Link](https://github.com/thedotmack/claude-mem) |
 | **OpenViking** | Dedicated context database designed for AI agents to store and retrieve long-term memory systematically. | [Link](https://github.com/volcengine/OpenViking) |
-| **Hindsight** | Memory system that records past agent sessions and reflections to inform future decisions. | [Link](https://github.com/vectorize-io/hindsight) |
+| **Hindsight** | Memory system that accumulates past agent sessions and reflections to inform later decisions; the repo moved to hindsightai/hindsight when Vectorize renamed itself Hindsight AI (MIT). | [Link](https://github.com/hindsightai/hindsight) |
 | **context-mode** | MCP plugin that keeps coding-agent tool output in a local sandbox and SQLite FTS5 index to cut context-window use (Elastic License 2.0, not an OSI open-source license). | [Link](https://github.com/mksglu/context-mode) |
 | **WeKnora** | Open-source Tencent platform that turns internal documents into an interlinked wiki maintained by agents. | [Link](https://github.com/Tencent/WeKnora) |
 | **Semantica** | Graph-based memory infrastructure allowing AI agents to recall context while tracking source provenance. | [Link](https://github.com/semantica-ai) |
@@ -179,7 +201,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Firecrawl** | Agent-oriented web scraping and crawling tool converting websites into clean LLM-ready markdown and structured data. | [Link](https://github.com/firecrawl/firecrawl) |
 | **Scrapling** | Adaptive Python web crawler that relocates target elements when page structures change (MCP supported; follow site terms). | [Link](https://github.com/D4Vinci/Scrapling) |
 | **last30days-skill** | Research skill that gathers the past 30 days of discussions across Reddit, X, YouTube, and Hacker News into a single summary. | [Link](https://github.com/mvanhorn/last30days-skill) |
-| **NotebookLM Skill (NotebookLM-PI)** | Skill integrating Google NotebookLM research workflows directly into the Claude Code terminal. | [Link](https://github.com/PleasePrompto/notebooklm-skill) |
+| **NotebookLM Skill (NotebookLM-PI)** | Skill integrating Google NotebookLM research workflows directly into the Claude Code terminal. (The repo has been archived since 2026-09-10.) | [Link](https://github.com/PleasePrompto/notebooklm-skill) |
 | **marketingskills** | Collection of 50+ agent skills for marketers covering CRO, copywriting, and SEO. | [Link](https://github.com/coreyhaines31/marketingskills) |
 | **claude-seo** | SEO and GEO (Generative Engine Optimization) audit plugin for Claude Code covering technical SEO, schema, and exposure checks. | [Link](https://github.com/AgriciDaniel/claude-seo) |
 | **open-seo** | Open-source automated website SEO auditing tool. | [Link](https://github.com/open-seo) |
@@ -206,11 +228,14 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Claude Explore** | Claude web and desktop beta feature for browsing curated public and org-shared artifacts, then cloning one with "Make your own" and editing it by chat. | [Link](https://claude.ai/explore) |
 | **Knowledge Wiki (Anthropic Quickstart)** | Anthropic's Managed Agents reference notebook (MIT) that reads a document set once into a markdown knowledge wiki keeping sources and conflicts, then lets a small model answer read-only (cost savings are Anthropic's own benchmark figures). | [Link](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) |
 | **Flectar Mail** | Ultra-light mail app built on a pure Rust engine without Electron, aiming for about 20 MB of memory at idle (AGPL-3.0, beta; Windows, macOS, Linux, Android, iOS). | [Link](https://github.com/flectar/mail) |
+| **anarlog** | Open-source Rust meeting-notes app that records, transcribes, and summarizes local audio directly, with no meeting-room bot (MIT). | [Link](https://github.com/fastrepl/anarlog) |
+| **Yogurt** | Free local AI meeting-notes app that records, transcribes, and summarizes meetings on your own computer without a meeting bot (MIT). | [Link](https://github.com/FrigadeHQ/yogurt) |
+| **Rusty Teams** | Unofficial lightweight Microsoft Teams client written in Rust, with Korean support and coding-agent draft integration (MIT). | [Link](https://github.com/danieldaeschle/rusty-teams) |
 
 </details>
 
 <details>
-<summary><strong>🎨 Media, Design & Creative (72)</strong> — click to expand</summary>
+<summary><strong>🎨 Media, Design & Creative (86)</strong> — click to expand</summary>
 
 👉 [Open full category page (`03-media-and-creative/README.md`)](03-media-and-creative/README.md)
 
@@ -218,7 +243,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 |---|---|---|
 | **HyperFrames** | Deterministic code-to-video engine that renders agent-written HTML/CSS/GSAP animations via headless Chrome. | [Link](https://github.com/heygen-com/hyperframes) |
 | **Remotion** | Leading open-source framework for creating and rendering motion graphics and videos programmatically with React. | [Link](https://www.remotion.dev/showcase) |
-| **OpenMontage** | Multi-agent open-source video pipeline that analyzes reference reels, plans scenes, and edits complete videos. | [Link](https://github.com/calesthio/OpenMontage) |
+| **OpenMontage** | Multi-agent open-source video pipeline that analyzes reference reels, plans scenes, and edits complete videos. | [Link](https://github.com/OpenMontageInc/OpenMontage) |
 | **MoneyPrinterTurbo** | Open-source tool that generates full short-form videos (script, voiceover, subtitles, music) from a single topic line. | [Link](https://github.com/harry0703/MoneyPrinterTurbo) |
 | **video-use** | Tool letting coding agents edit videos by reading word-level timestamped transcripts and building cut lists. | [Link](https://github.com/browser-use/video-use) |
 | **claude-video** | Extracts video frames and subtitles so Claude can inspect and analyze video content visually. | [Link](https://github.com/bradautomates/claude-video) |
@@ -234,7 +259,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Voicebox** | Open-source AI voice studio supporting voice cloning and transcription. | [Link](https://github.com/jamiepine/voicebox) |
 | **VoiceStudio** | Local-first open-source voice generator with built-in audio recording, trimming, and editing. | [Link](https://github.com/debpalash/VoiceStudio) |
 | **Chatterbox (Chatterbox-nano)** | Lightweight open-source text-to-speech (TTS) model by Resemble AI that runs smoothly on laptops. | [Link](https://github.com/resemble-ai/chatterbox) |
-| **ACE-Step** | Open-source AI music composition model available on GitHub and Hugging Face. | [Link](https://github.com/ace-step/ACE-Step) |
+| **ACE-Step** | Open-source AI music composition model available on GitHub and Hugging Face. | [Link](https://github.com/ACE-Music/ACE-Step) |
 | **Suno** | Popular AI music generation service producing full songs with vocals from lyrics and style prompts. | [Link](https://suno.com/) |
 | **Deepgram Nova-3 / ElevenLabs / Cartesia Sonic** | Commercial voice APIs for ultra-fast STT (Deepgram Nova-3), expressive TTS (ElevenLabs v3), and real-time voice (Cartesia Sonic). | [Link](https://deepgram.com/) |
 | **ComfyUI** | Leading open-source node-graph GUI and inference engine for building custom image, video, 3D, and audio AI workflows. | [Link](https://github.com/Comfy-Org/ComfyUI) |
@@ -288,11 +313,25 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **FreeVideo** | Apache-2.0 app that runs MiniMax H3 video and image generation locally on RTX 30-series or newer PCs with 8GB VRAM and 16GB RAM, using Video DeltaNet and int8 optimizations. | [Link](https://github.com/FlashML-org/FreeVideo) |
 | **ACE Music v1 Flash** | Open-weight music model tuned for local inference that streams whole songs from a prompt and lyrics faster than they play on your own machine (Apache-2.0; macOS, Windows, Linux). | [Link](https://github.com/ACE-Music/ACE-Music-V1-Flash) |
 | **Vidu S3** | Shengshu Technology's open-source real-time 1080p interactive Avatar and video Editing models with inference code (Vidu S3 Community Model License; checkpoints are downloaded separately). | [Link](https://github.com/shengshu-ai/Vidu-S3) |
+| **Cinetic** | Skill that has a coding agent produce a product video as editable code, going through script, timing, motion, and music-synced cuts (MIT). | [Link](https://github.com/Leonxlnx/cinetic) |
+| **Claude Animated Shorts** | Claude skill that builds animated shorts with 2D characters over 3D backgrounds using Three.js and Remotion (MIT). | [Link](https://github.com/mromidev/claude-animated-shorts) |
+| **Popost** | Agent tool that analyzes the layout of videos and card news from 10+ social platforms and remakes them as editable HTML canvas code (custom Popost License). | [Link](https://github.com/PopostAI/popost) |
+| **MiniMax-H3 (Comfy-Org)** | Model repo packaged by Comfy-Org so MiniMax H3 runs in local ComfyUI workflows (check the model card for the license). | [Link](https://huggingface.co/Comfy-Org/MiniMax-H3) |
+| **MiniMax-H3-GGUF (Unsloth)** | Unsloth GGUF quantization of MiniMax H3 that lets you try the model on 12 GB-class consumer GPUs through memory offloading. | [Link](https://huggingface.co/unsloth/MiniMax-H3-GGUF) |
+| **Google DeepMind Lyria 4** | Google DeepMind music model that designs the song structure first and supports 48 kHz full tracks up to 5 minutes, section rewrites, stem swaps, and genre changes. | [Link](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) |
+| **Meta Muse Realtime Voice** | Meta real-time voice model supporting 70+ languages (Korean among the focus languages) and 200+ voices, which can hand tasks to a background agent mid-conversation. | [Link](https://research.meta.ai/blog/muse-realtime-voice) |
+| **Claude Quick Write & Voice Mode** | Claude voice features: Quick Write dictation at the cursor in the desktop app, a voice mode in up to 50 languages including Korean, and a beta live interpreter on mobile. | [Link](https://claude.com/resources/articles/talk-instead-of-type) |
+| **ACE-Step 1.5** | Open-source music model that generates game background music and songs for free on local Mac, AMD, Intel, and CUDA machines (MIT). | [Link](https://github.com/ACE-Music/ACE-Step-1.5) |
+| **librosa** | Python audio-analysis library that extracts beat, tempo, and acoustic features as numbers, useful for syncing video cut timing (ISC). | [Link](https://github.com/librosa/librosa) |
+| **MCP for Blender** | Community MCP that lets an LLM drive Blender for modeling, materials, lighting, and camera animation; renamed from blender-mcp (unofficial, GPL-3.0). | [Link](https://github.com/ahujasid/mcp-for-blender) |
+| **Google GNM** | Commercially usable Apache-2.0 3D parametric human model (GNM Head and Body previews) with a monocular expression-inference stack (Generative aNthropometric Model). | [Link](https://github.com/google/GNM) |
+| **React Three Rapier** | Rapier physics-engine wrapper that adds collisions, gravity, and friction to React Three Fiber 3D scenes (MIT). | [Link](https://github.com/pmndrs/react-three-rapier) |
+| **MengTo Skills** | Agent skills released by designer MengTo for apps, games, web VFX, and UI (MIT). | [Link](https://github.com/MengTo/Skills) |
 
 </details>
 
 <details>
-<summary><strong>🎮 Game Dev & Assets (16)</strong> — click to expand</summary>
+<summary><strong>🎮 Game Dev & Assets (48)</strong> — click to expand</summary>
 
 👉 [Open full category page (`04-game-dev/README.md`)](04-game-dev/README.md)
 
@@ -314,11 +353,43 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **OpenGame** | Open-source game studio that adds web-game templates, automated playtesting, and trailer-rendering MCP tools to 22 local coding agents such as Claude Code, Codex, and Cursor (Apache-2.0, early 0.0.1). | [Link](https://github.com/nexu-io/opengame) |
 | **plinkfx** | Open-source library of 303 code-parametrized sound effects (4 takes each, loudness-normalized) with a 3.1 kB web player, WAV/OGG CLI, and 30 ms duplicate suppression (sounds CC0 1.0, code MIT). | [Link](https://github.com/maximilianfeix/plinkfx) |
 | **pixelcore** | MIT agent skill that makes lit, shadowed pixel art, looping animations, and playable HTML games from code and a WebGL2 engine alone, with no image or video generation AI. | [Link](https://github.com/xikhar/pixelcore) |
+| **Unity MCP** | Open-source MCP bridge that lets AI agents control Unity Editor assets, scenes, scripts, and VFX particles (MIT). | [Link](https://github.com/CoplayDev/unity-mcp) |
+| **Godot AI** | Free MCP server and addon that connects the Godot 4.7+ editor to AI coding agents to control scenes, HUDs, and code (MIT). | [Link](https://github.com/hi-godot/godot-ai) |
+| **Unity Agent Plugin & Skills** | Official Unity Technologies Unity workflow skills and editor-control plugin for coding agents (Unity Companion License, for Unity-dependent projects). | [Link](https://github.com/Unity-Technologies/skills) |
+| **blender-skills** | MCP-based collection of 94 specialist Blender workflow skills, from blockout through rigging and animation to engine export (MIT). | [Link](https://github.com/arjun988/blender-skills) |
+| **threejs-skills** | Set of 13 agent skills that help write shader, post-processing, and performance code against the current Three.js API (MIT). | [Link](https://github.com/CloudAI-X/threejs-skills) |
+| **threejs-game-skills** | Three.js agent skills for building browser 3D games step by step across gameplay, graphics, UI, and QA (MIT). | [Link](https://github.com/majidmanzarpour/threejs-game-skills) |
+| **claude-gamedev-kit** | Claude Code game-dev kit that splits spec writing, design, and build cycles into roles from a single natural-language sentence (MIT). | [Link](https://github.com/dudwns0921/claude-gamedev-kit) |
+| **GameFactory-3A** | Game-generation framework spanning planning, images, 3D, motion, audio, and code with UE5, Unity, Godot, and Three.js integration (Apache-2.0). | [Link](https://github.com/OpenDCAI/GameFactory-3A) |
+| **video-to-game** | Skill that analyzes a 10-15 second gameplay clip and turns it into a playable web game with fal.ai assets and Three.js code (MIT; requires a paid fal key). | [Link](https://github.com/lovisdotio/video-to-game) |
+| **Just Add Z** | Workspace that handles 3D character creation from one photo, rigging, Mixamo motions, and skill effects through Claude chat (MIT). | [Link](https://github.com/lurkar/just-add-z) |
+| **raea** | Rust and Bevy engine that renders React/TypeScript code as 3D games and video on a local GPU (FSL-1.1, converts to Apache-2.0 later). | [Link](https://github.com/shinyobjectz/raea) |
+| **Motion2MixamoRig** | Open-source pipeline that extracts human motion from ordinary video and retargets it to Adobe Mixamo-rigged 3D characters (Apache-2.0). | [Link](https://github.com/MaxLiu22/Motion2MixamoRig) |
+| **2dimg2motion** | Agent skill that turns a static 2D character image into a style-consistent transparent animation sequence and sprite sheet (MIT). | [Link](https://github.com/WU-HAOTIAN34/2dimg2motion) |
+| **PixelOE** | Open-source tool that converts illustrations into detailed pixel-art style images using Contrast-Aware Outline Expansion (Apache-2.0). | [Link](https://github.com/KohakuBlueleaf/PixelOE) |
+| **pixel-asset-gen** | Tool that batch-generates character, enemy, terrain, and effect pixel sprites plus Godot animations using pure Python math, with no AI model or API key (MIT). | [Link](https://github.com/MozeeB/pixel-asset-gen) |
+| **texel-studio** | Pixel-art studio where an AI agent paints cell by cell with brush tools and checks its own work instead of using diffusion, with local Ollama support (custom Texel Studio License). | [Link](https://github.com/EYamanS/texel-studio) |
+| **aseprite-mcp (diivi)** | MCP server that lets agents such as Claude Code edit Aseprite canvases, layers, and animations through Lua scripts (MIT). | [Link](https://github.com/diivi/aseprite-mcp) |
+| **aseprite-mcp (MalloyTheDev)** | MCP server with 165 tools that drives Aseprite headlessly, including frame comparison, palette compliance, and loop checks (MIT). | [Link](https://github.com/MalloyTheDev/aseprite-mcp) |
+| **Pixelorama** | Free open-source pixel-art editor with layers, an animation timeline, onion skinning, tilemaps, and 3D layers (MIT). | [Link](https://github.com/Orama-Interactive/Pixelorama) |
+| **nb3-pixel-character-craft** | Agent skill that builds pixel character sheets from CC0 2-bone IK mannequins (8-way isometric, 4-way top-down, side-scroll) and a grid extractor (dual-licensed code and assets). | [Link](https://github.com/cayden970207/nb3-pixel-character-craft) |
+| **SpriteCast** | Claude Code plugin that renders 8-direction pixel sprites at exact camera angles from 86 mannequin motions and 253 CC0 effects (MIT). | [Link](https://github.com/Sunghwan0112/spritecast) |
+| **Picxel** | Skill that converts reference art into 32, 64, or 128 px transparent PNG pixel assets using a Codex session's image tool and a local grid algorithm (GPL-3.0). | [Link](https://github.com/See-Sol-Lab/Picxel) |
+| **pixel-cat** | Offline agent tool that converts images, GIFs, video, and sprite sheets to pixel art locally with no network calls (MIT). | [Link](https://github.com/pyros-projects/pixel-cat) |
+| **gorest-2d-animation-spritesheet-generator** | Local workspace that previews 12- or 16-frame sprite sheets as a live walking scene over a background and edits them with Codex (code under MIT). | [Link](https://github.com/NO6KIKO/gorest-2d-animation-spritesheet-generator) |
+| **MonoPix** | Free open-source tool that snaps blurry AI-made pixel art to an exact pixel grid in the browser (mono-pix.com) with no install (MIT). | [Link](https://github.com/handsupmin/mono-pix) |
+| **Eteru ThreeJS VFX** | Tool that previews 4,800+ procedural 3D VFX in the browser, edits them through 24 local MCP tools, and exports atlases and 3D modules for five engines (Apache-2.0). | [Link](https://github.com/SunneV/Eteru-ThreeJS-VFX) |
+| **TsubuNova** | Offline browser 3D VFX editor that combines particles and shaders and exports to Unreal, Unity, Godot, or PNG sheets, with no API key or heavy engine (MIT). | [Link](https://github.com/HarukiExplorer/TsubuNova) |
+| **UE-VFX-Skill** | Claude Code and Codex skill that designs and edits Unreal Engine 5 Niagara effects from reference video or sketches (MIT; docs mostly in Chinese). | [Link](https://github.com/DaxingVFX/UE-VFX-Skill) |
+| **three.quarks** | General-purpose particle and VFX engine for Three.js with a web editor (quarks.art) and a WebGL/WebGPU batch renderer (MIT). | [Link](https://github.com/Alchemist0823/three.quarks) |
+| **GODOT-VFX-LIBRARY** | Library for Godot 4 action games with 35+ particle effects, 17+ shaders, and screen-shake and freeze-frame managers (MIT). | [Link](https://github.com/haowg/GODOT-VFX-LIBRARY) |
+| **PixelForge AI** | Studio combining 244 procedural pixelfx pixel VFX, a local MCP brush, and export to Unity, Godot 4, Phaser, and Aseprite (AGPL-3.0). | [Link](https://github.com/Suturobery/pixelforge-ai) |
+| **VFXKit Lite** | Free sample effect pack for Godot 4 with three skill effects (slash, hit, lightning) in modern, toon, and PSX styles (itch.io). | [Link](https://guardianhatch.itch.io/vfxkit-lite) |
 
 </details>
 
 <details>
-<summary><strong>📚 Education, Learning & Research (19)</strong> — click to expand</summary>
+<summary><strong>📚 Education, Learning & Research (22)</strong> — click to expand</summary>
 
 👉 [Open full category page (`05-education-and-research/README.md`)](05-education-and-research/README.md)
 
@@ -343,11 +414,14 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Anthropic Formal Math** | Anthropic research repository (Apache-2.0) publishing preliminary Claude-written math and theory papers with Lean 4 proofs; machine checking confirms proof consistency with the formal statement, not peer review. | [Link](https://github.com/anthropics/formal-math) |
 | **asd-ste100-skill** | MIT Claude Code skill that applies the ASD-STE100 Simplified Technical English rules to rewrite ambiguous, wordy English docs and agent instructions without losing information. | [Link](https://github.com/danyuchn/asd-ste100-skill) |
 | **Game-Anything** | MIT-licensed agent skill and harness from HKUDS that turns any concept you want to learn into an interactive browser game and runs automatic quality checks (ga verify). | [Link](https://github.com/HKUDS/Game-Anything) |
+| **OpenAI Math Repository** | OpenAI archive of mathematics research papers and proof attempts (Apache-2.0). | [Link](https://github.com/openai/math) |
+| **Rattle** | Anthropic research preview of a Rust-like dependently typed language, the AnTT proof assistant, and an x86-64 formal model (Apache-2.0; README states it is unmaintained and not security-audited, so do not use in production). | [Link](https://github.com/anthropics/rattle) |
+| **lm_understand-logs** | Repo with the full experiment logs and reproduction code for MIT CSAIL's Weight-Space Programming study ('LLMs can natively read & write neural network weights'); three licenses are mixed, logs are CC BY 4.0. | [Link](https://github.com/RikiyaT/lm_understand-logs) |
 
 </details>
 
 <details>
-<summary><strong>🖥️ Local AI, Serving & Infrastructure (55)</strong> — click to expand</summary>
+<summary><strong>🖥️ Local AI, Serving & Infrastructure (76)</strong> — click to expand</summary>
 
 👉 [Open full category page (`06-local-ai-and-infra/README.md`)](06-local-ai-and-infra/README.md)
 
@@ -368,7 +442,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Docling (IBM)** | IBM's open-source document parsing library with strong accuracy on complex tables and scanned PDFs. | [Link](https://github.com/docling-project/docling) |
 | **PaddleOCR (PaddleOCR-VL)** | Open-source multilingual OCR engine excelling at scans, tables, flowcharts, and photographed numbers. | [Link](https://github.com/PaddlePaddle/PaddleOCR) |
 | **MinerU 2.5** | Open-source PDF and academic paper OCR tool extracting formulas and tables cleanly into Markdown. | [Link](https://github.com/opendatalab/MinerU) |
-| **NVIDIA OpenShell** | Open-source policy-based sandbox from NVIDIA isolating agent file, process, network, and credential access. | [Link](https://github.com/NVIDIA/OpenShell) |
+| **NVIDIA OpenShell** | Open-source policy-based sandbox from NVIDIA isolating agent file, process, network, and credential access. | [Link](https://github.com/ai-openshell/openshell) |
 | **CubeSandbox** | Ultra-lightweight sandbox from Tencent Cloud for safely isolating AI agent code execution. | [Link](https://github.com/TencentCloud/CubeSandbox) |
 | **Flue** | Lightweight open-source sandbox environment for safe automated agent execution. | [Link](https://github.com/withastro/flue) |
 | **Omarchy v4.0** | Developer-focused Arch Linux distribution maintained by Basecamp's Omacom foundation. | [Link](https://github.com/omacom/omarchy) |
@@ -408,6 +482,27 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **MFlashKV** | MiniMax's open-source engine that lets GPU/NPU accelerator kernels read and write 4 KiB KV-cache blocks on NVMe SSDs directly, bypassing the CPU (MIT; the write example overwrites SSD contents, so use a dedicated SSD). | [Link](https://github.com/MiniMax-AI/MFlashKV) |
 | **MiniMax M4** | Open-weight multimodal MoE model (2.74T total, 66B active parameters, 1M-token context) combining MSA2 sparse attention with MFlashKV SSD offloading. The technical report is out, but the weights are not released yet (announced as coming soon). | [Link](https://github.com/MiniMax-AI/MiniMax-M4) |
 | **Locally Uncensored** | Open-source local AI studio that puts chat, image and video generation, and a coding agent in one desktop app (AGPL-3.0; Windows and Linux; no Docker needed). | [Link](https://github.com/PurpleDoubleD/locally-uncensored) |
+| **Gemini Helium** | Efficient Google DeepMind model released 2026-12-18 with a 1M context and API pricing of $1.50 input / $7.50 output per million tokens; the xhigh setting produces many output tokens. | [Link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |
+| **OpenAI GPT-6.3 Astra** | OpenAI flagship multimodal reasoning model released 2026-12-11 with native audio and video and 24-hour sustained reasoning; API pricing is $8 / $40 per million tokens. | [Link](https://openai.com/index/introducing-gpt-6-3-astra/) |
+| **Gemini Decision 2** | Gemini model that skips long text generation and returns only decision probabilities and confidence scores for fast bulk document judgments (output tokens $0). | [Link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) |
+| **Thinking Machines Inkling 2 Mini** | Looped-transformer local multimodal model of 26.4B parameters (3.4B-5.4B active) released by Thinking Machines Lab under Apache-2.0. | [Link](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **Sabi Noema 1.5** | Apache-2.0 coding and agent model that applies LoopRes (R=2) to Qwen3.8-27B (16 GB GGUF provided; needs a dedicated loop-inference patch). | [Link](https://huggingface.co/sabicap/sabi-noema-1.5) |
+| **Z.ai GLM-5.4** | 754B-parameter (about 32B active) multimodal MoE open-weight model that repeats 28 of its 78 middle layers twice for an effective 106-layer depth (custom license). | [Link](https://huggingface.co/zai-org/GLM-5.4) |
+| **Mistral NemoChonk Nano 95B-A7B Preview** | Nano (95B, 7B active) of a 1M-context multimodal MoE preview family trained with NVIDIA, aimed at single-GPU use; a larger Flash (422B) model was announced alongside (Mistral 5 Ecosystem Open-Weight License). | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **Tencent Hy4.1 Flash** | 220B-parameter (about 12B active) 1M-context multimodal MoE model that scored 74.9% on OSWorld 2.1 (Tencent Hy License). | [Link](https://huggingface.co/tencent/Hy4.1-flash) |
+| **Muse Glimmer 1.5 30B** | 30B dense multimodal model with 1M context for local agent and coding use, released by Meta Superintelligence Labs under Apache-2.0. | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| **muse-inference** | Apache-2.0 local inference runtime released by Meta to run the Muse model family (Glimmer 1.5 and others) on Apple Silicon, NVIDIA CUDA, and AMD ROCm. | [Link](https://github.com/meta-models/muse-inference) |
+| **Qwen4-35B-A3B Multilingual-Fix LoRA** | 17.67 MiB community LoRA that applies 37 ridge-regression language detectors to the final output layer, with no extra training, to cut stray Chinese and foreign characters in Qwen4-35B-A3B (Apache-2.0). | [Link](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) |
+| **Splash** | Local inference engine for Apple Silicon (M3 or newer, macOS 26.4+) that combines custom Metal kernels, DFlash 2 speculative decoding, and SSD memory streaming (Apache-2.0). | [Link](https://github.com/incoai/splash) |
+| **MemT-1.0** | Official code that attaches a fixed-size Native Memory Block and Mixture-of-Storage (MoS) beside transformer layers to keep a memory state independent of conversation length (PolyForm Noncommercial 1.0.0, non-commercial only). | [Link](https://github.com/MemTensor/MemT-1.0) |
+| **MemT-1.0-Nano** | MemT-1.0 small-model weights built on a Qwen3.6 backbone (about 70 GB, Apache-2.0). | [Link](https://huggingface.co/MemTensor/MemT-1.0-Nano) |
+| **MemT-1.0-Flash** | MemT-1.0 mid-size model weights built on a DeepSeek-V4-Flash backbone (MIT). | [Link](https://huggingface.co/MemTensor/MemT-1.0-Flash) |
+| **MemT-1.0-Pro** | MemT-1.0 large-model weights built with NVIDIA on a Nemotron 3 Ultra backbone (custom license). | [Link](https://huggingface.co/MemTensor/MemT-1.0-Pro) |
+| **Cloudflare Sandbox SDK** | Official SDK that starts isolated, Firecracker microVM-based code-execution environments on Cloudflare Workers and Durable Objects (Apache-2.0). | [Link](https://github.com/cloudflare/sandbox-sdk) |
+| **Argus** | Rust and GPUI-based Windows task manager with 30-day resource history and file-lock tracking (AGPL-3.0). | [Link](https://github.com/Ray-lea/Argus) |
+| **Arke** | Fast Windows file explorer built with Rust and GPUI (Linux beta available, AGPL-3.0). | [Link](https://github.com/Koimsurai/Arke) |
+| **TailRemote** | Tool that offers browser-based remote desktop over Tailscale or LAN through a 0.5 MB native host (AGPL-3.0). | [Link](https://github.com/LewisOrton/tailremote) |
+| **iDroid** | Experimental project that runs iOS and other software natively from a regular Android app, without rooting or emulation (GPL-3.0). | [Link](https://github.com/tiann/iDroid) |
 
 </details>
 
