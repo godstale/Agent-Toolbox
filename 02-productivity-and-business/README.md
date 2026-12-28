@@ -6,12 +6,12 @@
 
 [🏠 Back to Home](../README.md) · [🔍 Interactive Web Search](https://godstale.github.io/Agent-Toolbox/?lang=en&cat=02-productivity-and-business) · [📂 Search in GitHub](https://github.com/godstale/Agent-Toolbox/search?q=path%3A02-productivity-and-business)
 
-**46 tools** listed · Last updated: `2026-12-26` · ⭐ GitHub stars as of `2026-12-26`
+**47 tools** listed · Last updated: `2026-12-28` · ⭐ GitHub stars as of `2026-12-28`
 
 ## Subcategories
 
 - [Documents, Office & Personal Productivity](#documents-office-personal-productivity) (12)
-- [Agent Memory, Wikis & Context](#agent-memory-wikis-context) (9)
+- [Agent Memory, Wikis & Context](#agent-memory-wikis-context) (10)
 - [Web Scraping, Research & Automation](#web-scraping-research-automation) (5)
 - [Marketing, SEO & Business Workflows](#marketing-seo-business-workflows) (4)
 - [Finance, Budgeting & Data Analysis](#finance-budgeting-data-analysis) (6)
@@ -21,60 +21,61 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **OfficeCLI** | Single-binary CLI for automating Word, Excel, and PowerPoint edits without installing Microsoft Office. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=867)) | `Tool/CLI` | 34.3k | [github.com/iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) |
+| **OfficeCLI** | Single-binary CLI for automating Word, Excel, and PowerPoint edits without installing Microsoft Office. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=867)) | `Tool/CLI` | 34.4k | [github.com/iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) |
 | **Taskwarrior** | Lightweight, fast open-source command-line task and issue tracker. | `Tool/CLI` | 6.2k | [github.com/GothenburgBitFactory/taskwar...](https://github.com/GothenburgBitFactory/taskwarrior) |
 | **Obsidian** | Markdown-based personal knowledge app widely paired with Claude Code for local personal-assistant wikis. | `App` | - | [obsidian.md](https://obsidian.md/) |
-| **Meetily** | Local-first open-source AI meeting assistant providing real-time transcription, speaker diarization, and summaries without cloud upload. | `App` | 33.7k | [github.com/Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) |
-| **i-have-adhd** | Response-style skill that forces AI agents to lead with the conclusion instead of burying answers under long preambles. | `Skill` | 67.8k | [github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
+| **Meetily** | Local-first open-source AI meeting assistant providing real-time transcription, speaker diarization, and summaries without cloud upload. | `App` | 33.8k | [github.com/Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) |
+| **i-have-adhd** | Response-style skill that forces AI agents to lead with the conclusion instead of burying answers under long preambles. | `Skill` | 68k | [github.com/ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
 | **Univer** | Open-source full-stack library for embedding Excel-like spreadsheets, docs, and slide editors directly into web apps. | `Library` | 32.8k | [github.com/dream-num/univer](https://github.com/dream-num/univer) |
-| **Ghost Downloader 3** | Cross-platform open-source multi-threaded download manager handling HTTP files, BitTorrent/Magnet, and M3U8/DASH video streams in one app. | `App` | 26.4k | [github.com/XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
-| **AFFiNE** | Open-source knowledge management app combining docs and whiteboards with local-first storage and MCP document access (core MIT, parts of the server under a separate license). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `App` | 83.3k | [github.com/toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) |
+| **Ghost Downloader 3** | Cross-platform open-source multi-threaded download manager handling HTTP files, BitTorrent/Magnet, and M3U8/DASH video streams in one app. | `App` | 26.5k | [github.com/XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
+| **AFFiNE** | Open-source knowledge management app combining docs and whiteboards with local-first storage and MCP document access (core MIT, parts of the server under a separate license). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-weekly-dec-2nd-2026-ai-agents-local-inference-design/)) | `App` | 83.4k | [github.com/toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) |
 | **Claude Explore** | Claude web and desktop beta feature for browsing curated public and org-shared artifacts, then cloning one with "Make your own" and editing it by chat. ([Deep Dive (KR)](https://godstale.mycafe24.com/claude-explore-artifacts-remix-feature-guide/)) | `App` | - | [claude.ai/explore](https://claude.ai/explore) |
-| **Flectar Mail** | Ultra-light mail app built on a pure Rust engine without Electron, aiming for about 20 MB of memory at idle (AGPL-3.0, beta; Windows, macOS, Linux, Android, iOS). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-dec-3rd-week-2026-agent-tools-local-engines/)) | `App` | 5.5k | [github.com/flectar/mail](https://github.com/flectar/mail) |
-| **anarlog** | Open-source Rust meeting-notes app that records, transcribes, and summarizes local audio directly, with no meeting-room bot (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1237)) | `App` | 14.5k | [github.com/fastrepl/anarlog](https://github.com/fastrepl/anarlog) |
+| **Flectar Mail** | Ultra-light mail app built on a pure Rust engine without Electron, aiming for about 20 MB of memory at idle (AGPL-3.0, beta; Windows, macOS, Linux, Android, iOS). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-dec-3rd-week-2026-agent-tools-local-engines/)) | `App` | 5.7k | [github.com/flectar/mail](https://github.com/flectar/mail) |
+| **anarlog** | Open-source Rust meeting-notes app that records, transcribes, and summarizes local audio directly, with no meeting-room bot (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1237)) | `App` | 15.1k | [github.com/fastrepl/anarlog](https://github.com/fastrepl/anarlog) |
 | **Yogurt** | Free local AI meeting-notes app that records, transcribes, and summarizes meetings on your own computer without a meeting bot (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1239)) | `App` | 5.4k | [github.com/FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) |
 
 ## Agent Memory, Wikis & Context
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **claude-mem** | Summarizes session work and restores only relevant context in future sessions to mitigate context loss. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 124.2k | [github.com/thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) |
-| **OpenViking** | Dedicated context database designed for AI agents to store and retrieve long-term memory systematically. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=848)) | `Framework/Harness` | 44.1k | [github.com/volcengine/OpenViking](https://github.com/volcengine/OpenViking) |
-| **Hindsight** | Memory system that accumulates past agent sessions and reflections to inform later decisions; the repo moved to hindsightai/hindsight when Vectorize renamed itself Hindsight AI (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1232)) | `Framework/Harness` | 76.5k | [github.com/hindsightai/hindsight](https://github.com/hindsightai/hindsight) |
-| **context-mode** | MCP plugin that keeps coding-agent tool output in a local sandbox and SQLite FTS5 index to cut context-window use (Elastic License 2.0, not an OSI open-source license). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1212)) | `Tool/CLI` | 44.5k | [github.com/mksglu/context-mode](https://github.com/mksglu/context-mode) |
-| **WeKnora** | Open-source Tencent platform that turns internal documents into an interlinked wiki maintained by agents. | `App` | 40k | [github.com/Tencent/WeKnora](https://github.com/Tencent/WeKnora) |
+| **claude-mem** | Summarizes session work and restores only relevant context in future sessions to mitigate context loss. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Tool/CLI` | 124.4k | [github.com/thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) |
+| **OpenViking** | Dedicated context database designed for AI agents to store and retrieve long-term memory systematically. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=848)) | `Framework/Harness` | 44.2k | [github.com/volcengine/OpenViking](https://github.com/volcengine/OpenViking) |
+| **Hindsight** | Memory system that accumulates past agent sessions and reflections to inform later decisions; the repo moved to hindsightai/hindsight when Vectorize renamed itself Hindsight AI (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1232)) | `Framework/Harness` | 76.8k | [github.com/hindsightai/hindsight](https://github.com/hindsightai/hindsight) |
+| **context-mode** | MCP plugin that keeps coding-agent tool output in a local sandbox and SQLite FTS5 index to cut context-window use (Elastic License 2.0, not an OSI open-source license). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1212)) | `Tool/CLI` | 45k | [github.com/mksglu/context-mode](https://github.com/mksglu/context-mode) |
+| **WeKnora** | Open-source Tencent platform that turns internal documents into an interlinked wiki maintained by agents. | `App` | 40.2k | [github.com/Tencent/WeKnora](https://github.com/Tencent/WeKnora) |
 | **Semantica** | Graph-based memory infrastructure allowing AI agents to recall context while tracking source provenance. | `Framework/Harness` | - | [github.com/semantica-ai](https://github.com/semantica-ai) |
-| **NVIDIA Auto-Ontology** | Open-source framework that compiles database schemas and business terms into an ontology for reliable natural-language Text-to-SQL. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 21k | [github.com/NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) |
-| **Headroom** | Library, local proxy, and MCP server that compresses tool outputs, logs, JSON, and RAG chunks before they reach the LLM to cut input tokens (Apache-2.0; savings are the maintainers' own benchmarks). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Library` | 82.6k | [github.com/headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) |
-| **Knowledge Wiki (Anthropic Quickstart)** | Anthropic's Managed Agents reference notebook (MIT) that reads a document set once into a markdown knowledge wiki keeping sources and conflicts, then lets a small model answer read-only (cost savings are Anthropic's own benchmark figures). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1198)) | `Resource/Guide` | 22.8k | [github.com/anthropics/claude-quickstart...](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) |
+| **NVIDIA Auto-Ontology** | Open-source framework that compiles database schemas and business terms into an ontology for reliable natural-language Text-to-SQL. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Framework/Harness` | 21.1k | [github.com/NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) |
+| **Headroom** | Library, local proxy, and MCP server that compresses tool outputs, logs, JSON, and RAG chunks before they reach the LLM to cut input tokens (Apache-2.0; savings are the maintainers' own benchmarks). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Library` | 82.7k | [github.com/headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) |
+| **Knowledge Wiki (Anthropic Quickstart)** | Anthropic's Managed Agents reference notebook (MIT) that reads a document set once into a markdown knowledge wiki keeping sources and conflicts, then lets a small model answer read-only (cost savings are Anthropic's own benchmark figures). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1198)) | `Resource/Guide` | 22.9k | [github.com/anthropics/claude-quickstart...](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) |
+| **Agent Memory** | Long-term memory runtime where Claude Code and Codex share decision records through one local Markdown folder without API keys, with one-line summary search to save tokens (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1265)) | `Tool/CLI` | 3.1k | [github.com/tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory) |
 
 ## Web Scraping, Research & Automation
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **Agent-Reach** | Multi-platform web reader letting agents fetch content from X (Twitter), Reddit, YouTube, and web pages without paid APIs. | `Tool/CLI` | 123.7k | [github.com/Panniantong/agent-reach](https://github.com/Panniantong/agent-reach) |
-| **Firecrawl** | Agent-oriented web scraping and crawling tool converting websites into clean LLM-ready markdown and structured data. | `Tool/CLI` | 224.1k | [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) |
-| **Scrapling** | Adaptive Python web crawler that relocates target elements when page structures change (MCP supported; follow site terms). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Library` | 110.6k | [github.com/D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) |
-| **last30days-skill** | Research skill that gathers the past 30 days of discussions across Reddit, X, YouTube, and Hacker News into a single summary. | `Skill` | 87.7k | [github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
+| **Agent-Reach** | Multi-platform web reader letting agents fetch content from X (Twitter), Reddit, YouTube, and web pages without paid APIs. | `Tool/CLI` | 128k | [github.com/Panniantong/agent-reach](https://github.com/Panniantong/agent-reach) |
+| **Firecrawl** | Agent-oriented web scraping and crawling tool converting websites into clean LLM-ready markdown and structured data. | `Tool/CLI` | 224.8k | [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) |
+| **Scrapling** | Adaptive Python web crawler that relocates target elements when page structures change (MCP supported; follow site terms). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Library` | 110.8k | [github.com/D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) |
+| **last30days-skill** | Research skill that gathers the past 30 days of discussions across Reddit, X, YouTube, and Hacker News into a single summary. | `Skill` | 88.3k | [github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
 | **NotebookLM Skill (NotebookLM-PI)** | Skill integrating Google NotebookLM research workflows directly into the Claude Code terminal. (The repo has been archived since 2026-09-10.) | `Skill` | 7.8k | [github.com/PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) |
 
 ## Marketing, SEO & Business Workflows
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **marketingskills** | Collection of 50+ agent skills for marketers covering CRO, copywriting, and SEO. | `Skill` | 68.5k | [github.com/coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
-| **claude-seo** | SEO and GEO (Generative Engine Optimization) audit plugin for Claude Code covering technical SEO, schema, and exposure checks. | `Skill` | 36.9k | [github.com/AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) |
+| **marketingskills** | Collection of 50+ agent skills for marketers covering CRO, copywriting, and SEO. | `Skill` | 69k | [github.com/coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
+| **claude-seo** | SEO and GEO (Generative Engine Optimization) audit plugin for Claude Code covering technical SEO, schema, and exposure checks. | `Skill` | 37.1k | [github.com/AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) |
 | **open-seo** | Open-source automated website SEO auditing tool. | `Tool/CLI` | - | [github.com/open-seo](https://github.com/open-seo) |
-| **anthropics/knowledge-work-plugins** | Official Anthropic plugins supporting non-engineering roles such as sales, legal, and operations. | `Skill` | 38.6k | [github.com/anthropics/knowledge-work-pl...](https://github.com/anthropics/knowledge-work-plugins) |
+| **anthropics/knowledge-work-plugins** | Official Anthropic plugins supporting non-engineering roles such as sales, legal, and operations. | `Skill` | 38.7k | [github.com/anthropics/knowledge-work-pl...](https://github.com/anthropics/knowledge-work-plugins) |
 
 ## Finance, Budgeting & Data Analysis
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
 | **anthropics/financial-services** | Official Anthropic agent suite tailored for investment banking and asset management workflows. | `Skill` | 42.3k | [github.com/anthropics/financial-services](https://github.com/anthropics/financial-services) |
-| **Sure (we-promise/sure)** | Self-hosted open-source personal finance and budgeting web app (community continuation of Maybe Finance). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `App` | 19.7k | [github.com/we-promise/sure](https://github.com/we-promise/sure) |
-| **daily_stock_analysis** | Automated pipeline collecting stock quotes and news for LLM-generated reports sent via email or messenger (educational reference only). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | 78.8k | [github.com/ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) |
-| **Vibe-Trading** | Open-source personal trading agent framework supporting natural-language strategy design, backtesting, and simulation. | `Framework/Harness` | 43.8k | [github.com/HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) |
+| **Sure (we-promise/sure)** | Self-hosted open-source personal finance and budgeting web app (community continuation of Maybe Finance). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `App` | 19.8k | [github.com/we-promise/sure](https://github.com/we-promise/sure) |
+| **daily_stock_analysis** | Automated pipeline collecting stock quotes and news for LLM-generated reports sent via email or messenger (educational reference only). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1168)) | `Tool/CLI` | 78.9k | [github.com/ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) |
+| **Vibe-Trading** | Open-source personal trading agent framework supporting natural-language strategy design, backtesting, and simulation. | `Framework/Harness` | 44.5k | [github.com/HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) |
 | **Kronos** | Research model trained on financial charts to forecast price movements (not intended for live trading). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1155)) | `Model` | 50.7k | [github.com/shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) |
 | **Google TimesFM** | Pretrained foundation model from Google Research dedicated to time-series forecasting. | `Model` | 36.7k | [github.com/google-research/timesfm](https://github.com/google-research/timesfm) |
 
@@ -82,16 +83,16 @@
 
 | Name | Description | Type | ⭐ Stars | URL |
 |---|---|---|---:|---|
-| **JobFinderOS (AI Job Search)** | AI job-search assistant running in Claude Code to score listings, tailor resumes, and prep for interviews. | `Skill` | 247 | [github.com/matthewprice/JobFinderOS](https://github.com/matthewprice/JobFinderOS) |
+| **JobFinderOS (AI Job Search)** | AI job-search assistant running in Claude Code to score listings, tailor resumes, and prep for interviews. | `Skill` | 248 | [github.com/matthewprice/JobFinderOS](https://github.com/matthewprice/JobFinderOS) |
 | **Block Buzz** | Collaboration platform by Block where humans and AI agents work together in shared channels. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=851)) | `App` | - | [github.com/block](https://github.com/block) |
 | **Macro Workspace** | Unified workspace combining email, chat, docs, tasks, and agents backed by shared AI memory. ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1153)) | `App` | - | [github.com/macro-org](https://github.com/macro-org) |
 | **ha-mcp (Home Assistant MCP)** | MCP server connecting Home Assistant to Claude or ChatGPT for natural-language smart-home control and automation. | `MCP` | 8.6k | [github.com/homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) |
 | **AIRI** | Self-hosted open-source AI companion supporting real-time voice chat and playing Minecraft. | `App` | 52.6k | [github.com/moeru-ai/airi](https://github.com/moeru-ai/airi) |
-| **WorldMonitor** | Open-source 3D globe dashboard visualizing 65+ live global API feeds (AGPL). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1232)) | `App` | 96.2k | [github.com/koala73/worldmonitor](https://github.com/koala73/worldmonitor) |
-| **God's Eye View** | Browser-based 3D globe viewer displaying real-time aircraft, ship, satellite, and traffic data. | `App` | 70.2k | [github.com/bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) |
-| **AI Job Search** | Local job-search framework built on Claude Code and LaTeX that evaluates postings, tailors CVs and cover letters, and preps interviews (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Tool/CLI` | 77.1k | [github.com/ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) |
-| **LangBot** | Open-source bot platform that connects AI agents, workflows, knowledge bases, and plugins to Discord, Slack, LINE, Telegram, WeChat, and other messengers (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-cybersecurity-perplexity-attack-decepticon-github-trending-dec-2nd/)) | `Framework/Harness` | 27.2k | [github.com/langbot-app/LangBot](https://github.com/langbot-app/LangBot) |
-| **Rusty Teams** | Unofficial lightweight Microsoft Teams client written in Rust, with Korean support and coding-agent draft integration (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1237)) | `App` | 3.9k | [github.com/danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) |
+| **WorldMonitor** | Open-source 3D globe dashboard visualizing 65+ live global API feeds (AGPL). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1232)) | `App` | 96.3k | [github.com/koala73/worldmonitor](https://github.com/koala73/worldmonitor) |
+| **God's Eye View** | Browser-based 3D globe viewer displaying real-time aircraft, ship, satellite, and traffic data. | `App` | 70.4k | [github.com/bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) |
+| **AI Job Search** | Local job-search framework built on Claude Code and LaTeX that evaluates postings, tailors CVs and cover letters, and preps interviews (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/github-trending-ai-open-source-top-10-oct-21-2026/)) | `Tool/CLI` | 77.3k | [github.com/ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) |
+| **LangBot** | Open-source bot platform that connects AI agents, workflows, knowledge bases, and plugins to Discord, Slack, LINE, Telegram, WeChat, and other messengers (Apache-2.0). ([Deep Dive (KR)](https://godstale.mycafe24.com/ai-cybersecurity-perplexity-attack-decepticon-github-trending-dec-2nd/)) | `Framework/Harness` | 27.6k | [github.com/langbot-app/LangBot](https://github.com/langbot-app/LangBot) |
+| **Rusty Teams** | Unofficial lightweight Microsoft Teams client written in Rust, with Korean support and coding-agent draft integration (MIT). ([Deep Dive (KR)](https://godstale.mycafe24.com/?p=1237)) | `App` | 4.1k | [github.com/danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) |
 
 ---
 

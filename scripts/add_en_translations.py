@@ -11,6 +11,10 @@ DATA_FILE = ROOT / "data" / "tools.json"
 
 TRENDS_EN = [
     (
+        "MCP Bridges Spread to 3D, CAD & Game Engines: Epic's Official Unreal Plugin, Blender MCP & RhinoMCP",
+        "MCP bridges that let coding agents operate 3D, CAD, and game engine software directly are multiplying. Epic Games built an MCP server into Unreal Engine 5.8+ and published an official Claude Code skill plugin (MIT), and in architecture RhinoMCP (MIT) draws plans inside Rhino 8. Blender MCP is a community project (GPL-3.0), Rhino and Unreal need setup first, and architectural drawings still need a professional to check code and permit rules.",
+    ),
+    (
         "Looped Transformers Reach Open Weights: Inkling 2 Mini, Sabi Noema 1.5 & GLM-5.4",
         "Looped transformers, which pass some middle layers through the model several times to add compute depth without adding parameters, are now showing up in open-weight models. Inkling 2 Mini repeats 12 of its 24 layers three times for a 48-layer effect (Apache-2.0), Sabi Noema 1.5 applies LoopRes (R=2) to Qwen3.8-27B, and GLM-5.4 repeats 28 of its 78 layers twice for a 106-layer depth. Standard inference engines can skip the repeated pass and need a patch, GLM-5.4 is about 780 GB under a custom license, and the benchmark figures are the developers' own measurements.",
     ),
@@ -21,10 +25,6 @@ TRENDS_EN = [
     (
         "A 35B MoE That Fits in 16GB VRAM: GSQ and RCO Low-Bit Quantization",
         "ISTA DASLab compressed Qwen4-35B-A3B to an average of 3.25 bits (IQ3_XXS) in GGUF with GSQ and RCO and released it under Apache-2.0; the GPU-resident size is 14.03 GB. The model card's five-benchmark average is 100.2% of the BF16 original, which is within measurement error, and the large n-gram table is read from SSD. Reported tokens per second come from the video presenter's machine and vary by hardware; the GSQ and RCO code is released too.",
-    ),
-    (
-        "Agent Cloud Sandboxes: Daytona, E2B, Modal, Cloudflare, Vercel & AWS Compete",
-        "Sandbox services that run agent-written code in isolated virtual computers keep reporting larger numbers. Daytona, E2B, and Modal have announced annualized revenue or valuations, while Cloudflare, Vercel, and AWS AgentCore compete on microVM isolation, snapshots, and billing that skips idle wait time. Compare start-up speed, isolation level, snapshot support, and idle billing, and note that annualized revenue is a run-rate figure and that Daytona has stopped maintaining its open-source repo.",
     ),
 ]
 

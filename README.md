@@ -7,9 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-404-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--26-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-423-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--28-orange?style=flat-square)
 
-> ⭐ GitHub star counts as of `2026-12-26` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
+> ⭐ GitHub star counts as of `2026-12-28` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -22,10 +22,10 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 ## 🔥 Latest AI Agent Trends
 
+- **MCP Bridges Spread to 3D, CAD & Game Engines: Epic's Official Unreal Plugin, Blender MCP & RhinoMCP**: MCP bridges that let coding agents operate 3D, CAD, and game engine software directly are multiplying. Epic Games built an MCP server into Unreal Engine 5.8+ and published an official Claude Code skill plugin (MIT), and in architecture RhinoMCP (MIT) draws plans inside Rhino 8. Blender MCP is a community project (GPL-3.0), Rhino and Unreal need setup first, and architectural drawings still need a professional to check code and permit rules. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1262)
 - **Looped Transformers Reach Open Weights: Inkling 2 Mini, Sabi Noema 1.5 & GLM-5.4**: Looped transformers, which pass some middle layers through the model several times to add compute depth without adding parameters, are now showing up in open-weight models. Inkling 2 Mini repeats 12 of its 24 layers three times for a 48-layer effect (Apache-2.0), Sabi Noema 1.5 applies LoopRes (R=2) to Qwen3.8-27B, and GLM-5.4 repeats 28 of its 78 layers twice for a 106-layer depth. Standard inference engines can skip the repeated pass and need a patch, GLM-5.4 is about 780 GB under a custom license, and the benchmark figures are the developers' own measurements. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1242)
 - **Computer-Use Agent Race: Gemini (Mac) & Skydive vs Freefall, DeskDive & NOCA**: Computer-use agents that look at the screen and operate apps with mouse and keyboard are arriving at once from commercial and open-source sides. Google made its Mac feature free for personal accounts in four countries including Korea on December 15 (English only for now), while OpenAI Skydive is limited to paid plans. The open-source alternatives Freefall (MIT), DeskDive (single Rust binary), and NVIDIA NOCA (three-layer isolation, early v0.0.2) have unsigned installers or are experimental, so download Freefall only from official releases to avoid impostor sites and run NOCA only inside an isolated virtual machine. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1235)
 - **A 35B MoE That Fits in 16GB VRAM: GSQ and RCO Low-Bit Quantization**: ISTA DASLab compressed Qwen4-35B-A3B to an average of 3.25 bits (IQ3_XXS) in GGUF with GSQ and RCO and released it under Apache-2.0; the GPU-resident size is 14.03 GB. The model card's five-benchmark average is 100.2% of the BF16 original, which is within measurement error, and the large n-gram table is read from SSD. Reported tokens per second come from the video presenter's machine and vary by hardware; the GSQ and RCO code is released too. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1222)
-- **Agent Cloud Sandboxes: Daytona, E2B, Modal, Cloudflare, Vercel & AWS Compete**: Sandbox services that run agent-written code in isolated virtual computers keep reporting larger numbers. Daytona, E2B, and Modal have announced annualized revenue or valuations, while Cloudflare, Vercel, and AWS AgentCore compete on microVM isolation, snapshots, and billing that skips idle wait time. Compare start-up speed, isolation level, snapshot support, and idle billing, and note that annualized revenue is a run-rate figure and that Daytona has stopped maintaining its open-source repo. — [Deep Dive (KR)](https://godstale.mycafe24.com/ai-agent-cloud-sandbox-infrastructure-comparison-guide/)
 
 ## 📖 Claude Code Usage Guides & Changelog Handbook
 
@@ -44,11 +44,11 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 112 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
-| ⚡ **Productivity, Collaboration & Business** | 46 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
-| 🎨 **Media, Design & Creative** | 86 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
-| 🎮 **Game Dev & Assets** | 48 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
-| 📚 **Education, Learning & Research** | 22 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
+| 💻 **Coding & Dev Workflows** | 121 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| ⚡ **Productivity, Collaboration & Business** | 47 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
+| 🎨 **Media, Design & Creative** | 93 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
+| 🎮 **Game Dev & Assets** | 49 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
+| 📚 **Education, Learning & Research** | 23 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
 | 🖥️ **Local AI, Serving & Infrastructure** | 76 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 14 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
@@ -57,7 +57,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (112)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (121)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -175,11 +175,20 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **RSCode** | Open-source code editor reimplemented in Rust, aiming to stay compatible with existing VS Code settings and extensions (Apache-2.0). | [Link](https://github.com/rokartur/rscode) |
 | **Agent Theater** | Plugin that reads Claude Code's local work logs and shows them as a live 2D pixel-art stage (PolyForm Internal Use 1.0.0, internal use only). | [Link](https://github.com/tarqmamdouh/agent-theater) |
 | **claude-image-view** | Mod that shows pasted images as thumbnails in the terminal Claude Code input instead of an [Image #1] placeholder (MIT). | [Link](https://github.com/jarrodwatts/claude-image-view) |
+| **Pi** | Minimal AI agent toolkit with a unified LLM API, agent loop, TUI, and coding agent CLI (MIT). Access controls are light, so run it in an isolated environment on PCs holding sensitive files. | [Link](https://github.com/earendil-works/pi) |
+| **OpenClaw** | Personal AI assistant that runs on your own PC and handles tasks through 20+ messengers and scheduled jobs (MIT). Prompts go to the connected LLM provider, so limit folder and account permissions first. | [Link](https://github.com/openclaw/openclaw) |
+| **Mobile Dive** | Standalone iOS app that brings Skydive-style screen-aware control to the iPhone, using Apple CoreDevice and a local VPN for voice-driven app search and map directions (Apache-2.0). | [Link](https://github.com/PallavAg/mobile-dive) |
+| **Reverse API Engineer** | Analyzes the network traffic of a normal browsing session to generate typed Python or TypeScript API clients and MCP server code (MIT). Check the target site's automated-access terms first. | [Link](https://github.com/kalil0321/reverse-api-engineer) |
+| **Obscura** | Headless browser for AI agents and scraping, rebuilt in Rust and V8 with built-in CDP (Playwright, Puppeteer) and MCP support (Apache-2.0). Screenshot rendering mode costs more memory and time. | [Link](https://github.com/h4ckf0r0day/obscura) |
+| **300 Free Resource Websites** | Curated list of 300 free websites across 19 fields such as design, development, and security, with link status plus sign-up and watermark conditions noted for each (no license stated). | [Link](https://github.com/Moh4696/300-free-resource-websites) |
+| **Agentic Awesome Skills** | Collection of 4,009+ reusable agent skills with AAS Core, which analyzes a project and installs only the skills it needs (MIT). External skills can contain scripts, so review before installing. | [Link](https://github.com/sickn33/agentic-awesome-skills) |
+| **Cost X-Ray** | Local proxy diagnostic that shows what Claude Code and Codex actually send to the API and how much each built-in tool, MCP server, skill, and conversation costs in tokens and dollars (MIT, macOS and Linux). | [Link](https://github.com/tigerless-labs/cost-xray) |
+| **Blood** | Experimental programming language from the OpenCode team (Anomaly) designed for AI coding agents as primary users, with roughly 0.2-second incremental checks and automatic shrinking of failing inputs (MIT, early stage). | [Link](https://github.com/anomalyco/blood) |
 
 </details>
 
 <details>
-<summary><strong>⚡ Productivity, Collaboration & Business (46)</strong> — click to expand</summary>
+<summary><strong>⚡ Productivity, Collaboration & Business (47)</strong> — click to expand</summary>
 
 👉 [Open full category page (`02-productivity-and-business/README.md`)](02-productivity-and-business/README.md)
 
@@ -231,11 +240,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **anarlog** | Open-source Rust meeting-notes app that records, transcribes, and summarizes local audio directly, with no meeting-room bot (MIT). | [Link](https://github.com/fastrepl/anarlog) |
 | **Yogurt** | Free local AI meeting-notes app that records, transcribes, and summarizes meetings on your own computer without a meeting bot (MIT). | [Link](https://github.com/FrigadeHQ/yogurt) |
 | **Rusty Teams** | Unofficial lightweight Microsoft Teams client written in Rust, with Korean support and coding-agent draft integration (MIT). | [Link](https://github.com/danieldaeschle/rusty-teams) |
+| **Agent Memory** | Long-term memory runtime where Claude Code and Codex share decision records through one local Markdown folder without API keys, with one-line summary search to save tokens (MIT). | [Link](https://github.com/tigerless-labs/agent-memory) |
 
 </details>
 
 <details>
-<summary><strong>🎨 Media, Design & Creative (86)</strong> — click to expand</summary>
+<summary><strong>🎨 Media, Design & Creative (93)</strong> — click to expand</summary>
 
 👉 [Open full category page (`03-media-and-creative/README.md`)](03-media-and-creative/README.md)
 
@@ -327,11 +337,18 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Google GNM** | Commercially usable Apache-2.0 3D parametric human model (GNM Head and Body previews) with a monocular expression-inference stack (Generative aNthropometric Model). | [Link](https://github.com/google/GNM) |
 | **React Three Rapier** | Rapier physics-engine wrapper that adds collisions, gravity, and friction to React Three Fiber 3D scenes (MIT). | [Link](https://github.com/pmndrs/react-three-rapier) |
 | **MengTo Skills** | Agent skills released by designer MengTo for apps, games, web VFX, and UI (MIT). | [Link](https://github.com/MengTo/Skills) |
+| **RhinoMCP** | Open-source bridge that connects Rhino 8 to AI agents such as Claude Code over MCP so they can draw and edit 2D plans and 3D geometry with Python scripts (MIT). | [Link](https://github.com/jingcheng-chen/rhinomcp) |
+| **Higgsfield MCP** | Higgsfield's hosted MCP and CLI integration for calling image and video generation models in plain language from Claude, ChatGPT, and Claude Code (Higgsfield account sign-in required). | [Link](https://higgsfield.ai/mcp) |
+| **NVIDIA Audio2Face-3D** | NVIDIA's open-source collection of models, SDK, and samples that turns speech audio into ARKit-compatible blendshape lip-sync and facial animation (the SDK is MIT). | [Link](https://github.com/NVIDIA/Audio2Face-3D) |
+| **transitions.dev** | Library of 66 web UI motion transitions (51 free) with an agent skill for live edit and undo. No standard license file and some parts are paid, so check usage terms. | [Link](https://github.com/Jakubantalik/transitions.dev) |
+| **Open UI (21ar)** | Curated collection of 2,400+ UI interaction videos from 500+ real apps with implementation guides (DESIGN.md); no license stated. Not the same project as the OpenUI generative UI framework by thesysdev. | [Link](https://github.com/21ar/open-ui) |
+| **Google DemoLab** | Skills, prompts, and scripts from the Gemini team for building interactive demo sites, including nano-banana-parallax (4K 2.5D parallax pages) plus research, visualization, and design skills (Apache-2.0). | [Link](https://github.com/google-gemini/demolab) |
+| **NVIDIA NanoCode2Video (Nanolize)** | NVIDIA Research project where an AI writes Blender and other 3D code, checks its own renders, and fixes them to produce editable 3D video, plus a skill that cuts model cost (Apache-2.0). | [Link](https://github.com/NVlabs/nanolize) |
 
 </details>
 
 <details>
-<summary><strong>🎮 Game Dev & Assets (48)</strong> — click to expand</summary>
+<summary><strong>🎮 Game Dev & Assets (49)</strong> — click to expand</summary>
 
 👉 [Open full category page (`04-game-dev/README.md`)](04-game-dev/README.md)
 
@@ -385,11 +402,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **GODOT-VFX-LIBRARY** | Library for Godot 4 action games with 35+ particle effects, 17+ shaders, and screen-shake and freeze-frame managers (MIT). | [Link](https://github.com/haowg/GODOT-VFX-LIBRARY) |
 | **PixelForge AI** | Studio combining 244 procedural pixelfx pixel VFX, a local MCP brush, and export to Unity, Godot 4, Phaser, and Aseprite (AGPL-3.0). | [Link](https://github.com/Suturobery/pixelforge-ai) |
 | **VFXKit Lite** | Free sample effect pack for Godot 4 with three skill effects (slash, hit, lightning) in modern, toon, and PSX styles (itch.io). | [Link](https://guardianhatch.itch.io/vfxkit-lite) |
+| **Unreal Engine Skills for Claude Code** | Official Epic Games skill plugin for Claude Code that drives the Unreal Engine 5.8+ built-in MCP server (30+ toolsets) for actor placement, Blueprints, materials, and Niagara VFX (MIT). | [Link](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) |
 
 </details>
 
 <details>
-<summary><strong>📚 Education, Learning & Research (22)</strong> — click to expand</summary>
+<summary><strong>📚 Education, Learning & Research (23)</strong> — click to expand</summary>
 
 👉 [Open full category page (`05-education-and-research/README.md`)](05-education-and-research/README.md)
 
@@ -417,6 +435,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **OpenAI Math Repository** | OpenAI archive of mathematics research papers and proof attempts (Apache-2.0). | [Link](https://github.com/openai/math) |
 | **Rattle** | Anthropic research preview of a Rust-like dependently typed language, the AnTT proof assistant, and an x86-64 formal model (Apache-2.0; README states it is unmaintained and not security-audited, so do not use in production). | [Link](https://github.com/anthropics/rattle) |
 | **lm_understand-logs** | Repo with the full experiment logs and reproduction code for MIT CSAIL's Weight-Space Programming study ('LLMs can natively read & write neural network weights'); three licenses are mixed, logs are CC BY 4.0. | [Link](https://github.com/RikiyaT/lm_understand-logs) |
+| **prompts.chat** | Open-source prompt platform that grew out of Awesome ChatGPT Prompts, with variable templates, skills, MCP integration, and self-hosting for teams (no standard license file). | [Link](https://github.com/f/prompts.chat) |
 
 </details>
 
