@@ -7,9 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-423-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--28-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-423-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--29-orange?style=flat-square)
 
-> ⭐ GitHub star counts as of `2026-12-28` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
+> ⭐ GitHub star counts as of `2026-12-29` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -305,7 +305,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **ArtReveal** | 3D generation model creating articulated furniture assets with interactive doors and drawers that actually open and close. | [Link](https://learnsyslab.github.io/artreveal/) |
 | **SAFE-Hair** | Strand-level 3D hair reconstruction model generating detailed individual hair strands from portrait photographs. | [Link](https://safe-hair.github.io/) |
 | **GaussianDiT** | 3D scene generation model combining Gaussian Splatting and Diffusion Transformers to synthesize complete 3D rooms. | [Link](https://gaussiandit.github.io/) |
-| **Sculta (formerly Forma)** | Ultra-light headless 3D modeling engine, CLI, and MCP server written in pure Rust for AI agents, with a declarative pipe language and semantic selectors; also runnable as the sculta-3d WebAssembly npm package (GPL-3.0). | [Link](https://github.com/wrong-nebula/sculta) |
+| **Sculta (formerly Forma)** | Ultra-light headless 3D modeling engine, CLI, and MCP server written in pure Rust for AI agents, with a declarative pipe language and semantic selectors; also runnable as the sculta-3d WebAssembly npm package (MIT; relicensed from GPL-3.0). | [Link](https://github.com/wrong-nebula/sculta) |
 | **OpenDesign** | Local-first open-source collaborative AI design workspace from nexu-io, the makers of OpenGame, for creating motion, prototypes, websites, and videos with agents (Apache-2.0). | [Link](https://github.com/nexu-io/open-design) |
 | **Cohere Transcribe 2** | Apache 2.0 2B open-weight speech recognition (ASR) model covering 14 languages including Korean, with 10ms word timestamps, forced alignment, and Verbatim/Clean modes. | [Link](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
 | **Cohere Transcribe 2 Nano** | Lightweight Apache 2.0 ASR model at 450M parameters (one quarter the size of the original) with 14 languages, timestamps, and fast vLLM throughput of 8,120 RTFx. | [Link](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) |

@@ -7,9 +7,9 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-423-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--28-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-423-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--29-orange?style=flat-square)
 
-> ⭐ GitHub 스타 수 기준일: `2026-12-28` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
+> ⭐ GitHub 스타 수 기준일: `2026-12-29` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -305,7 +305,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **ArtReveal** | 문과 서랍을 실제로 여닫을 수 있는 관절형(Articulated) 가구 3D 모델을 생성하는 연구 모델. | [링크](https://learnsyslab.github.io/artreveal/) |
 | **SAFE-Hair** | 인물 사진에서 머리카락을 한 올 단위(Strand-level) 3D 구조로 정밀 복원하는 3D 헤어 생성 모델. | [링크](https://safe-hair.github.io/) |
 | **GaussianDiT** | 3D Gaussian Splatting과 Diffusion Transformer로 방 하나 전체를 통째로 3D 씬으로 생성하는 모델. | [링크](https://gaussiandit.github.io/) |
-| **Sculta (구 Forma)** | AI 에이전트를 위해 순수 Rust로 만든 초경량 헤드리스 3D 모델링 엔진·CLI·MCP 서버. 선언적 파이프 언어와 의미 기반 선택자를 쓰며, npm 패키지 sculta-3d(WASM)로도 실행 가능 (GPL-3.0). | [링크](https://github.com/wrong-nebula/sculta) |
+| **Sculta (구 Forma)** | AI 에이전트를 위해 순수 Rust로 만든 초경량 헤드리스 3D 모델링 엔진·CLI·MCP 서버. 선언적 파이프 언어와 의미 기반 선택자를 쓰며, npm 패키지 sculta-3d(WASM)로도 실행 가능 (MIT, 이전 GPL-3.0에서 변경). | [링크](https://github.com/wrong-nebula/sculta) |
 | **OpenDesign** | OpenGame을 만든 nexu-io의 로컬 우선 오픈소스 협업 AI 디자인 워크스페이스. 모션·프로토타입·웹사이트·영상 등을 에이전트와 함께 제작 (Apache-2.0). | [링크](https://github.com/nexu-io/open-design) |
 | **Cohere Transcribe 2** | 한국어 포함 14개 언어, 10ms 단어 타임스탬프, 강제 정렬, Verbatim/Clean 모드를 지원하는 Apache 2.0 2B 오픈웨이트 음성인식(ASR) 모델. | [링크](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
 | **Cohere Transcribe 2 Nano** | 450M 파라미터 크기로 원본 대비 1/4 용량에서 14개 언어 인식과 타임스탬프·vLLM 8,120 RTFx 고속 처리를 지원하는 경량 Apache 2.0 ASR 모델. | [링크](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) |
