@@ -7,9 +7,9 @@
 A curated, domain-organized directory of the latest open-source repositories, agent skills, MCP servers, desktop apps, libraries, and learning resources for AI coding agents (Claude Code, Codex, Gemini, etc.).  
 Every entry follows a clean **`[Name, Description, URL]`** schema with plain, concise explanations.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-423-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--29-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-427-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--30-orange?style=flat-square)
 
-> ⭐ GitHub star counts as of `2026-12-29` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
+> ⭐ GitHub star counts as of `2026-12-30` (refreshed by `scripts/update_stars.py`). The web app can sort by **Popular** and **Rising this week**.
 
 ## 🔍 Search Tools
 
@@ -22,10 +22,10 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 ## 🔥 Latest AI Agent Trends
 
+- **Three Checks Before Switching On an Agent Tool: Access, Data Egress & License (srt, NOCA, Anarlog, MLflow)**: This week's GitHub trending list shows the same pre-flight checks for agent tools. Anthropic srt (Apache-2.0, beta) blocks file writes and network access but allows reads everywhere by default, so you must set denyRead yourself, and NVIDIA NOCA (v0.0.2) uses the logged-in account's rights on the target machine, so attach it to a blank virtual machine. Anarlog can send meeting content out if only one of its transcription and summary models is local, MLflow ships with anonymous telemetry on, and the Deep-Live-Cam model is for non-commercial research only. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1268)
 - **MCP Bridges Spread to 3D, CAD & Game Engines: Epic's Official Unreal Plugin, Blender MCP & RhinoMCP**: MCP bridges that let coding agents operate 3D, CAD, and game engine software directly are multiplying. Epic Games built an MCP server into Unreal Engine 5.8+ and published an official Claude Code skill plugin (MIT), and in architecture RhinoMCP (MIT) draws plans inside Rhino 8. Blender MCP is a community project (GPL-3.0), Rhino and Unreal need setup first, and architectural drawings still need a professional to check code and permit rules. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1262)
 - **Looped Transformers Reach Open Weights: Inkling 2 Mini, Sabi Noema 1.5 & GLM-5.4**: Looped transformers, which pass some middle layers through the model several times to add compute depth without adding parameters, are now showing up in open-weight models. Inkling 2 Mini repeats 12 of its 24 layers three times for a 48-layer effect (Apache-2.0), Sabi Noema 1.5 applies LoopRes (R=2) to Qwen3.8-27B, and GLM-5.4 repeats 28 of its 78 layers twice for a 106-layer depth. Standard inference engines can skip the repeated pass and need a patch, GLM-5.4 is about 780 GB under a custom license, and the benchmark figures are the developers' own measurements. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1242)
 - **Computer-Use Agent Race: Gemini (Mac) & Skydive vs Freefall, DeskDive & NOCA**: Computer-use agents that look at the screen and operate apps with mouse and keyboard are arriving at once from commercial and open-source sides. Google made its Mac feature free for personal accounts in four countries including Korea on December 15 (English only for now), while OpenAI Skydive is limited to paid plans. The open-source alternatives Freefall (MIT), DeskDive (single Rust binary), and NVIDIA NOCA (three-layer isolation, early v0.0.2) have unsigned installers or are experimental, so download Freefall only from official releases to avoid impostor sites and run NOCA only inside an isolated virtual machine. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1235)
-- **A 35B MoE That Fits in 16GB VRAM: GSQ and RCO Low-Bit Quantization**: ISTA DASLab compressed Qwen4-35B-A3B to an average of 3.25 bits (IQ3_XXS) in GGUF with GSQ and RCO and released it under Apache-2.0; the GPU-resident size is 14.03 GB. The model card's five-benchmark average is 100.2% of the BF16 original, which is within measurement error, and the large n-gram table is read from SSD. Reported tokens per second come from the video presenter's machine and vary by hardware; the GSQ and RCO code is released too. — [Deep Dive (KR)](https://godstale.mycafe24.com/?p=1222)
 
 ## 📖 Claude Code Usage Guides & Changelog Handbook
 
@@ -44,12 +44,12 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 
 | Category | Count | What's Inside | Folder |
 |---|---:|---|---|
-| 💻 **Coding & Dev Workflows** | 121 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
-| ⚡ **Productivity, Collaboration & Business** | 47 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
-| 🎨 **Media, Design & Creative** | 93 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
+| 💻 **Coding & Dev Workflows** | 122 | Coding agent skills, multi-agent orchestration & harnesses, code review & knowledge graphs, browser/desktop automation, and dev CLIs | [`01-coding-and-dev/`](01-coding-and-dev/README.md) |
+| ⚡ **Productivity, Collaboration & Business** | 48 | Office & document automation, agent memory & wikis, meeting notes, web research, marketing/SEO, personal finance, and smart home | [`02-productivity-and-business/`](02-productivity-and-business/README.md) |
+| 🎨 **Media, Design & Creative** | 94 | AI video & motion graphics, voice (TTS/STT) & music, image/3D/CAD generation, web graphics, and anti-slop UI/UX design skills | [`03-media-and-creative/`](03-media-and-creative/README.md) |
 | 🎮 **Game Dev & Assets** | 49 | Godot & Bevy agent skills, 2D sprite sheet & pixel-art animation generators, pixel VFX libraries, and free game assets | [`04-game-dev/`](04-game-dev/README.md) |
 | 📚 **Education, Learning & Research** | 23 | Open AI curricula, personal AI tutors & classrooms, academic paper & scientific research pipelines, and prompt references | [`05-education-and-research/`](05-education-and-research/README.md) |
-| 🖥️ **Local AI, Serving & Infrastructure** | 76 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
+| 🖥️ **Local AI, Serving & Infrastructure** | 77 | Local LLM inference & fine-tuning engines, LLM gateways, ultra-light edge models, document parsing/OCR, and agent sandboxes | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.md) |
 | 🛡️ **Security, Reverse Engineering & OSINT** | 14 | Security audit skills & CLIs, skill malware scanners, reverse engineering & clean-room analysis, OSINT, and self-hosted auth | [`07-security-and-osint/`](07-security-and-osint/README.md) |
 
 ## 📋 Quick Browse
@@ -57,7 +57,7 @@ To search directly inside GitHub, press **`/`** on your keyboard or click a quic
 Expand any category below, or open its folder `README.md` for subcategory tables.
 
 <details>
-<summary><strong>💻 Coding & Dev Workflows (121)</strong> — click to expand</summary>
+<summary><strong>💻 Coding & Dev Workflows (122)</strong> — click to expand</summary>
 
 👉 [Open full category page (`01-coding-and-dev/README.md`)](01-coding-and-dev/README.md)
 
@@ -184,11 +184,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Agentic Awesome Skills** | Collection of 4,009+ reusable agent skills with AAS Core, which analyzes a project and installs only the skills it needs (MIT). External skills can contain scripts, so review before installing. | [Link](https://github.com/sickn33/agentic-awesome-skills) |
 | **Cost X-Ray** | Local proxy diagnostic that shows what Claude Code and Codex actually send to the API and how much each built-in tool, MCP server, skill, and conversation costs in tokens and dollars (MIT, macOS and Linux). | [Link](https://github.com/tigerless-labs/cost-xray) |
 | **Blood** | Experimental programming language from the OpenCode team (Anomaly) designed for AI coding agents as primary users, with roughly 0.2-second incremental checks and automatic shrinking of failing inputs (MIT, early stage). | [Link](https://github.com/anomalyco/blood) |
+| **MLflow** | Open-source AI engineering platform that traces agent and LLM app calls, tokens, and latency, and in v3.19.0 turns real traces into evaluation and regression datasets (Apache-2.0). Anonymous telemetry is on by default, so set MLFLOW_DISABLE_TELEMETRY=true on internal servers. | [Link](https://github.com/mlflow/mlflow) |
 
 </details>
 
 <details>
-<summary><strong>⚡ Productivity, Collaboration & Business (47)</strong> — click to expand</summary>
+<summary><strong>⚡ Productivity, Collaboration & Business (48)</strong> — click to expand</summary>
 
 👉 [Open full category page (`02-productivity-and-business/README.md`)](02-productivity-and-business/README.md)
 
@@ -241,11 +242,12 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Yogurt** | Free local AI meeting-notes app that records, transcribes, and summarizes meetings on your own computer without a meeting bot (MIT). | [Link](https://github.com/FrigadeHQ/yogurt) |
 | **Rusty Teams** | Unofficial lightweight Microsoft Teams client written in Rust, with Korean support and coding-agent draft integration (MIT). | [Link](https://github.com/danieldaeschle/rusty-teams) |
 | **Agent Memory** | Long-term memory runtime where Claude Code and Codex share decision records through one local Markdown folder without API keys, with one-line summary search to save tokens (MIT). | [Link](https://github.com/tigerless-labs/agent-memory) |
+| **Horizon** | Open-source AI news radar that gathers posts from Hacker News, Reddit, blogs, Bluesky, and GitHub Trending, scores them 0-10 with an LLM, merges duplicates, and writes a daily Markdown briefing (MIT, v2.1.0). A local Ollama model can be connected; scheduled delivery needs its own schedule and channel setup. | [Link](https://github.com/Thysrael/Horizon) |
 
 </details>
 
 <details>
-<summary><strong>🎨 Media, Design & Creative (93)</strong> — click to expand</summary>
+<summary><strong>🎨 Media, Design & Creative (94)</strong> — click to expand</summary>
 
 👉 [Open full category page (`03-media-and-creative/README.md`)](03-media-and-creative/README.md)
 
@@ -344,6 +346,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Open UI (21ar)** | Curated collection of 2,400+ UI interaction videos from 500+ real apps with implementation guides (DESIGN.md); no license stated. Not the same project as the OpenUI generative UI framework by thesysdev. | [Link](https://github.com/21ar/open-ui) |
 | **Google DemoLab** | Skills, prompts, and scripts from the Gemini team for building interactive demo sites, including nano-banana-parallax (4K 2.5D parallax pages) plus research, visualization, and design skills (Apache-2.0). | [Link](https://github.com/google-gemini/demolab) |
 | **NVIDIA NanoCode2Video (Nanolize)** | NVIDIA Research project where an AI writes Blender and other 3D code, checks its own renders, and fixes them to produce editable 3D video, plus a skill that cuts model cost (Apache-2.0). | [Link](https://github.com/NVlabs/nanolize) |
+| **Deep-Live-Cam** | Open-source program that swaps a face in a webcam feed or video in real time from a single photo (code AGPL-3.0; the core InsightFace model is for non-commercial research only). Real people's faces need consent and a deepfake label, and the Ultimate build in the releases tab is a paid sponsor track. | [Link](https://github.com/hacksider/Deep-Live-Cam) |
 
 </details>
 
@@ -440,7 +443,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 </details>
 
 <details>
-<summary><strong>🖥️ Local AI, Serving & Infrastructure (76)</strong> — click to expand</summary>
+<summary><strong>🖥️ Local AI, Serving & Infrastructure (77)</strong> — click to expand</summary>
 
 👉 [Open full category page (`06-local-ai-and-infra/README.md`)](06-local-ai-and-infra/README.md)
 
@@ -522,6 +525,7 @@ Expand any category below, or open its folder `README.md` for subcategory tables
 | **Arke** | Fast Windows file explorer built with Rust and GPUI (Linux beta available, AGPL-3.0). | [Link](https://github.com/Koimsurai/Arke) |
 | **TailRemote** | Tool that offers browser-based remote desktop over Tailscale or LAN through a 0.5 MB native host (AGPL-3.0). | [Link](https://github.com/LewisOrton/tailremote) |
 | **iDroid** | Experimental project that runs iOS and other software natively from a regular Android app, without rooting or emulation (GPL-3.0). | [Link](https://github.com/tiann/iDroid) |
+| **Anthropic sandbox-runtime (srt)** | Lightweight sandbox that wraps a command with srt to limit an AI agent's or MCP server's file writes and network domains using OS isolation (macOS Seatbelt, Linux Bubblewrap) without Docker (Apache-2.0, beta research preview). File reads are allowed everywhere by default, so block paths like ~/.ssh and .env with denyRead. | [Link](https://github.com/anthropics/sandbox-runtime) |
 
 </details>
 

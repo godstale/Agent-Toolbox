@@ -11,6 +11,10 @@ DATA_FILE = ROOT / "data" / "tools.json"
 
 TRENDS_EN = [
     (
+        "Three Checks Before Switching On an Agent Tool: Access, Data Egress & License (srt, NOCA, Anarlog, MLflow)",
+        "This week's GitHub trending list shows the same pre-flight checks for agent tools. Anthropic srt (Apache-2.0, beta) blocks file writes and network access but allows reads everywhere by default, so you must set denyRead yourself, and NVIDIA NOCA (v0.0.2) uses the logged-in account's rights on the target machine, so attach it to a blank virtual machine. Anarlog can send meeting content out if only one of its transcription and summary models is local, MLflow ships with anonymous telemetry on, and the Deep-Live-Cam model is for non-commercial research only.",
+    ),
+    (
         "MCP Bridges Spread to 3D, CAD & Game Engines: Epic's Official Unreal Plugin, Blender MCP & RhinoMCP",
         "MCP bridges that let coding agents operate 3D, CAD, and game engine software directly are multiplying. Epic Games built an MCP server into Unreal Engine 5.8+ and published an official Claude Code skill plugin (MIT), and in architecture RhinoMCP (MIT) draws plans inside Rhino 8. Blender MCP is a community project (GPL-3.0), Rhino and Unreal need setup first, and architectural drawings still need a professional to check code and permit rules.",
     ),
@@ -21,10 +25,6 @@ TRENDS_EN = [
     (
         "Computer-Use Agent Race: Gemini (Mac) & Skydive vs Freefall, DeskDive & NOCA",
         "Computer-use agents that look at the screen and operate apps with mouse and keyboard are arriving at once from commercial and open-source sides. Google made its Mac feature free for personal accounts in four countries including Korea on December 15 (English only for now), while OpenAI Skydive is limited to paid plans. The open-source alternatives Freefall (MIT), DeskDive (single Rust binary), and NVIDIA NOCA (three-layer isolation, early v0.0.2) have unsigned installers or are experimental, so download Freefall only from official releases to avoid impostor sites and run NOCA only inside an isolated virtual machine.",
-    ),
-    (
-        "A 35B MoE That Fits in 16GB VRAM: GSQ and RCO Low-Bit Quantization",
-        "ISTA DASLab compressed Qwen4-35B-A3B to an average of 3.25 bits (IQ3_XXS) in GGUF with GSQ and RCO and released it under Apache-2.0; the GPU-resident size is 14.03 GB. The model card's five-benchmark average is 100.2% of the BF16 original, which is within measurement error, and the large n-gram table is read from SSD. Reported tokens per second come from the video presenter's machine and vary by hardware; the GSQ and RCO code is released too.",
     ),
 ]
 
