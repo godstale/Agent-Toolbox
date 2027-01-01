@@ -7,9 +7,9 @@
 AI 에이전트(Claude Code, Codex, Gemini 등)와 함께 활용할 수 있는 최신 GitHub 오픈소스, 스킬(Skills), MCP 서버, 앱, 라이브러리, 학습 자료를 **사용 분야별**로 정리한 저장소입니다.  
 모든 항목은 **`[Name, Description, URL]`** 표준 구조로 관리되며, 누구나 한눈에 파악할 수 있도록 쉽고 담백한 설명을 제공합니다.
 
-[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-427-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2026--12--30-orange?style=flat-square)
+[![Version](https://img.shields.io/badge/Version-v1.0.1-brightgreen?style=flat-square)](CHANGELOG.md) ![Total Tools](https://img.shields.io/badge/Tools-433-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-7-green?style=flat-square) ![Guides](https://img.shields.io/badge/Claude%20Code%20Guides-5-purple?style=flat-square) ![Updated](https://img.shields.io/badge/Updated-2027--01--01-orange?style=flat-square)
 
-> ⭐ GitHub 스타 수 기준일: `2026-12-30` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
+> ⭐ GitHub 스타 수 기준일: `2027-01-01` (`scripts/update_stars.py`로 갱신). 웹 검색 페이지에서 **인기순**과 **이번 주 급상승순** 정렬을 쓸 수 있습니다.
 
 ## 🔍 도구 검색하기 (Search)
 
@@ -22,10 +22,10 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 ## 🔥 최신 AI 에이전트 트렌드 요약
 
+- **프로그래밍 언어가 에이전트 하네스로: Blood·Rattle과 파생 도구 3종**: 프롬프트와 스킬을 넘어 AI 에이전트를 위한 언어 자체를 설계하는 흐름이 나타났습니다. OpenCode 팀 Anomaly의 Blood(MIT, 프리알파)는 증분 검사와 선택적 테스트로 수정 후 재검증을 약 0.2초로 줄이려 하고, Anthropic Rattle(Apache-2.0)은 AI가 쓴 시스템 코드를 증명 보조기로 검증하는 연구용 언어입니다. Blood Browser·Bloodshot·Firecrawl Blood 같은 파생 도구가 빠르게 나왔지만, 실제 웹 수집 속도는 Rust 버전과 거의 같았고 fcb는 JavaScript 렌더링을 지원하지 않으며 Blood 본체도 하위 호환성을 보장하지 않습니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1270)
 - **에이전트 도구 켜기 전 3가지 점검: 접근 범위·데이터 반출·라이선스 (srt·NOCA·Anarlog·MLflow)**: 12월 5주 GitHub 트렌딩에서 에이전트 도구마다 실행 전에 설정과 약관을 확인해야 하는 항목이 공통으로 드러났습니다. Anthropic srt(Apache-2.0, 베타)는 파일 쓰기·네트워크는 막지만 읽기는 기본 전체 허용이라 denyRead를 직접 지정해야 하고, NVIDIA NOCA(v0.0.2)는 대상 컴퓨터 안에서 로그인된 계정 권한을 그대로 쓰므로 빈 가상머신에 붙여야 합니다. Anarlog는 전사·요약 모델 중 하나만 로컬이면 회의 내용이 외부로 나갈 수 있고, MLflow는 익명 텔레메트리가 기본 켜져 있으며, Deep-Live-Cam 모델은 비상업 연구용입니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1268)
 - **3D·CAD·게임 엔진에 MCP 연결이 번진다: Epic 공식 Unreal 플러그인·Blender MCP·RhinoMCP**: 코딩 에이전트가 3D·CAD·게임 엔진 프로그램을 직접 조작하는 MCP 연결이 늘고 있습니다. Epic Games는 언리얼 엔진 5.8 이상에 MCP 서버를 내장하고 Claude Code용 공식 스킬 플러그인(MIT)을 냈으며, 건축에서는 RhinoMCP(MIT)가 Rhino 8에서 도면을 직접 그립니다. Blender MCP는 커뮤니티 프로젝트(GPL-3.0)이고 Rhino·Unreal은 사전 설정이 필요하며, 건축 도면은 법규·인허가를 전문가가 따로 확인해야 합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1262)
 - **루프드 트랜스포머가 오픈웨이트로 번진다: Inkling 2 Mini·Sabi Noema 1.5·GLM-5.4**: 일부 중간 층을 여러 번 반복 통과시켜 파라미터를 늘리지 않고 연산 깊이를 키우는 루프드 트랜스포머가 오픈웨이트 모델에 잇따라 쓰입니다. Inkling 2 Mini는 24개 층 중 12개를 3회 반복해 48층 효과를 내고(Apache-2.0), Sabi Noema 1.5는 Qwen3.8-27B에 LoopRes(R=2)를 적용했으며, GLM-5.4는 78개 층 중 28개를 2회 반복해 106층 깊이를 만듭니다. 표준 추론 엔진은 반복 층을 건너뛰어 전용 패치가 필요한 경우가 있고 GLM-5.4는 약 780GB 크기에 자체 라이선스라는 점, 성능 수치는 개발사 자체 측정이라는 점을 확인해야 합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1242)
-- **컴퓨터 조작 에이전트 경쟁: Gemini(Mac)·Skydive 대 Freefall·DeskDive·NOCA**: 화면을 보고 마우스·키보드로 앱을 직접 다루는 컴퓨터 조작 에이전트가 상용과 오픈소스 양쪽에서 동시에 나왔습니다. Gemini는 Mac용 기능을 12월 15일 한국 포함 4개국 개인 계정에 무료로 풀었고(현재 영어 전용), OpenAI Skydive는 유료 요금제 전용입니다. 오픈소스 대안 Freefall(MIT)·DeskDive(Rust 단일 바이너리)·NVIDIA NOCA(3계층 격리, 초기 v0.0.2)는 설치 파일 서명이 없거나 실험 단계이므로, Freefall은 사칭 사이트에 주의해 공식 릴리스만 받고 NOCA는 격리된 가상머신에서만 실행해야 합니다. — [관련 심층 포스트](https://godstale.mycafe24.com/?p=1235)
 
 ## 📖 클로드 코드 최신 사용법 & 변경사항 가이드
 
@@ -44,10 +44,10 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 
 | 분야 (Category) | 수록 수 | 주요 다루는 내용 | 폴더 바로가기 |
 |---|---:|---|---|
-| 💻 **IT · 코딩 & 개발 워크플로우** | 122개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
-| ⚡ **생산성 · 협업 & 비즈니스** | 48개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
-| 🎨 **미디어 · 디자인 & 크리에이티브** | 94개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
-| 🎮 **게임 개발 & 에셋 제작** | 49개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
+| 💻 **IT · 코딩 & 개발 워크플로우** | 124개 | 코딩 에이전트 스킬, 멀티 에이전트 오케스트레이션·하네스, 코드 리뷰·지식 그래프, 테스트·CLI 및 백엔드 개발 도구 | [`01-coding-and-dev/`](01-coding-and-dev/README.ko.md) |
+| ⚡ **생산성 · 협업 & 비즈니스** | 50개 | 업무·문서 자동화, 에이전트 메모리·위키, 회의 요약, 마케팅·SEO, 금융·가계부, 구직 및 스마트홈 연동 | [`02-productivity-and-business/`](02-productivity-and-business/README.ko.md) |
+| 🎨 **미디어 · 디자인 & 크리에이티브** | 95개 | AI 영상·모션그래픽, 음성(TTS/STT)·작곡, 이미지·3D·CAD 생성, UI/UX Anti-Slop 디자인 스킬 및 웹 그래픽스 | [`03-media-and-creative/`](03-media-and-creative/README.ko.md) |
+| 🎮 **게임 개발 & 에셋 제작** | 50개 | Godot·Bevy 등 게임 엔진 에이전트 스킬, 스프라이트 시트·도트 애니메이션 생성기, 픽셀 이펙트, 무료 에셋 | [`04-game-dev/`](04-game-dev/README.ko.md) |
 | 📚 **교육 · 학습 & 연구** | 23개 | 오픈 AI 커리큘럼, 개인 튜터·AI 교실, 학술 논문·과학 연구 스킬, 학습 보조 스킬 및 프롬프트 레퍼런스 | [`05-education-and-research/`](05-education-and-research/README.ko.md) |
 | 🖥️ **로컬 AI · 모델 서빙 & 인프라** | 77개 | 로컬 LLM 추론·파인튜닝 엔진, LLM 게이트웨이, 초경량 온디바이스 모델, 문서 파싱/OCR, 에이전트 샌드박스 | [`06-local-ai-and-infra/`](06-local-ai-and-infra/README.ko.md) |
 | 🛡️ **보안 · 역공학 & OSINT** | 14개 | 보안 감사 스킬·CLI, 스킬 악성코드 스캐너, 리버스 엔지니어링·클린룸 분석, OSINT 점검 및 통합 인증 | [`07-security-and-osint/`](07-security-and-osint/README.ko.md) |
@@ -57,7 +57,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 각 분야를 클릭해 펼쳐 보거나, 분야별 폴더의 `README.ko.md`에서 세부 분류별로 열람할 수 있습니다.
 
 <details>
-<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (122개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>💻 IT · 코딩 & 개발 워크플로우 (124개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`01-coding-and-dev/README.ko.md`)](01-coding-and-dev/README.ko.md)
 
@@ -185,11 +185,13 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Cost X-Ray** | Claude Code·Codex가 실제로 보내는 API 요청을 로컬 프록시로 분석해 기본 도구·MCP·스킬·대화별 토큰과 달러 비용 비중을 보여 주는 진단 도구 (MIT, macOS·Linux). | [링크](https://github.com/tigerless-labs/cost-xray) |
 | **Blood** | OpenCode 팀(Anomaly)이 AI 코딩 에이전트를 주 사용자로 상정해 공개한 실험 프로그래밍 언어. 변경 범위만 약 0.2초에 증분 검사하고 오류 시 최소 재현 입력을 자동 축소 (MIT, 초기 단계). | [링크](https://github.com/anomalyco/blood) |
 | **MLflow** | AI 에이전트·LLM 앱의 호출 과정·토큰·지연 시간을 추적하고, v3.19.0에서 실제 기록(Trace)을 평가·회귀 테스트 데이터셋으로 전환하는 오픈소스 AI 엔지니어링 플랫폼 (Apache-2.0). 익명 텔레메트리가 기본 켜져 있어 사내 서버에서는 MLFLOW_DISABLE_TELEMETRY=true로 끄는 것을 권장. | [링크](https://github.com/mlflow/mlflow) |
+| **Blood Browser** | Chromium 없이 Blood로 처음부터 구현해 26MB 단일 파일로 동작하며 Playwright·Puppeteer·Selenium·MCP를 지원하는 경량 헤드리스 브라우저 (MIT). 새 구현이라 기존 브라우저와의 호환성은 직접 확인 필요 | [링크](https://github.com/context-dot-dev/blood-browser) |
+| **Cursor Plugins** | 개발 도구·SaaS·금융뿐 아니라 Gopuff 식료품 주문·Tesla 차량 제어·Eight Sleep 침대 온도 조절까지 638개 공식 플러그인을 모아둔 Cursor 및 Grok Bot 생태계 공식 저장소. 다수 소비자·금융 플러그인은 Grok Bot 연동이 전제이고 저장소 루트에 통합 LICENSE 없음 | [링크](https://github.com/cursor/plugins) |
 
 </details>
 
 <details>
-<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (48개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>⚡ 생산성 · 협업 & 비즈니스 (50개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`02-productivity-and-business/README.ko.md`)](02-productivity-and-business/README.ko.md)
 
@@ -243,11 +245,13 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Rusty Teams** | Rust로 새로 만든 비공식 Microsoft Teams 경량 클라이언트로 한국어와 코딩 에이전트 초안 연동을 지원합니다 (MIT). | [링크](https://github.com/danieldaeschle/rusty-teams) |
 | **Agent Memory** | Claude Code와 Codex가 API 키 없이 로컬 마크다운 폴더 하나로 의사결정 기록을 공유하고 한 줄 요약 검색으로 토큰을 줄이는 장기 기억 런타임 (MIT). | [링크](https://github.com/tigerless-labs/agent-memory) |
 | **Horizon** | 해커뉴스·레딧·블로그·Bluesky·GitHub 트렌딩 글을 모아 AI가 0~10점으로 채점하고 중복을 합쳐 일일 마크다운 브리핑을 만들어 주는 오픈소스 AI 뉴스 레이더 (MIT, v2.1.0). 로컬 Ollama 모델도 연결할 수 있고, 정기 수신은 스케줄·전달 채널을 따로 설정해야 함. | [링크](https://github.com/Thysrael/Horizon) |
+| **Firecrawl Blood (fcb)** | Rust 기반 Firecrawl Local의 스크래핑·크롤링·매핑·MCP 기능을 Blood로 재구현한 실험용 경량 바이너리 CLI (AGPL-3.0). JavaScript 렌더링 미지원, 제작자도 실사용은 Rust 버전 권장 | [링크](https://github.com/firecrawl/firecrawl-blood) |
+| **Karpathy LLM Wiki** | 원본 노트를 불변 소스로 두고 로컬 LLM 에이전트가 ingest·query·lint 과정을 통해 마크다운 위키와 index.md·log.md를 누적 유지보수하는 안드레 카파시의 지식 베이스 패턴 (GitHub Gist 문서이며 설치형 도구 아님) | [링크](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) |
 
 </details>
 
 <details>
-<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (94개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎨 미디어 · 디자인 & 크리에이티브 (95개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`03-media-and-creative/README.ko.md`)](03-media-and-creative/README.ko.md)
 
@@ -347,11 +351,12 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **Google DemoLab** | Gemini 팀이 인터랙티브 데모 사이트 제작 노하우를 공개한 스킬·프롬프트·스크립트 모음. nano-banana-parallax(4K 2.5D 패럴랙스 웹)와 리서치·시각화·디자인 스킬 포함 (Apache-2.0). | [링크](https://github.com/google-gemini/demolab) |
 | **NVIDIA NanoCode2Video (Nanolize)** | AI가 Blender 등 3D 코드를 작성하고 렌더링 결과를 보며 스스로 수정해 편집 가능한 3D 영상을 만드는 NVIDIA Research 프로젝트와 비용 절감용 스킬 (Apache-2.0). | [링크](https://github.com/NVlabs/nanolize) |
 | **Deep-Live-Cam** | 사진 한 장으로 웹캠·영상 속 얼굴을 실시간 교체하는 오픈소스 프로그램 (코드 AGPL-3.0, 핵심 InsightFace 모델은 비상업 연구용). 실제 인물 얼굴은 동의를 받고 딥페이크임을 표시해야 하며, 릴리스 탭의 Ultimate 빌드는 유료 후원 트랙. | [링크](https://github.com/hacksider/Deep-Live-Cam) |
+| **Bloodshot** | 3D 모델링·패스 트레이싱·물리 시뮬레이션·2D 모션·사운드 믹싱을 Blood 코드로 통합해 단일 바이너리로 렌더링하는 코드 우선 영상 스튜디오 (MIT) (0.1.0, 초기 단계) | [링크](https://github.com/anomalyco/bloodshot) |
 
 </details>
 
 <details>
-<summary><strong>🎮 게임 개발 & 에셋 제작 (49개)</strong> — 클릭해서 펼치기</summary>
+<summary><strong>🎮 게임 개발 & 에셋 제작 (50개)</strong> — 클릭해서 펼치기</summary>
 
 👉 [전체 상세 페이지 보기 (`04-game-dev/README.ko.md`)](04-game-dev/README.ko.md)
 
@@ -406,6 +411,7 @@ GitHub 화면에서 바로 검색하려면 키보드에서 **`/`** 키를 누르
 | **PixelForge AI** | 244종 pixelfx 절차적 도트 VFX와 로컬 MCP 브러시, Unity·Godot 4·Phaser·Aseprite 내보내기를 결합한 스튜디오 (AGPL-3.0). | [링크](https://github.com/Suturobery/pixelforge-ai) |
 | **VFXKit Lite** | Godot 4 전용 검기·타격·번개 3종 스킬 이펙트를 모던·툰·PSX 3가지 화풍으로 제공하는 무료 샘플 이펙트 팩 (itch.io). | [링크](https://guardianhatch.itch.io/vfxkit-lite) |
 | **Unreal Engine Skills for Claude Code** | Epic Games가 공개한 Claude Code용 공식 스킬 플러그인으로, UE 5.8+ 내장 MCP 서버(30개 이상 툴셋)를 통해 액터 배치·블루프린트·머티리얼·나이아가라 VFX를 조작 (MIT). | [링크](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) |
+| **Wet Pixels** | 이미지 생성 AI 없이 로컬 Python 툴킷과 Claude Code·Codex 스킬로 2D 도트 스프라이트를 편집·내보내고, Godot 4.8에서 실시간 3D 조명·날씨·빗물 반사를 구현하는 오픈소스 도구 (MIT, v0.2.0-alpha.1). 초기 알파 단계이며 Claude Code·Codex 사용료는 별도 | [링크](https://github.com/DeadInternetStudios/wet-pixels) |
 
 </details>
 
